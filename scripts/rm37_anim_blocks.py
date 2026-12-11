@@ -35,7 +35,7 @@ def decode_block(raw,mask=None):
     w,h,k,f=struct.unpack_from('>4H',raw)
     if not 1<=w*h<=65535:raise ValueError('Pixel budget')
     stride=(w+7)//8
-    if f not in (5,0xf05,0x583,0xf83,0x983,0xe05,0xe83):raise NotImplementedError(f'{f:04x}')
+    if f not in (5,0x105,0x205,0xb05,0xc05,0xd05,0xf05,0x583,0xf83,0x983,0xe05,0xe83):raise NotImplementedError(f'{f:04x}')
     expected=stride*h if f&255==5 else w*h
     if k!=expected:raise ValueError('Wrong decoded length')
     payload=raw[8:];n=0
@@ -47,8 +47,9 @@ def decode_block(raw,mask=None):
             count,a,b=payload[n:n+3];n+=3
             decoded.extend(bytes([a])*(count>>4)+bytes([b])*(count&15))
         decoded=bytes(decoded)
-    elif f in (0xe05,0xe83):
-        bitpos=0;out=bytearray()
+    elif f in (0x105,0x205,0xb05,0xc05,0xd05,0xe05,0xe83):
+        width={0x105:1,0x205:1,0xb05:1,0xc05:2,0xd05:4,0xe05:8,0xe83:8}[f]
+        bitpos=0;out=bytearray();acc=used=written=0
         def read_bits(nbits):
             nonlocal bitpos
             if bitpos+nbits>len(payload)*8:raise ValueError('Truncated RLE bits')
@@ -56,11 +57,18 @@ def decode_block(raw,mask=None):
             for _ in range(nbits):
                 value=(value<<1)|((payload[bitpos//8]>>(7-bitpos%8))&1);bitpos+=1
             return value
-        while len(out)<k:
-            value=read_bits(8)
-            count=read_bits((2,6,4,8)[read_bits(2)])+1 if read_bits(1) else 1
-            if len(out)+count>k:raise ValueError('RLE overflow')
-            out.extend(bytes([value])*count)
+        while written<k*8:
+            value=read_bits(width)
+            if f in (0x105,0x205):
+                count=read_bits(7 if f==0x105 else 3)
+            else:
+                count=read_bits((2,6,4,8)[read_bits(2)])+1 if read_bits(1) else 1
+            if written+count*width>k*8:raise ValueError('RLE overflow')
+            written+=count*width
+            for _ in range(count):
+                acc=(acc<<width)|value;used+=width
+                if used==8:
+                    out.append(acc);acc=used=0
         if len(payload)*8-bitpos>32 or any(payload[j//8]&(128>>(j%8)) for j in range(bitpos,len(payload)*8)):raise ValueError('Invalid RLE tail')
         decoded=bytes(out);n=len(payload)
     elif f==0x583:
