@@ -37,5 +37,5 @@ Firmware extraction remains a separate research milestone; original assets are n
 - [ ] Original mobile, J2ME, WAP, type and decoration corpora with per-file provenance; link-only until rights and actual resources are established.
 - [ ] Local research import and multi-format, multi-size sample indexing.
 
-- [ ] Extended historical BDF typography and tilesheets: implementation in candidate; materialization and CI acceptance pending.
+- [x] Extended historical BDF typography and tilesheets: six original BDF files and two PNG tilesheets committed at 3e4c66342a8155a095ce7600057ae2850157817c; materialization and native specimens passed.
 - [ ] Review actual Lethal Metal asset provenance and noncommercial graphics license before local research import.
