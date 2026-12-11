@@ -27,3 +27,5 @@ python scripts/mobile_research.py import-reviewed --out-dir library/historical/r
 python scripts/mobile_research.py verify --library library/historical/research-only/lethalmetal
 ```
 Run import only for the reviewed pinned collection. Local archive copies are not authenticated merely by their names. This separate research corpus is never in the runtime ZIP and is not returned by the permissive reference search. Keep attribution and license alongside any copied files; do not use the corpus for a commercial task. A local private reference is never published through this importer.
+
+The initial snapshot was successfully committed to `dev/j2me-research-corpus`: 74 images (71 BMP, 3 PNG), 209 inventory records. Import and hash verification passed; the one-time write workflow is replaced by read-only verification. BMP opaque bounds describe file pixels, not necessarily the in-game silhouette: color-key transparency is not yet decoded. The indexed sheets are files, not automatically identified animation frames.
