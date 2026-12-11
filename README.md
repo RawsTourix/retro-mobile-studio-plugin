@@ -63,3 +63,6 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 
 ## Nokia RM-37 offline research
 [RM-37 source and tool register](references/historical/nokia-rm37.md) and `scripts/nokia_firmware_scan.py` provide read-only signature diagnostics and validated standard PNG/GIF carving. No firmware or device-specific assets are bundled; actual user-supplied RM-37 4.40 PPM has been inspected locally. The new `scripts/rm37_ppm.py` validates the observed section layout and identifies candidate bitmap planes; full color/glyph decoding is pending.
+
+## Historical Graphics Analysis
+[H06 empirical baseline](references/historical/graphics-analysis.md) compares 1516 real native raster resources and documents evidence-informed design rules. `scripts/graphics_analysis.py` computes descriptive metrics without modifying artwork or claiming automatic authenticity. Firmware-derived per-asset reports remain local.

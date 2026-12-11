@@ -17,3 +17,5 @@ For larger historical studies, see ../../references/historical/library.md. In a 
 Mobile research analogues with restricted rights are separate from reusable historical art. Consult ../../references/historical/mobile-research.md; never use noncommercial artwork as a default component or infer period palette authenticity from outline substitutes.
 
 For small mobile pictograms and decorations, consult ../../references/historical/mobile-pictograms.md. Use `scripts/mobile_pictograms.py search --topic cat` or another relevant topic; results are links, not inspected graphics. Prefer actual lawfully available raster evidence for technique, and do not substitute vendor designs or assume their dates from archive names.
+
+Read ../../references/historical/graphics-analysis.md for measured H06 baseline: select same-platform and native-size analogues before general historical web icons. Low color count is an initial candidate for tiny Nokia-style art, not an enforced limit. No automatic thickening or dithering. Quantitative metrics are diagnostics, not authenticity scores.
