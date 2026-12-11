@@ -21,7 +21,7 @@ PAYLOAD = tuple(sorted((
     "references/pixel-art.md", "references/quality-contract.md",
     "references/reconstruction.md", "references/sources.md",
     "references/tooling.md", "references/wap.md",
-    "scripts/retro.py",
+    "scripts/retro.py", "scripts/grid.py", "references/grid-analysis.md",
     *(f"skills/{name}/SKILL.md" for name in SKILLS),
 )))
 

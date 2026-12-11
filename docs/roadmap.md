@@ -8,9 +8,9 @@
 - [ ] Define licensing and contribution policy with maintainer.
 
 ## 0.2 — grid reconstruction
-- [ ] Estimate independent horizontal/vertical pitches, phase and confidence.
+- [ ] Estimate independent horizontal/vertical pitches, phase and confidence (experimental integer-raster diagnostic added; CI and broader acceptance pending).
 - [ ] Distinguish art grid from LCD subpixels, compression and moire; abstain on incoherent grids.
-- [ ] Synthetic fixtures with known grids, perspective, JPEG, noise and non-grid negative controls.
+- [ ] Synthetic fixtures with known grids, perspective, JPEG, noise and non-grid negative controls (integer-grid and basic negative controls added; photo/JPEG pending).
 - [ ] Per-element reconstruction master separate from 128×128 adaptation.
 - [ ] RawsTourix WAP V3 acceptance: thin contours, proportions, cat/banner/icons, native GIFs and nearest-neighbor comparisons. Private input stays local.
 
