@@ -1,0 +1,30 @@
+{
+  "source_size": [
+    24,
+    32
+  ],
+  "target_size": [
+    128,
+    128
+  ],
+  "regions": [
+    {
+      "id": "banner",
+      "box_xyxy": [
+        0,
+        0,
+        24,
+        10
+      ]
+    },
+    {
+      "id": "menu",
+      "box_xyxy": [
+        0,
+        10,
+        24,
+        32
+      ]
+    }
+  ]
+}
