@@ -1,0 +1,505 @@
+{
+  "schema_version": 1,
+  "archive_revision": "fc6e3685e8ee16bd4e1fb4e0956f5e33e22cc521",
+  "notice": "Metadata and links only. Old URL availability, asset bytes, dimensions, dates and redistribution rights are not established. No artwork included.",
+  "collections": [
+    {
+      "id": "docomo",
+      "title": "NTT DoCoMo i-mode",
+      "source": "https://github.com/Crissov/original-emoji/blob/fc6e3685e8ee16bd4e1fb4e0956f5e33e22cc521/ntt-docomo/README.md",
+      "period": "1999 initial release; later variants not automatically dated",
+      "evidence": "https://www.moma.org/calendar/exhibitions/3639",
+      "rights": "unverified",
+      "notes": "176 initial pictograms documented by MoMA; individual archived carrier GIF revision and size not verified."
+    },
+    {
+      "id": "kddi",
+      "title": "KDDI au / EZweb",
+      "source": "https://github.com/Crissov/original-emoji/blob/fc6e3685e8ee16bd4e1fb4e0956f5e33e22cc521/kddi-au/README.md",
+      "period": "multiple versions; dates per set pending",
+      "rights": "unverified",
+      "notes": "Archive distinguishes A/B sets of 175, C and D expansions; IDs are archive naming references, not a universal Unicode identity."
+    },
+    {
+      "id": "softbank",
+      "title": "J-Phone / Vodafone / SoftBank",
+      "source": "https://github.com/Crissov/original-emoji/blob/fc6e3685e8ee16bd4e1fb4e0956f5e33e22cc521/softbank/README.md",
+      "period": "multiple revisions including 2008; individual date unknown",
+      "evidence": "https://blog.emojipedia.org/correcting-the-record-on-the-first-emoji-set/",
+      "rights": "unverified",
+      "notes": "SoftBank predecessor 1997 set is distinct from later archived carrier GIFs. The filename suffix _20 is not verified native dimensions."
+    },
+    {
+      "id": "j-phone",
+      "title": "J-Phone J-Sky",
+      "source": "https://github.com/Crissov/original-emoji/blob/fc6e3685e8ee16bd4e1fb4e0956f5e33e22cc521/j-phone/README.md",
+      "period": "2002 archived developer pages",
+      "evidence": "http://web.archive.org/web/20020203184649/http://www.dp.j-phone.com:80/emoji/e-moji.htm",
+      "rights": "unverified",
+      "notes": "Archived developer page and filename patterns; direct old files not checked."
+    },
+    {
+      "id": "openwave",
+      "title": "Openwave WAP browser pictograms",
+      "source": "https://github.com/Crissov/original-emoji/blob/fc6e3685e8ee16bd4e1fb4e0956f5e33e22cc521/openwave/README.md",
+      "period": "SDK 3.3.1, Universal Edition 1.1, 6.2K; exact release dates pending",
+      "rights": "unverified",
+      "notes": "Archive describes pictograms for mobile browser and EZweb, including versioned charts. This is a particularly relevant WAP research lead."
+    }
+  ],
+  "entries": [
+    {
+      "id": "docomo-basic-2",
+      "collection": "docomo",
+      "locator": "basic/2",
+      "carrier_code": "E63F",
+      "tags": [
+        "cloud"
+      ],
+      "historical_url": "https://www.nttdocomo.co.jp/service/developer/make/content/pictograph/basic/images/2.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "docomo-basic-61",
+      "collection": "docomo",
+      "locator": "basic/61",
+      "carrier_code": "E67A",
+      "tags": [
+        "music"
+      ],
+      "historical_url": "https://www.nttdocomo.co.jp/service/developer/make/content/pictograph/basic/images/61.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "docomo-basic-80",
+      "collection": "docomo",
+      "locator": "basic/80",
+      "carrier_code": "E68D",
+      "tags": [
+        "heart"
+      ],
+      "historical_url": "https://www.nttdocomo.co.jp/service/developer/make/content/pictograph/basic/images/80.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "docomo-basic-101",
+      "collection": "docomo",
+      "locator": "basic/101",
+      "carrier_code": "E6A2",
+      "tags": [
+        "cat"
+      ],
+      "historical_url": "https://www.nttdocomo.co.jp/service/developer/make/content/pictograph/basic/images/101.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "docomo-basic-136",
+      "collection": "docomo",
+      "locator": "basic/136",
+      "carrier_code": "E6EC",
+      "tags": [
+        "heart"
+      ],
+      "historical_url": "https://www.nttdocomo.co.jp/service/developer/make/content/pictograph/basic/images/136.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "docomo-basic-137",
+      "collection": "docomo",
+      "locator": "basic/137",
+      "carrier_code": "E6ED",
+      "tags": [
+        "heart"
+      ],
+      "historical_url": "https://www.nttdocomo.co.jp/service/developer/make/content/pictograph/basic/images/137.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "docomo-basic-139",
+      "collection": "docomo",
+      "locator": "basic/139",
+      "carrier_code": "E6EF",
+      "tags": [
+        "heart"
+      ],
+      "historical_url": "https://www.nttdocomo.co.jp/service/developer/make/content/pictograph/basic/images/139.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-28",
+      "collection": "kddi",
+      "locator": "archive numbered name list 28",
+      "tags": [
+        "star"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-51",
+      "collection": "kddi",
+      "locator": "archive numbered name list 51",
+      "tags": [
+        "heart"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-69",
+      "collection": "kddi",
+      "locator": "archive numbered name list 69",
+      "tags": [
+        "star"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-75",
+      "collection": "kddi",
+      "locator": "archive numbered name list 75",
+      "tags": [
+        "star"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-76",
+      "collection": "kddi",
+      "locator": "archive numbered name list 76",
+      "tags": [
+        "sparkle"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-79",
+      "collection": "kddi",
+      "locator": "archive numbered name list 79",
+      "tags": [
+        "folder"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-84",
+      "collection": "kddi",
+      "locator": "archive numbered name list 84",
+      "tags": [
+        "folder"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-86",
+      "collection": "kddi",
+      "locator": "archive numbered name list 86",
+      "tags": [
+        "chat"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-97",
+      "collection": "kddi",
+      "locator": "archive numbered name list 97",
+      "tags": [
+        "book"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-100",
+      "collection": "kddi",
+      "locator": "archive numbered name list 100",
+      "tags": [
+        "book"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-107",
+      "collection": "kddi",
+      "locator": "archive numbered name list 107",
+      "tags": [
+        "cloud"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-164",
+      "collection": "kddi",
+      "locator": "archive numbered name list 164",
+      "tags": [
+        "links"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-167",
+      "collection": "kddi",
+      "locator": "archive numbered name list 167",
+      "tags": [
+        "cloud"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-232",
+      "collection": "kddi",
+      "locator": "archive numbered name list 232",
+      "tags": [
+        "games"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "kddi-251",
+      "collection": "kddi",
+      "locator": "archive numbered name list 251",
+      "tags": [
+        "cat"
+      ],
+      "date_status": "individual version unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e022",
+      "collection": "softbank",
+      "locator": "E022",
+      "tags": [
+        "heart"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E022_20.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e03e",
+      "collection": "softbank",
+      "locator": "E03E",
+      "tags": [
+        "music"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E03E_20.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e049",
+      "collection": "softbank",
+      "locator": "E049",
+      "tags": [
+        "cloud"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E049_20.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e04f",
+      "collection": "softbank",
+      "locator": "E04F",
+      "tags": [
+        "cat"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E04F_20.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e148",
+      "collection": "softbank",
+      "locator": "E148",
+      "tags": [
+        "book"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E148_20.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e326",
+      "collection": "softbank",
+      "locator": "E326",
+      "tags": [
+        "music",
+        "animation"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E326_20_ani.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e327",
+      "collection": "softbank",
+      "locator": "E327",
+      "tags": [
+        "heart",
+        "animation"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E327_20_ani.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e328",
+      "collection": "softbank",
+      "locator": "E328",
+      "tags": [
+        "heart",
+        "animation"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E328_20_ani.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e32a",
+      "collection": "softbank",
+      "locator": "E32A",
+      "tags": [
+        "heart"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E32A_20.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e32b",
+      "collection": "softbank",
+      "locator": "E32B",
+      "tags": [
+        "heart"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E32B_20.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e32c",
+      "collection": "softbank",
+      "locator": "E32C",
+      "tags": [
+        "heart"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E32C_20.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e32d",
+      "collection": "softbank",
+      "locator": "E32D",
+      "tags": [
+        "heart"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E32D_20.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e32f",
+      "collection": "softbank",
+      "locator": "E32F",
+      "tags": [
+        "star"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E32F_20.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e335",
+      "collection": "softbank",
+      "locator": "E335",
+      "tags": [
+        "star",
+        "animation"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E335_20_ani.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e44b",
+      "collection": "softbank",
+      "locator": "E44B",
+      "tags": [
+        "star",
+        "animation"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E44B_20_ani.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    },
+    {
+      "id": "softbank-e44c",
+      "collection": "softbank",
+      "locator": "E44C",
+      "tags": [
+        "rainbow"
+      ],
+      "historical_url": "http://creation.mb.softbank.jp/mc/tech/tech_pic/img/E44C_20.gif",
+      "date_status": "individual revision unverified",
+      "rights": "unverified",
+      "status": "link_only"
+    }
+  ]
+}
