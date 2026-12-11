@@ -39,6 +39,19 @@ class LibraryTests(unittest.TestCase):
         self.assertEqual(result["assets"][0]["metrics_first_frame"]["partial_alpha_pixels"],256)
         self.assertTrue((out/"licenses/silk.txt").is_file())
         self.assertTrue((out/"ATTRIBUTION.txt").is_file())
+    def test_variable_native_gif_dimensions(self):
+        pack=copy.deepcopy(rl.config()["packs"][1]);pack["expected_count"]=[2,2]
+        prefix=pack["repo"].split("/")[-1]+"-"+pack["revision"]+"/"
+        archive=self.p/"mini.zip"
+        with zipfile.ZipFile(archive,"w") as z:
+            z.writestr(prefix+"LICENSE.md",pack["license_marker"])
+            for name,size in (("icon_alert.gif",(16,15)),("folder.gif",(12,12))):
+                buf=io.BytesIO();Image.new("P",size).save(buf,format="GIF")
+                z.writestr(prefix+"src/"+name,buf.getvalue())
+        result=rl.build([pack],[archive],self.p/"mini")
+        sizes={tuple(a["metrics_first_frame"]["native_size"]) for a in result["assets"]}
+        self.assertEqual(sizes,{(16,15),(12,12)})
+        rl.preview(self.p/"mini",result["assets"],self.p/"mini.png")
     def test_reject_wrong_license(self):
         with self.assertRaises(ValueError):rl.scan_archive(self.pack,self.archive(wrong_license=True))
     def test_reject_incomplete_archive(self):
