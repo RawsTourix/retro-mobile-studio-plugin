@@ -22,3 +22,17 @@ python scripts/reconstruct_component.py --source crop.png --mask source-mask.png
 ```
 
 Compare candidates at native size and integer zoom. Record explicit source-to-target mapping and inspect key internal details. Where sampling fails, trace individual cells using an explicit pixel map, preserve edit provenance, and compare independently annotated landmarks. Do not silently alter target geometry. This CLI generates the three sampling variants only; the local trace is a separate explicit artistic step. It is not a complete automatic reconstruction engine.
+
+## E04b: three additional component trials (2026-12-11)
+
+User explicitly approved cat comparison candidate 6 as a worthy result; this is artistic feedback on that isolated component, not full-page acceptance. The same verified original JPEG was cropped again. Three distinct component classes were tested on explicit aspect-preserving target canvases (width scale approximately 128/368, rounded). Folder source [40,298,79,326), 39x28 -> 14x10; rainbow/cloud [16,104,94,190), 78x86 -> 27x30; WAP lettering [152,139,251,174), 99x35 -> 34x12. Absolute aspect deviations 0.51%, 0.77%, 0.17% respectively. These are local crop-derived choices, not confirmed final page placements or recovered native grids.
+
+Each trial compares center, area-vote, area-mean and manually specified trace with the same explicit palette. Folder and rainbow masks use approximate source-coordinate polygons. The WAP source mask uses a fixed blue selection (B-R >= 30, R <=155, G <=190) and is noisy; it is not glyph ground truth. Folder trace uses row maps, rainbow trace uses manually measured column limits and band assignment plus a one-pixel cloud outline, WAP uses explicit glyph spans (no font substitution). This is manual/agent artistic intervention, not automatic reconstruction. No automatic dilation, smoothing or stroke repair. Palette counts below refer to visible RGB colors.
+
+| Component | Center IoU | Area vote/mean IoU | Trace IoU | Trace colors |
+|---|---:|---:|---:|---:|
+| Folder | 97.06% | 100% | 86.73% | 5 |
+| Rainbow/cloud | 98.56% | 100% | 92.94% | 10 |
+| WAP | 92.20% | 100% | 71.19% | 3 |
+
+Area IoU is again by construction. Trace IoU is a diagnostic against approximate projected masks, not independent fidelity; WAP requires further shape review. Three trace PNGs were converted to GIF with explicit transparent index and palette; reopening verified every alpha value and all visible RGB pixels (hidden RGB irrelevant). Actual WML browser/device acceptance remains untested. Local ZIP contains the source crops, masks, candidate PNGs, trace maps, GIFs, report, comparison and reproducible Python driver. Private images and derived pixel maps remain local. User review of the three new traces remains pending. CI59 at cfc75542fdef862f635011ee306dae90e28f749d passed before this documentation-only update.
