@@ -25,3 +25,5 @@ In a full repository checkout the canonical historical raster library is `librar
 Use the measured H06 baseline in ../../references/historical/graphics-analysis.md to guide candidate selection; never let corpus statistics override the user's source proportions or detail. Separate historical style hypotheses from pixel reconstruction fidelity.
 
 Use ../../references/historical/geometry-analysis.md and `scripts/geometry_analysis.py compare` with explicitly annotated binary masks on a common target canvas and task-specific landmark tolerances. Never automatically resize or align away differences. Audit sub-element bounds, not only the page/banner envelope; a generated photo-like source is not a native pixel grid.
+
+For component-level candidates, see ../../references/historical/component-reconstruction.md and `scripts/reconstruct_component.py`. Use a manually annotated binary source mask, explicit target size and reviewed palette. Compare center, area vote and area mean; area methods share their mask by construction. Trace cells explicitly when sampling fails. Never call this recovery of an unknown native grid.
