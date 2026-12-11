@@ -19,3 +19,5 @@ Before authoring reconstructed elements, read ../../references/historical/techni
 For a matching miniature-icon category, generate a historical sample atlas using `scripts/historical_atlas.py` as documented in ../../references/historical/atlas.md. Inspect source crop and native samples separately. A sample is a technique reference, not a replacement for measured geometry.
 
 For additional reference samples, consult ../../references/historical/library.md and collections.json. Distinguish actual downloaded raster assets from link-only historical collections. If the extended library exists, select relevant samples with `scripts/reference_library.py search`; never replace the source's landmarks or proportions.
+
+In a full repository checkout the canonical historical raster library is `library/historical/`; inspect its index and original images. The portable runtime still includes six offline samples; do not assume the full repository library is bundled in the plugin.
