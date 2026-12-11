@@ -17,3 +17,5 @@ When historical analogues are available, use the attributed atlas to study actua
 `graphics_analysis.py` measures native bounds, color count, alpha coverage, adjacent opaque color changes and exact alternating 2x2 patterns. These are descriptive diagnostics only; no automated authenticity or contour-thickness inference. Review the actual source and candidates at native scale.
 
 Use `geometry_analysis.py` to report foreground connectivity, holes, exposed pixel edges, reflection IoU and exact-RGB clusters. For opaque images alpha describes the canvas, not the semantic object. The explicit-mask comparison gate requires target-canvas agreement and user/agent annotated landmarks; passing does not replace visual QA.
+
+The E04 component experiment shows that mask IoU 1 can coexist with poor internal details. Check eyes, ears, feet, whiskers and other landmarks visually at native size. Compare different candidate methods; explicitly distinguish artistic manual traces from automatic output.
