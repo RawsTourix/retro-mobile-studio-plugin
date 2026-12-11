@@ -50,4 +50,4 @@ The [source catalog](references/historical/sources.json) distinguishes period so
 ## Extended reference library
 The optional [reference library](references/historical/library.md) builds complete pinned Silk and Mini collections, indexes native pixel metrics and creates focused contact sheets. The full corpus is a separate data artifact rather than bloating the portable runtime. `references/historical/collections.json` distinguishes these packs from mobile research links with unresolved rights.
 
-The permanent historical corpus is intended to live in `library/historical/` (original files, index, licenses and attribution); an Actions artifact is not its canonical storage. The package retains a compact offline subset.
+The permanent historical corpus lives in [`library/historical/`](library/historical/) (1144 unchanged original files, index, licenses and attribution); an Actions artifact is not its canonical storage. The package retains a compact offline subset.
