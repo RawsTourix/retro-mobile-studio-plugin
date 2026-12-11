@@ -1,0 +1,42 @@
+name: RM-37 archive acquisition probe
+on:
+  push:
+    branches: [dev/nokia-firmware-research]
+    paths:
+      - '.github/workflows/rm37-archive-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    if: github.repository == 'RawsTourix/retro-mobile-studio-plugin' && github.ref == 'refs/heads/dev/nokia-firmware-research'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - name: Try archived RM-37 4.40 distribution
+        run: |
+          python - <<'PY'
+          import hashlib, pathlib, urllib.request
+          url = "https://firmware.center/firmware/Nokia/6610i%20%28RM-37%29/Flash%20Files/RM-037%20v.04.40%206610i.rar"
+          # Candidate URL derived from indexed archive listing, not pre-verified.
+          limit=16*1024*1024
+          with urllib.request.urlopen(url,timeout=25) as response:
+              raw=response.read(limit+1)
+          if len(raw)>limit or not raw.startswith((b'Rar!\x1a\x07\x00',b'Rar!\x1a\x07\x01\x00')):
+              raise SystemExit("Not a bounded RAR archive")
+          root=pathlib.Path('work/rm37-probe')
+          root.mkdir(parents=True,exist_ok=True)
+          (root/'archive.rar').write_bytes(raw)
+          print('Acquired candidate archive:',len(raw),'bytes; SHA-256:',hashlib.sha256(raw).hexdigest())
+          print('Archive identity and release still require validation.')
+          PY
+      - name: Inspect member names only; do not execute any archive content
+        run: 7z l -slt work/rm37-probe/archive.rar
+      - name: Remove local archive and intermediates
+        if: always()
+        run: rm -rf work/rm37-probe
