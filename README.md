@@ -46,3 +46,6 @@ The [source catalog](references/historical/sources.json) distinguishes period so
 
 ## Historical raster atlas (H03–H05 initial slice)
 `python scripts/historical_atlas.py --out-dir work/silk-atlas` materializes six unchanged historical PNGs and an attributed visual atlas. Use `--category folder --size 14 12` for a focused study. See [atlas documentation](references/historical/atlas.md). These are historical web icons, not original Nokia firmware graphics.
+
+## Extended reference library
+The optional [reference library](references/historical/library.md) builds complete pinned Silk and Mini collections, indexes native pixel metrics and creates focused contact sheets. The full corpus is a separate data artifact rather than bloating the portable runtime. `references/historical/collections.json` distinguishes these packs from mobile research links with unresolved rights.
