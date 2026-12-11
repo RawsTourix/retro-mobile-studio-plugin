@@ -86,10 +86,10 @@
       ],
       "license": "CC-BY-2.5",
       "license_url": "https://creativecommons.org/licenses/by/2.5/",
-      "license_evidence": "https://github.com/legacy-icons/famfamfam-silk/blob/master/LICENSE.md",
+      "license_evidence": "https://github.com/legacy-icons/famfamfam-silk/blob/d6056f5c28e46c28403888ab7c013aced3928ec8/LICENSE.md",
       "asset_policy": "conditional_import",
       "locator": "Original author readme in LICENSE.md; individual PNGs",
-      "notes": "16x16 PNG icon corpus; original artwork attribution and license must accompany any import. Verify exact upstream revision, file identity, alpha characteristics and terms; not Nokia-native graphics. No asset files imported."
+      "notes": "Six 16x16 PNGs are included as unchanged encoded bytes in assets/historical/silk-1-3.json, with pinned mirror revision, per-file Git blob hashes and CC BY 2.5 attribution. Historical web icons, not Nokia firmware. Other imports require individual review."
     },
     {
       "id": "original-emoji",
