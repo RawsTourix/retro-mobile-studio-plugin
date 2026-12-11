@@ -34,3 +34,6 @@ See [tooling](references/tooling.md), [architecture](docs/architecture.md), [roa
 
 ## Rights
 No proprietary Nokia firmware or third-party graphics are distributed here. Upstream projects are linked as methodological inspiration, not vendored. A public repository does not itself grant a license; licensing is pending maintainer selection.
+
+## Experimental pixel-grid analysis
+Run `python scripts/grid.py crop.png --output grid-report.json` to inspect candidate integer lattices on axis-aligned enlarged pixel art. See [scope and limitations](references/grid-analysis.md). This is not a native-resolution recovery guarantee.
