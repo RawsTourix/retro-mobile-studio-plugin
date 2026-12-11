@@ -53,6 +53,15 @@ class RM37Tests(unittest.TestCase):
         self.assertEqual([bool(im.getpixel((x,y))) for y in range(2) for x in range(3)],[False,True,False,True,False,True])
     def test_invalid_plane(self):
         with self.assertRaises(ValueError):rp.render_plane(b"\xa0",3,2)
+    def test_reject_nonzero_high_flag(self):
+        record=struct.pack(">HHIIHHHH",2,0,12,24,3,2,2,0x0205)+b"\xa0\x40\0\0"+b"\xe0\x40\0\0"
+        self.assertIsNone(rp.bitplanes(record))
+    def test_reject_nonzero_padding(self):
+        record=struct.pack(">HHIIHHHH",2,0,12,24,3,2,2,5)+b"\xa1\x40\0\0"+b"\xe1\x40\0\0"
+        self.assertIsNone(rp.bitplanes(record))
+    def test_reject_ink_outside_candidate_mask(self):
+        record=struct.pack(">HHIIHHHH",2,0,12,24,3,2,2,5)+b"\xa0\x40\0\0"+b"\x80\x40\0\0"
+        self.assertIsNone(rp.bitplanes(record))
     def test_unsupported_record(self):
         self.assertIsNone(rp.bitplanes(b"\0"*32))
 
