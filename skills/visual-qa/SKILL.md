@@ -11,3 +11,5 @@ Read ../../references/quality-contract.md. Use `inspect`, `zoom`, `compare` and 
 Run the shared CLI from the plugin root: `python scripts/retro.py --help`. See ../../references/tooling.md for commands and dependencies.
 
 Read ../../references/historical/techniques.md (HIST-QA-01) for historical graphics review. Compare each candidate with its measured source crop before page assembly. Review semantic landmarks, contour character, relative scale, palette and native legibility. Report unresolved visual deviations separately from technical PASS; never label unreviewed elements accepted.
+
+When historical analogues are available, use the attributed atlas to study actual pixels; compare at native scale and integer zoom. Do not treat its metrics as an automatic historical authenticity score.
