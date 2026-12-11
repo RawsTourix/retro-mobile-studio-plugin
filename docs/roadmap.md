@@ -72,3 +72,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 - [x] Measure 1516 real raster resources (372 RM-37, 1144 web icons), stratify by platform/native dimensions, establish six evidence-informed reconstruction recommendations; exact analysis script tested locally and seven synthetic tests passed.
 - [ ] Extend to typography, tiles, J2ME and semantic role labels; quantify geometry/contour and color-cluster characteristics.
 - [ ] Candidate reconstruction geometry contracts, visual QA and original WAP reference acceptance.
+
+- [x] H06 geometry baseline on the same 1516 actual rasters, explicit silhouette/landmark gate, eight local synthetic tests. Reopen original WAP experiment and confirm cat shrink via approximate region metadata. CI pending.
+- [ ] H06 target-canvas mapping and explicit annotated semantic masks/landmarks, candidate reconstruction and visual comparison. True stroke-width/contour-role analysis still pending.
