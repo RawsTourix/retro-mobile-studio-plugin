@@ -1,0 +1,7 @@
+Lethal Metal (open-source Cyber Ninja derivative)
+Copyright (c) 2024 Stefan Dicu
+Stefan Dicu and Lethal Metal contributors; Iulian Agapie credited for original Cyberninja art
+https://github.com/stefandee/lethalmetal/tree/e0483c7ef81c8a95fff1822264e0d335c79ab365
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Original archive raster bytes unmodified. See LICENSE.txt.
+The author states that the open release has modified artwork, including outlines replacing originals. Individual asset dates and identity are not established.

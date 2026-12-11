@@ -1,0 +1,3387 @@
+{
+  "schema_version": 1,
+  "collection": {
+    "schema_version": 1,
+    "id": "lethalmetal",
+    "title": "Lethal Metal (open-source Cyber Ninja derivative)",
+    "repository": "stefandee/lethalmetal",
+    "revision": "e0483c7ef81c8a95fff1822264e0d335c79ab365",
+    "source": "https://github.com/stefandee/lethalmetal/tree/e0483c7ef81c8a95fff1822264e0d335c79ab365",
+    "license_file": "LICENSE-CC-BY-NC-SA.txt",
+    "license": "CC-BY-NC-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "copyright": "Copyright (c) 2024 Stefan Dicu",
+    "credits": "Stefan Dicu and Lethal Metal contributors; Iulian Agapie credited for original Cyberninja art",
+    "scope": "noncommercial research only; separate from runtime and permissive corpus",
+    "history": {
+      "development": "2003\u20132004",
+      "open_release": 2005,
+      "sourceforge": "https://sourceforge.net/projects/lethalmetal/",
+      "developer_retrospective": "https://www.pirongames.com/nostalgia-cyber-ninja-mobile-j2me/",
+      "period_announcement": "https://gamedev.net/forums/topic/340628-lethal-metal-a-j2me-gpled-jumpnrun/",
+      "warning": "The author states that the open release has modified artwork, including outlines replacing originals. Individual asset dates and identity are not established."
+    },
+    "platform": {
+      "target": "Nokia 3510i / J2ME",
+      "resolution": [
+        96,
+        65
+      ],
+      "notes": "Master build is tuned for 3510i; not a 128x128 Nokia 6610i resource pack."
+    },
+    "allowed_roots": [
+      "data",
+      "res"
+    ],
+    "extensions": [
+      ".png",
+      ".gif",
+      ".bmp"
+    ],
+    "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified"
+  },
+  "archive_sha256": "b310d220156b98f8985a0213f51abb548465c369ffea1ec4eea634c339cdf423",
+  "assets": [
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/ani1.bmp",
+      "file": "originals/data/Nokia3510i/sprites/ani1.bmp",
+      "source_path": "data/Nokia3510i/sprites/ani1.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/ani1.bmp",
+      "sha256": "3d64ea0008f376c3e9771bad9f974911095f6b247b4ca8a578199ec8f3188d1c",
+      "bytes": 3912,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          80,
+          48
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          80,
+          48
+        ],
+        "visible_pixels": 3840,
+        "transparent_pixels": 0,
+        "opaque_pixels": 3840,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/ani2.bmp",
+      "file": "originals/data/Nokia3510i/sprites/ani2.bmp",
+      "source_path": "data/Nokia3510i/sprites/ani2.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/ani2.bmp",
+      "sha256": "8d1301bafc375768c320d54ca522960f15fa4a1494d7c1b2d1545a99e4f55aa0",
+      "bytes": 6968,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          48,
+          48
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          48,
+          48
+        ],
+        "visible_pixels": 2304,
+        "transparent_pixels": 0,
+        "opaque_pixels": 2304,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/blink.bmp",
+      "file": "originals/data/Nokia3510i/sprites/blink.bmp",
+      "source_path": "data/Nokia3510i/sprites/blink.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/blink.bmp",
+      "sha256": "47c4e41580da52e24fa9e34ac425f614cf010a1e92aabe3a7a1abf4886e82826",
+      "bytes": 584,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          32,
+          16
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          32,
+          16
+        ],
+        "visible_pixels": 512,
+        "transparent_pixels": 0,
+        "opaque_pixels": 512,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/blue_flame.bmp",
+      "file": "originals/data/Nokia3510i/sprites/blue_flame.bmp",
+      "source_path": "data/Nokia3510i/sprites/blue_flame.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/blue_flame.bmp",
+      "sha256": "1d7dc41ebef1b1b1ac5806c90a3e7bcf640485c97ec610cc684062961194b592",
+      "bytes": 648,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          32,
+          18
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          32,
+          18
+        ],
+        "visible_pixels": 576,
+        "transparent_pixels": 0,
+        "opaque_pixels": 576,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/box.bmp",
+      "file": "originals/data/Nokia3510i/sprites/box.bmp",
+      "source_path": "data/Nokia3510i/sprites/box.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/box.bmp",
+      "sha256": "ecfa66a608a1cef2aecddfe8996ea69988ad744eaf8d4582305a33b4f788b1a9",
+      "bytes": 824,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          16,
+          16
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "visible_pixels": 256,
+        "transparent_pixels": 0,
+        "opaque_pixels": 256,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 2,
+        "visible_rgba_colors": 2
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/boxbullets.bmp",
+      "file": "originals/data/Nokia3510i/sprites/boxbullets.bmp",
+      "source_path": "data/Nokia3510i/sprites/boxbullets.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/boxbullets.bmp",
+      "sha256": "05ec6aaf673e054f3d12edd0d50937898e49f1f053e28866b1071e4480e54057",
+      "bytes": 2456,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          80,
+          10
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          80,
+          10
+        ],
+        "visible_pixels": 800,
+        "transparent_pixels": 0,
+        "opaque_pixels": 800,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 9,
+        "visible_rgba_colors": 9
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/bullet.bmp",
+      "file": "originals/data/Nokia3510i/sprites/bullet.bmp",
+      "source_path": "data/Nokia3510i/sprites/bullet.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/bullet.bmp",
+      "sha256": "44985554487f4d60934eed78be00c6a012207cfde91cc246bfa6cee7d2ada47c",
+      "bytes": 84,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          6,
+          1
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          6,
+          1
+        ],
+        "visible_pixels": 6,
+        "transparent_pixels": 0,
+        "opaque_pixels": 6,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 1,
+        "visible_rgba_colors": 1
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/computer.bmp",
+      "file": "originals/data/Nokia3510i/sprites/computer.bmp",
+      "source_path": "data/Nokia3510i/sprites/computer.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/computer.bmp",
+      "sha256": "562f43e316008737c51072bc7e5477433d23dd8b7cd72dd6a1f482a63055f893",
+      "bytes": 3144,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          128,
+          24
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          128,
+          24
+        ],
+        "visible_pixels": 3072,
+        "transparent_pixels": 0,
+        "opaque_pixels": 3072,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/cursor.bmp",
+      "file": "originals/data/Nokia3510i/sprites/cursor.bmp",
+      "source_path": "data/Nokia3510i/sprites/cursor.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/cursor.bmp",
+      "sha256": "81378914cea95834ceb519d9ce2b25d2c5d041c0e28a8d8a25df8f7084568765",
+      "bytes": 168,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          5,
+          7
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          5,
+          7
+        ],
+        "visible_pixels": 35,
+        "transparent_pixels": 0,
+        "opaque_pixels": 35,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/drob.bmp",
+      "file": "originals/data/Nokia3510i/sprites/drob.bmp",
+      "source_path": "data/Nokia3510i/sprites/drob.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/drob.bmp",
+      "sha256": "e0dc6b724d2e946d5273c5a33dac0f8c125291926779c730df42e8193b5c45f7",
+      "bytes": 4088,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          96,
+          14
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          96,
+          14
+        ],
+        "visible_pixels": 1344,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1344,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 12,
+        "visible_rgba_colors": 12
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/dtitle.bmp",
+      "file": "originals/data/Nokia3510i/sprites/dtitle.bmp",
+      "source_path": "data/Nokia3510i/sprites/dtitle.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/dtitle.bmp",
+      "sha256": "6deb2cea9930ee1de05ab96df6ab74cde2754c8ee80dc8f576fe4575d29895be",
+      "bytes": 5884,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          62,
+          31
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          62,
+          31
+        ],
+        "visible_pixels": 1922,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1922,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 8,
+        "visible_rgba_colors": 8
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/dtitle_bigh.bmp",
+      "file": "originals/data/Nokia3510i/sprites/dtitle_bigh.bmp",
+      "source_path": "data/Nokia3510i/sprites/dtitle_bigh.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/dtitle_bigh.bmp",
+      "sha256": "39729eb1b9828ff95978486145439f133924c5bc628af0bc81e57ba6f3c25779",
+      "bytes": 5864,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          58,
+          33
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          58,
+          33
+        ],
+        "visible_pixels": 1914,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1914,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 8,
+        "visible_rgba_colors": 8
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/elevator.bmp",
+      "file": "originals/data/Nokia3510i/sprites/elevator.bmp",
+      "source_path": "data/Nokia3510i/sprites/elevator.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/elevator.bmp",
+      "sha256": "1f061a87643580984064586b7403c23aeb73b775c42f3e90e9a449bfa8251f56",
+      "bytes": 520,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          32,
+          14
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          32,
+          14
+        ],
+        "visible_pixels": 448,
+        "transparent_pixels": 0,
+        "opaque_pixels": 448,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/explosie.bmp",
+      "file": "originals/data/Nokia3510i/sprites/explosie.bmp",
+      "source_path": "data/Nokia3510i/sprites/explosie.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/explosie.bmp",
+      "sha256": "92279fb5c0ed8cc2ac6be9de3cfb638ee17dfb72f5d7b1eeca93b6b7f472329d",
+      "bytes": 17992,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          320,
+          56
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          320,
+          56
+        ],
+        "visible_pixels": 17920,
+        "transparent_pixels": 0,
+        "opaque_pixels": 17920,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/explosie_mare.bmp",
+      "file": "originals/data/Nokia3510i/sprites/explosie_mare.bmp",
+      "source_path": "data/Nokia3510i/sprites/explosie_mare.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/explosie_mare.bmp",
+      "sha256": "a23765c2c3c6bdbbe1ab375ec8d87bc2a25ee83552037bc49b0bee4482e9a81b",
+      "bytes": 17992,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          320,
+          56
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          320,
+          56
+        ],
+        "visible_pixels": 17920,
+        "transparent_pixels": 0,
+        "opaque_pixels": 17920,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/explosie_mica.bmp",
+      "file": "originals/data/Nokia3510i/sprites/explosie_mica.bmp",
+      "source_path": "data/Nokia3510i/sprites/explosie_mica.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/explosie_mica.bmp",
+      "sha256": "2b7b075e93255f61abfad3870bd5151d993b7f2eccd2e0c7c189a5adf34bb7ee",
+      "bytes": 4552,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          160,
+          28
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          160,
+          28
+        ],
+        "visible_pixels": 4480,
+        "transparent_pixels": 0,
+        "opaque_pixels": 4480,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/font.bmp",
+      "file": "originals/data/Nokia3510i/sprites/font.bmp",
+      "source_path": "data/Nokia3510i/sprites/font.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/font.bmp",
+      "sha256": "144aa294edda1cf1ba6ed9d33f8534c44f0827463572d830d4f07c8b6447ed51",
+      "bytes": 11144,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          410,
+          9
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          410,
+          9
+        ],
+        "visible_pixels": 3690,
+        "transparent_pixels": 0,
+        "opaque_pixels": 3690,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/game.png",
+      "file": "originals/data/Nokia3510i/sprites/game.png",
+      "source_path": "data/Nokia3510i/sprites/game.png",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/game.png",
+      "sha256": "f3f819af4ccebfe6c6fa26135c2629a11d13a9ccf9360d95b4544e84407dac5e",
+      "bytes": 3657,
+      "format": "PNG",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          12,
+          12
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          12,
+          12
+        ],
+        "visible_pixels": 144,
+        "transparent_pixels": 0,
+        "opaque_pixels": 144,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 6,
+        "visible_rgba_colors": 6
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/health.bmp",
+      "file": "originals/data/Nokia3510i/sprites/health.bmp",
+      "source_path": "data/Nokia3510i/sprites/health.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/health.bmp",
+      "sha256": "7ab6eaf57499187b476c0600b112740069e9323a7ae09e805c18fbb0821ffe98",
+      "bytes": 2456,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          80,
+          10
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          80,
+          10
+        ],
+        "visible_pixels": 800,
+        "transparent_pixels": 0,
+        "opaque_pixels": 800,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 11,
+        "visible_rgba_colors": 11
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/ibullets.bmp",
+      "file": "originals/data/Nokia3510i/sprites/ibullets.bmp",
+      "source_path": "data/Nokia3510i/sprites/ibullets.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/ibullets.bmp",
+      "sha256": "a0e3ef4f25592de202d251bd55e27181f1c1e7ae219855f30d3a62b31abf93b7",
+      "bytes": 224,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          7,
+          7
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          7,
+          7
+        ],
+        "visible_pixels": 49,
+        "transparent_pixels": 0,
+        "opaque_pixels": 49,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 8,
+        "visible_rgba_colors": 8
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/ihealth.bmp",
+      "file": "originals/data/Nokia3510i/sprites/ihealth.bmp",
+      "source_path": "data/Nokia3510i/sprites/ihealth.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/ihealth.bmp",
+      "sha256": "457d3b4da3f1796883899222026a8840a4de7bc82a720c826bd9250619afe1e2",
+      "bytes": 176,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          6,
+          6
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          6,
+          6
+        ],
+        "visible_pixels": 36,
+        "transparent_pixels": 0,
+        "opaque_pixels": 36,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 9,
+        "visible_rgba_colors": 9
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/impact.bmp",
+      "file": "originals/data/Nokia3510i/sprites/impact.bmp",
+      "source_path": "data/Nokia3510i/sprites/impact.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/impact.bmp",
+      "sha256": "7c7f08ede84e92c0db8d79233f61501036c7c8c738210aa7f8734eaa5c1aac7d",
+      "bytes": 360,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          24,
+          12
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          24,
+          12
+        ],
+        "visible_pixels": 288,
+        "transparent_pixels": 0,
+        "opaque_pixels": 288,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/label_2.bmp",
+      "file": "originals/data/Nokia3510i/sprites/label_2.bmp",
+      "source_path": "data/Nokia3510i/sprites/label_2.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/label_2.bmp",
+      "sha256": "552f55514b34979cd6e5f6d852ce5ed954c7be88f54b9368264e17407dab846e",
+      "bytes": 1732,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          51,
+          31
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          51,
+          31
+        ],
+        "visible_pixels": 1581,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1581,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 15,
+        "visible_rgba_colors": 15
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/li01.bmp",
+      "file": "originals/data/Nokia3510i/sprites/li01.bmp",
+      "source_path": "data/Nokia3510i/sprites/li01.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/li01.bmp",
+      "sha256": "1f61111bc941e7fcc0fdde61de1f32fe9d6142702c82f7b3113817ad5d574eb6",
+      "bytes": 152,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          8,
+          4
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          8,
+          4
+        ],
+        "visible_pixels": 32,
+        "transparent_pixels": 0,
+        "opaque_pixels": 32,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 5,
+        "visible_rgba_colors": 5
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/li02.bmp",
+      "file": "originals/data/Nokia3510i/sprites/li02.bmp",
+      "source_path": "data/Nokia3510i/sprites/li02.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/li02.bmp",
+      "sha256": "cffc4fc13cb25e332f16da1c74b5200e8cfa10a93d354624b8e1d056ba9732cc",
+      "bytes": 80,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          4,
+          2
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          4,
+          2
+        ],
+        "visible_pixels": 8,
+        "transparent_pixels": 0,
+        "opaque_pixels": 8,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 6,
+        "visible_rgba_colors": 6
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/loading.bmp",
+      "file": "originals/data/Nokia3510i/sprites/loading.bmp",
+      "source_path": "data/Nokia3510i/sprites/loading.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/loading.bmp",
+      "sha256": "59e21e1466ac0840bf8e244c46d9524544e970d9c3db2bf21b645d51414b2529",
+      "bytes": 920,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          31,
+          9
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          31,
+          9
+        ],
+        "visible_pixels": 279,
+        "transparent_pixels": 0,
+        "opaque_pixels": 279,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/mine.bmp",
+      "file": "originals/data/Nokia3510i/sprites/mine.bmp",
+      "source_path": "data/Nokia3510i/sprites/mine.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/mine.bmp",
+      "sha256": "55750be8b554f2282c29dd35e9ee47b1eb171bd7906bdbc4580398e8fc17291e",
+      "bytes": 316,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          48,
+          5
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          48,
+          5
+        ],
+        "visible_pixels": 240,
+        "transparent_pixels": 0,
+        "opaque_pixels": 240,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/mninja.bmp",
+      "file": "originals/data/Nokia3510i/sprites/mninja.bmp",
+      "source_path": "data/Nokia3510i/sprites/mninja.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/mninja.bmp",
+      "sha256": "814c8ea75d0846ef3e060f429320e6006bcddeaf1fb013773cc44c3b78af6dd7",
+      "bytes": 2300,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          22,
+          33
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          22,
+          33
+        ],
+        "visible_pixels": 726,
+        "transparent_pixels": 0,
+        "opaque_pixels": 726,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 11,
+        "visible_rgba_colors": 11
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/n.bmp",
+      "file": "originals/data/Nokia3510i/sprites/n.bmp",
+      "source_path": "data/Nokia3510i/sprites/n.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/n.bmp",
+      "sha256": "0f8c6e766b64bd81be3658d496a555bd7a0d12d295548776f11423dac8fd7ad6",
+      "bytes": 656,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          5
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          5
+        ],
+        "visible_pixels": 200,
+        "transparent_pixels": 0,
+        "opaque_pixels": 200,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 2,
+        "visible_rgba_colors": 2
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/ninja.bmp",
+      "file": "originals/data/Nokia3510i/sprites/ninja.bmp",
+      "source_path": "data/Nokia3510i/sprites/ninja.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/ninja.bmp",
+      "sha256": "0fa7107a64f28c36c283304f4131f98d8971b984813fe01e39506c069ff8feb3",
+      "bytes": 8636,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          44,
+          65
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          44,
+          65
+        ],
+        "visible_pixels": 2860,
+        "transparent_pixels": 0,
+        "opaque_pixels": 2860,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 11,
+        "visible_rgba_colors": 11
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/options.bmp",
+      "file": "originals/data/Nokia3510i/sprites/options.bmp",
+      "source_path": "data/Nokia3510i/sprites/options.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/options.bmp",
+      "sha256": "8e60a461a11a5e7480fce19ac0fc7d7ab282b1afd64b4d5f1b8a68f9bb63cc71",
+      "bytes": 9884,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          35,
+          91
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          35,
+          91
+        ],
+        "visible_pixels": 3185,
+        "transparent_pixels": 0,
+        "opaque_pixels": 3185,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/player.bmp",
+      "file": "originals/data/Nokia3510i/sprites/player.bmp",
+      "source_path": "data/Nokia3510i/sprites/player.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/player.bmp",
+      "sha256": "77f518faa647092f66ca22ecb22059c5e21400e9709e1000ed31aec8b32f7339",
+      "bytes": 48072,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          1500,
+          32
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          1500,
+          32
+        ],
+        "visible_pixels": 48000,
+        "transparent_pixels": 0,
+        "opaque_pixels": 48000,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/player_coldet.bmp",
+      "file": "originals/data/Nokia3510i/sprites/player_coldet.bmp",
+      "source_path": "data/Nokia3510i/sprites/player_coldet.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/player_coldet.bmp",
+      "sha256": "93eb73d6c858eb8efee917ea6afd5ce51b3152989c491995398e503a037f9590",
+      "bytes": 1624,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          18,
+          28
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          18,
+          28
+        ],
+        "visible_pixels": 504,
+        "transparent_pixels": 0,
+        "opaque_pixels": 504,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 2,
+        "visible_rgba_colors": 2
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/r2arms.bmp",
+      "file": "originals/data/Nokia3510i/sprites/r2arms.bmp",
+      "source_path": "data/Nokia3510i/sprites/r2arms.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/r2arms.bmp",
+      "sha256": "4a306b236de53c4927f11655a6509468ded528c21a52c7f1808a26ed50b1c5f7",
+      "bytes": 464,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          26,
+          14
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          26,
+          14
+        ],
+        "visible_pixels": 364,
+        "transparent_pixels": 0,
+        "opaque_pixels": 364,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/r2body.bmp",
+      "file": "originals/data/Nokia3510i/sprites/r2body.bmp",
+      "source_path": "data/Nokia3510i/sprites/r2body.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/r2body.bmp",
+      "sha256": "5841720242e300b7fc945f66de8a8bf18320b2d852cf55ce76b79bc573d72094",
+      "bytes": 216,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          14,
+          9
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          14,
+          9
+        ],
+        "visible_pixels": 126,
+        "transparent_pixels": 0,
+        "opaque_pixels": 126,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/r2head.bmp",
+      "file": "originals/data/Nokia3510i/sprites/r2head.bmp",
+      "source_path": "data/Nokia3510i/sprites/r2head.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/r2head.bmp",
+      "sha256": "4172d0dc16a03b7b80818cc21eefe0c264a8dedbca693b1020f2b3b531c37146",
+      "bytes": 192,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          24,
+          5
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          24,
+          5
+        ],
+        "visible_pixels": 120,
+        "transparent_pixels": 0,
+        "opaque_pixels": 120,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/red_flame.bmp",
+      "file": "originals/data/Nokia3510i/sprites/red_flame.bmp",
+      "source_path": "data/Nokia3510i/sprites/red_flame.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/red_flame.bmp",
+      "sha256": "d0c43a8203bfd6dcb494e9bbe8364b71a5d8f04601d39ec262184df291f84ec3",
+      "bytes": 864,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          44,
+          18
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          44,
+          18
+        ],
+        "visible_pixels": 792,
+        "transparent_pixels": 0,
+        "opaque_pixels": 792,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/rob.bmp",
+      "file": "originals/data/Nokia3510i/sprites/rob.bmp",
+      "source_path": "data/Nokia3510i/sprites/rob.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/rob.bmp",
+      "sha256": "210fe88b59b6b99dacd5eae535e00c978c6169bf565504b2992ed51242750f4a",
+      "bytes": 18776,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          96,
+          65
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          96,
+          65
+        ],
+        "visible_pixels": 6240,
+        "transparent_pixels": 0,
+        "opaque_pixels": 6240,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 2,
+        "visible_rgba_colors": 2
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/robot.bmp",
+      "file": "originals/data/Nokia3510i/sprites/robot.bmp",
+      "source_path": "data/Nokia3510i/sprites/robot.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/robot.bmp",
+      "sha256": "444da11b4880ae6bfd63aff83697e858aa879ba72c5df515e23f0ca643d36210",
+      "bytes": 11904,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          347,
+          34
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          347,
+          34
+        ],
+        "visible_pixels": 11798,
+        "transparent_pixels": 0,
+        "opaque_pixels": 11798,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/shooter.bmp",
+      "file": "originals/data/Nokia3510i/sprites/shooter.bmp",
+      "source_path": "data/Nokia3510i/sprites/shooter.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/shooter.bmp",
+      "sha256": "fce6d426da0815f7d855965a3f4e64538b94923ff9ca1a7555d0b7106a2e19a8",
+      "bytes": 33208,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          869,
+          38
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          869,
+          38
+        ],
+        "visible_pixels": 33022,
+        "transparent_pixels": 0,
+        "opaque_pixels": 33022,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/tiles.bmp",
+      "file": "originals/data/Nokia3510i/sprites/tiles.bmp",
+      "source_path": "data/Nokia3510i/sprites/tiles.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/tiles.bmp",
+      "sha256": "141b0ca99a8e64bf595892ea76c392240a441bc2a3b3313ee5cbabc373915308",
+      "bytes": 2360,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          48,
+          16
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          48,
+          16
+        ],
+        "visible_pixels": 768,
+        "transparent_pixels": 0,
+        "opaque_pixels": 768,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 4,
+        "visible_rgba_colors": 4
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/Nokia3510i/sprites/weapon2.bmp",
+      "file": "originals/data/Nokia3510i/sprites/weapon2.bmp",
+      "source_path": "data/Nokia3510i/sprites/weapon2.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/Nokia3510i/sprites/weapon2.bmp",
+      "sha256": "5c758368abcd4f8f82006babaad533066c2db9d5c6b4a1bbe96800dc4099ad16",
+      "bytes": 1186,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          10,
+          9
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          10,
+          9
+        ],
+        "visible_pixels": 90,
+        "transparent_pixels": 0,
+        "opaque_pixels": 90,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 4,
+        "visible_rgba_colors": 4
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/ed_ammo.bmp",
+      "file": "originals/data/tools/eddie/ed_ammo.bmp",
+      "source_path": "data/tools/eddie/ed_ammo.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/ed_ammo.bmp",
+      "sha256": "d105d2ed513b0453e98d1398be6557d291052189a9cac16bd13f83ad844b5bc6",
+      "bytes": 4856,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          40
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "visible_pixels": 1600,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1600,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 25,
+        "visible_rgba_colors": 25
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/ed_automatic_elevator.bmp",
+      "file": "originals/data/tools/eddie/ed_automatic_elevator.bmp",
+      "source_path": "data/tools/eddie/ed_automatic_elevator.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/ed_automatic_elevator.bmp",
+      "sha256": "c2d84467a12d616427334fb9f23d8bbb7158131f36a406a022ee9d7e09facf1d",
+      "bytes": 4856,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          40
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "visible_pixels": 1600,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1600,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 28,
+        "visible_rgba_colors": 28
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/ed_button.bmp",
+      "file": "originals/data/tools/eddie/ed_button.bmp",
+      "source_path": "data/tools/eddie/ed_button.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/ed_button.bmp",
+      "sha256": "1f88c1ac49976f9cd81a8c13d56ad23e088fac58f2d4a3e80ded5d304a26edce",
+      "bytes": 4856,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          40
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "visible_pixels": 1600,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1600,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 27,
+        "visible_rgba_colors": 27
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/ed_elevator.bmp",
+      "file": "originals/data/tools/eddie/ed_elevator.bmp",
+      "source_path": "data/tools/eddie/ed_elevator.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/ed_elevator.bmp",
+      "sha256": "0bf39570871e6365238807276e6a7d6238ac5a7726a05a6cb462f26737369faa",
+      "bytes": 4856,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          40
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "visible_pixels": 1600,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1600,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 27,
+        "visible_rgba_colors": 27
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/ed_health.bmp",
+      "file": "originals/data/tools/eddie/ed_health.bmp",
+      "source_path": "data/tools/eddie/ed_health.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/ed_health.bmp",
+      "sha256": "2bf9f4a9393089330ee0fea1f9f18a7a34ac8cc705ef2ac926d6861c5c219a51",
+      "bytes": 4854,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          40
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "visible_pixels": 1600,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1600,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/ed_mine.bmp",
+      "file": "originals/data/tools/eddie/ed_mine.bmp",
+      "source_path": "data/tools/eddie/ed_mine.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/ed_mine.bmp",
+      "sha256": "e18ce12a7ea1e306baf921df41758d8b2959b2c4055ee6829aea1790d57c536f",
+      "bytes": 4856,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          40
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "visible_pixels": 1600,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1600,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 13,
+        "visible_rgba_colors": 13
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/ed_prop.bmp",
+      "file": "originals/data/tools/eddie/ed_prop.bmp",
+      "source_path": "data/tools/eddie/ed_prop.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/ed_prop.bmp",
+      "sha256": "86d502fc9d461d5e5663e56d13bc1bf97406685c584af5bcbc102136cfac2da2",
+      "bytes": 4856,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          40
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "visible_pixels": 1600,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1600,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 24,
+        "visible_rgba_colors": 24
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/ed_robot.bmp",
+      "file": "originals/data/tools/eddie/ed_robot.bmp",
+      "source_path": "data/tools/eddie/ed_robot.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/ed_robot.bmp",
+      "sha256": "cc524c02ca3d642edcf152f0a7d04b6474c735e5882dc1e796171bd4f8eb725f",
+      "bytes": 4856,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          40
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "visible_pixels": 1600,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1600,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 25,
+        "visible_rgba_colors": 25
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/ed_shooter.bmp",
+      "file": "originals/data/tools/eddie/ed_shooter.bmp",
+      "source_path": "data/tools/eddie/ed_shooter.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/ed_shooter.bmp",
+      "sha256": "1b54e611a63004879a848929c79949f07c71ca83776683d6db40c48386535882",
+      "bytes": 4856,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          40
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "visible_pixels": 1600,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1600,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 25,
+        "visible_rgba_colors": 25
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/ed_slasher.bmp",
+      "file": "originals/data/tools/eddie/ed_slasher.bmp",
+      "source_path": "data/tools/eddie/ed_slasher.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/ed_slasher.bmp",
+      "sha256": "99de6bf4d9feec7f8fcee9bb6cead6efb11c73d862e7a1c26e98e4c9551f5ad0",
+      "bytes": 4856,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          40
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "visible_pixels": 1600,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1600,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 25,
+        "visible_rgba_colors": 25
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/ed_trigger_endlevel.bmp",
+      "file": "originals/data/tools/eddie/ed_trigger_endlevel.bmp",
+      "source_path": "data/tools/eddie/ed_trigger_endlevel.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/ed_trigger_endlevel.bmp",
+      "sha256": "fbb0565f53042170e289a707f9e03b79dec1e381b6ccb4cc81e5f40a8bfaca97",
+      "bytes": 4856,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          40
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "visible_pixels": 1600,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1600,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 42,
+        "visible_rgba_colors": 42
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/ed_trigger_savegame.bmp",
+      "file": "originals/data/tools/eddie/ed_trigger_savegame.bmp",
+      "source_path": "data/tools/eddie/ed_trigger_savegame.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/ed_trigger_savegame.bmp",
+      "sha256": "544d5d6ab7dc24f349a3e49cb772ec0d221a4cf5cc2a7f802b7e949706dadb2e",
+      "bytes": 4856,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          40
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "visible_pixels": 1600,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1600,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 42,
+        "visible_rgba_colors": 42
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/ed_trigger_text.bmp",
+      "file": "originals/data/tools/eddie/ed_trigger_text.bmp",
+      "source_path": "data/tools/eddie/ed_trigger_text.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/ed_trigger_text.bmp",
+      "sha256": "e52f8190e946318f5f43b1cdd9eeada873e515a87a7c7ca55c61aef9e8f24ba8",
+      "bytes": 4856,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          40
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "visible_pixels": 1600,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1600,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 45,
+        "visible_rgba_colors": 45
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/ed_weapon.bmp",
+      "file": "originals/data/tools/eddie/ed_weapon.bmp",
+      "source_path": "data/tools/eddie/ed_weapon.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/ed_weapon.bmp",
+      "sha256": "6bf2cab1fefb4de8a694d007728c289a26df6418a081613bf01b0fe8d8d1a9ca",
+      "bytes": 3294,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          27
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          27
+        ],
+        "visible_pixels": 1080,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1080,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 561,
+        "visible_rgba_colors": 561
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/main_ammo.bmp",
+      "file": "originals/data/tools/eddie/main_ammo.bmp",
+      "source_path": "data/tools/eddie/main_ammo.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/main_ammo.bmp",
+      "sha256": "9df305f5936a6db3ed2eff8911869843322ada029a850e815e954e39bcdaebb3",
+      "bytes": 376,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          10,
+          10
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          10,
+          10
+        ],
+        "visible_pixels": 100,
+        "transparent_pixels": 0,
+        "opaque_pixels": 100,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 6,
+        "visible_rgba_colors": 6
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/main_anim1.bmp",
+      "file": "originals/data/tools/eddie/main_anim1.bmp",
+      "source_path": "data/tools/eddie/main_anim1.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/main_anim1.bmp",
+      "sha256": "71a7258f479c4fd112da096d4a8119f691a56b87484f8e80928a4ea0161ea822",
+      "bytes": 1208,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          8,
+          48
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          8,
+          48
+        ],
+        "visible_pixels": 384,
+        "transparent_pixels": 0,
+        "opaque_pixels": 384,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/main_anim2.bmp",
+      "file": "originals/data/tools/eddie/main_anim2.bmp",
+      "source_path": "data/tools/eddie/main_anim2.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/main_anim2.bmp",
+      "sha256": "edafe1c8ca9dbb5bd40be8bac8efabb3ff2f3b0991f2d9faa544c4f50d17f9d9",
+      "bytes": 2360,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          16,
+          48
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          16,
+          48
+        ],
+        "visible_pixels": 768,
+        "transparent_pixels": 0,
+        "opaque_pixels": 768,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/main_automatic_elevator.bmp",
+      "file": "originals/data/tools/eddie/main_automatic_elevator.bmp",
+      "source_path": "data/tools/eddie/main_automatic_elevator.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/main_automatic_elevator.bmp",
+      "sha256": "950cf811f0b6dfb801c73f505699bbbe492b5e085c132d4d61d3880673494f9b",
+      "bytes": 1400,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          32,
+          14
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          32,
+          14
+        ],
+        "visible_pixels": 448,
+        "transparent_pixels": 0,
+        "opaque_pixels": 448,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 4,
+        "visible_rgba_colors": 4
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/main_button.bmp",
+      "file": "originals/data/tools/eddie/main_button.bmp",
+      "source_path": "data/tools/eddie/main_button.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/main_button.bmp",
+      "sha256": "a869d6442cb8474901d993252c612b2a87df71bc0d7915b5bdc5b374e9f08862",
+      "bytes": 1208,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          16,
+          24
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          16,
+          24
+        ],
+        "visible_pixels": 384,
+        "transparent_pixels": 0,
+        "opaque_pixels": 384,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/main_elevator.bmp",
+      "file": "originals/data/tools/eddie/main_elevator.bmp",
+      "source_path": "data/tools/eddie/main_elevator.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/main_elevator.bmp",
+      "sha256": "8d6d2962b1ad38ac126a1e2894ff8a23f9809e2ac7f8460d974caac564421e54",
+      "bytes": 1400,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          32,
+          14
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          32,
+          14
+        ],
+        "visible_pixels": 448,
+        "transparent_pixels": 0,
+        "opaque_pixels": 448,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/main_enemy_robot.bmp",
+      "file": "originals/data/tools/eddie/main_enemy_robot.bmp",
+      "source_path": "data/tools/eddie/main_enemy_robot.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/main_enemy_robot.bmp",
+      "sha256": "bc1b16e4a8e6f1b0b12d67bc9ec939ba43e1f86648e9ad24823bbf7cf0b827bd",
+      "bytes": 2744,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          31,
+          28
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          31,
+          28
+        ],
+        "visible_pixels": 868,
+        "transparent_pixels": 0,
+        "opaque_pixels": 868,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/main_enemy_shooter.bmp",
+      "file": "originals/data/tools/eddie/main_enemy_shooter.bmp",
+      "source_path": "data/tools/eddie/main_enemy_shooter.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/main_enemy_shooter.bmp",
+      "sha256": "08d7d6abd946fc9367dd093e08c4e387eff2251aee1928c58e542fe128e73603",
+      "bytes": 2436,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          22,
+          35
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          22,
+          35
+        ],
+        "visible_pixels": 770,
+        "transparent_pixels": 0,
+        "opaque_pixels": 770,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/main_enemy_slasher.bmp",
+      "file": "originals/data/tools/eddie/main_enemy_slasher.bmp",
+      "source_path": "data/tools/eddie/main_enemy_slasher.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/main_enemy_slasher.bmp",
+      "sha256": "9d5a51ffc2a63e945906f023408eb0298ee9b5b404e694cf9e4f5eca73a82d30",
+      "bytes": 1496,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          26,
+          18
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          26,
+          18
+        ],
+        "visible_pixels": 468,
+        "transparent_pixels": 0,
+        "opaque_pixels": 468,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 3,
+        "visible_rgba_colors": 3
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/main_health.bmp",
+      "file": "originals/data/tools/eddie/main_health.bmp",
+      "source_path": "data/tools/eddie/main_health.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/main_health.bmp",
+      "sha256": "13c2daaef67da8bbaeba27e6ee0a5ce413d442c2bf985d88f0e9ca6be7526d32",
+      "bytes": 376,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          10,
+          10
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          10,
+          10
+        ],
+        "visible_pixels": 100,
+        "transparent_pixels": 0,
+        "opaque_pixels": 100,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 10,
+        "visible_rgba_colors": 10
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/main_mine.bmp",
+      "file": "originals/data/tools/eddie/main_mine.bmp",
+      "source_path": "data/tools/eddie/main_mine.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/main_mine.bmp",
+      "sha256": "9cd7b9f5b7e3278ae943ccece1cba89e53490241473f28dff4b6ad8cdc7f538f",
+      "bytes": 200,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          8,
+          6
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          8,
+          6
+        ],
+        "visible_pixels": 48,
+        "transparent_pixels": 0,
+        "opaque_pixels": 48,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 2,
+        "visible_rgba_colors": 2
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/main_player.bmp",
+      "file": "originals/data/tools/eddie/main_player.bmp",
+      "source_path": "data/tools/eddie/main_player.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/main_player.bmp",
+      "sha256": "792744b2aea81be0a244283f1e1a53ee1d26ca358de4cff28886982f966da44e",
+      "bytes": 1624,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          18,
+          28
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          18,
+          28
+        ],
+        "visible_pixels": 504,
+        "transparent_pixels": 0,
+        "opaque_pixels": 504,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 4,
+        "visible_rgba_colors": 4
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/main_weapon.bmp",
+      "file": "originals/data/tools/eddie/main_weapon.bmp",
+      "source_path": "data/tools/eddie/main_weapon.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/main_weapon.bmp",
+      "sha256": "1992c8cde32c9fc9f41989cc678c4bf77251b6e74d663086815ff52c5ae743c3",
+      "bytes": 376,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          10,
+          10
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          10,
+          10
+        ],
+        "visible_pixels": 100,
+        "transparent_pixels": 0,
+        "opaque_pixels": 100,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 2,
+        "visible_rgba_colors": 2
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/playerpos.bmp",
+      "file": "originals/data/tools/eddie/playerpos.bmp",
+      "source_path": "data/tools/eddie/playerpos.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/playerpos.bmp",
+      "sha256": "bd14c0bd2a9016d3c508ef8bd673cc36376a2b577f3afe9dfeabc6b8d18ad788",
+      "bytes": 4856,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          40,
+          40
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "visible_pixels": 1600,
+        "transparent_pixels": 0,
+        "opaque_pixels": 1600,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 28,
+        "visible_rgba_colors": 28
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/eddie/tileset.bmp",
+      "file": "originals/data/tools/eddie/tileset.bmp",
+      "source_path": "data/tools/eddie/tileset.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/eddie/tileset.bmp",
+      "sha256": "8ce99610a4fd71088e1b85d64c0adbf6492a9d9e9cbb5c7951d5d422944d3d98",
+      "bytes": 79928,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          208,
+          128
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          208,
+          128
+        ],
+        "visible_pixels": 26624,
+        "transparent_pixels": 0,
+        "opaque_pixels": 26624,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 15,
+        "visible_rgba_colors": 15
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:data/tools/glyph_select.bmp",
+      "file": "originals/data/tools/glyph_select.bmp",
+      "source_path": "data/tools/glyph_select.bmp",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/data/tools/glyph_select.bmp",
+      "sha256": "13172c4213f3d604a7e42eecf526c17a1cb078d31cf16c8334567b23f57239ca",
+      "bytes": 2816,
+      "format": "BMP",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          30,
+          30
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          30,
+          30
+        ],
+        "visible_pixels": 900,
+        "transparent_pixels": 0,
+        "opaque_pixels": 900,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 2,
+        "visible_rgba_colors": 2
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:res/Nokia3510i_opt/jar/game.png",
+      "file": "originals/res/Nokia3510i_opt/jar/game.png",
+      "source_path": "res/Nokia3510i_opt/jar/game.png",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/res/Nokia3510i_opt/jar/game.png",
+      "sha256": "f3f819af4ccebfe6c6fa26135c2629a11d13a9ccf9360d95b4544e84407dac5e",
+      "bytes": 3657,
+      "format": "PNG",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          12,
+          12
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          12,
+          12
+        ],
+        "visible_pixels": 144,
+        "transparent_pixels": 0,
+        "opaque_pixels": 144,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 6,
+        "visible_rgba_colors": 6
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    },
+    {
+      "id": "lethalmetal:res/Nokia3510i_ref/jar/game.png",
+      "file": "originals/res/Nokia3510i_ref/jar/game.png",
+      "source_path": "res/Nokia3510i_ref/jar/game.png",
+      "source_url": "https://github.com/stefandee/lethalmetal/blob/e0483c7ef81c8a95fff1822264e0d335c79ab365/res/Nokia3510i_ref/jar/game.png",
+      "sha256": "f3f819af4ccebfe6c6fa26135c2629a11d13a9ccf9360d95b4544e84407dac5e",
+      "bytes": 3657,
+      "format": "PNG",
+      "frames": 1,
+      "metrics_first_frame": {
+        "native_size": [
+          12,
+          12
+        ],
+        "visible_bounds_xyxy": [
+          0,
+          0,
+          12,
+          12
+        ],
+        "visible_pixels": 144,
+        "transparent_pixels": 0,
+        "opaque_pixels": 144,
+        "partial_alpha_pixels": 0,
+        "visible_rgb_colors": 6,
+        "visible_rgba_colors": 6
+      },
+      "license": "CC-BY-NC-SA-4.0",
+      "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified",
+      "reuse_scope": "noncommercial research; not runtime"
+    }
+  ],
+  "inventory": [
+    {
+      "path": "data/Nokia3510i/data01.txt",
+      "bytes": 40,
+      "extension": ".txt"
+    },
+    {
+      "path": "data/Nokia3510i/data02.txt",
+      "bytes": 182,
+      "extension": ".txt"
+    },
+    {
+      "path": "data/Nokia3510i/data03.txt",
+      "bytes": 326,
+      "extension": ".txt"
+    },
+    {
+      "path": "data/Nokia3510i/data04.txt",
+      "bytes": 73,
+      "extension": ".txt"
+    },
+    {
+      "path": "data/Nokia3510i/data05.txt",
+      "bytes": 89,
+      "extension": ".txt"
+    },
+    {
+      "path": "data/Nokia3510i/maps/map1.map",
+      "bytes": 891,
+      "extension": ".map"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.amr",
+      "bytes": 1378,
+      "extension": ".amr"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.emy",
+      "bytes": 26,
+      "extension": ".emy"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.emy.hex",
+      "bytes": 52,
+      "extension": ".hex"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.imy",
+      "bytes": 113,
+      "extension": ".imy"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.imy.hex",
+      "bytes": 238,
+      "extension": ".hex"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.imy10",
+      "bytes": 117,
+      "extension": ".imy10"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.imy10.hex",
+      "bytes": 244,
+      "extension": ".hex"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.info",
+      "bytes": 112,
+      "extension": ".info"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.mid",
+      "bytes": 174,
+      "extension": ".mid"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.mid0",
+      "bytes": 162,
+      "extension": ".mid0"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.mmf.1",
+      "bytes": 146,
+      "extension": ".1"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.mmf.2",
+      "bytes": 146,
+      "extension": ".2"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.mmf.3",
+      "bytes": 190,
+      "extension": ".3"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.motbin",
+      "bytes": 64,
+      "extension": ".motbin"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.nokia",
+      "bytes": 52,
+      "extension": ".nokia"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.noktxt",
+      "bytes": 104,
+      "extension": ".noktxt"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.rtttl",
+      "bytes": 98,
+      "extension": ".rtttl"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.sagem.10",
+      "bytes": 73,
+      "extension": ".10"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.sagem.21",
+      "bytes": 48,
+      "extension": ".21"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.spf",
+      "bytes": 138,
+      "extension": ".spf"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.spmidi",
+      "bytes": 196,
+      "extension": ".spmidi"
+    },
+    {
+      "path": "data/Nokia3510i/sounds/theme1.wav",
+      "bytes": 86110,
+      "extension": ".wav"
+    },
+    {
+      "path": "data/Nokia3510i/sprites.txt",
+      "bytes": 556,
+      "extension": ".txt"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/ani1.bmp",
+      "bytes": 3912,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/ani1.dat",
+      "bytes": 129,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/ani2.actions",
+      "bytes": 112,
+      "extension": ".actions"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/ani2.bmp",
+      "bytes": 6968,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/ani2.dat",
+      "bytes": 77,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/blink.bmp",
+      "bytes": 584,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/blink.dat",
+      "bytes": 51,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/blue_flame.bmp",
+      "bytes": 648,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/blue_flame.dat",
+      "bytes": 51,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/box.bmp",
+      "bytes": 824,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/boxbullets.bmp",
+      "bytes": 2456,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/boxbullets.dat",
+      "bytes": 207,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/bullet.bmp",
+      "bytes": 84,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/bullet.dat",
+      "bytes": 23,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/computer.bmp",
+      "bytes": 3144,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/computer.dat",
+      "bytes": 52,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/cursor.bmp",
+      "bytes": 168,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/cursor.dat",
+      "bytes": 23,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/drob.bmp",
+      "bytes": 4088,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/drob.dat",
+      "bytes": 25,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/dtitle.bmp",
+      "bytes": 5884,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/dtitle.dat",
+      "bytes": 25,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/dtitle.psd",
+      "bytes": 23176,
+      "extension": ".psd"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/dtitle_bigh.bmp",
+      "bytes": 5864,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/elevator.bmp",
+      "bytes": 520,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/elevator.dat",
+      "bytes": 25,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/explosie.bmp",
+      "bytes": 17992,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/explosie.dat",
+      "bytes": 218,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/explosie_mare.bmp",
+      "bytes": 17992,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/explosie_mica.bmp",
+      "bytes": 4552,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/explosie_mica.dat",
+      "bytes": 186,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/font.bmp",
+      "bytes": 11144,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/font.dat",
+      "bytes": 2126,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/game.png",
+      "bytes": 3657,
+      "extension": ".png"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/health.bmp",
+      "bytes": 2456,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/health.dat",
+      "bytes": 203,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/ibullets.bmp",
+      "bytes": 224,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/ibullets.dat",
+      "bytes": 23,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/ihealth.bmp",
+      "bytes": 176,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/ihealth.dat",
+      "bytes": 23,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/impact.bmp",
+      "bytes": 360,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/impact.dat",
+      "bytes": 50,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/label_2.bmp",
+      "bytes": 1732,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/label_2.dat",
+      "bytes": 25,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/li01.bmp",
+      "bytes": 152,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/li01.dat",
+      "bytes": 46,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/li02.bmp",
+      "bytes": 80,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/li02.dat",
+      "bytes": 46,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/loading.bmp",
+      "bytes": 920,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/loading.dat",
+      "bytes": 24,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/logo.jpg",
+      "bytes": 5617,
+      "extension": ".jpg"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/mine.bmp",
+      "bytes": 316,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/mine.dat",
+      "bytes": 147,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/mninja.bmp",
+      "bytes": 2300,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/mninja.dat",
+      "bytes": 25,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/mytileset.dat",
+      "bytes": 1,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/n.bmp",
+      "bytes": 656,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/n.dat",
+      "bytes": 245,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/ninja.bmp",
+      "bytes": 8636,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/ninja.dat",
+      "bytes": 25,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/options.bmp",
+      "bytes": 9884,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/options.dat",
+      "bytes": 179,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/player.actions",
+      "bytes": 5685,
+      "extension": ".actions"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/player.bmp",
+      "bytes": 48072,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/player.dat",
+      "bytes": 2007,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/player_coldet.bmp",
+      "bytes": 1624,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/r2arms.bmp",
+      "bytes": 464,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/r2arms.dat",
+      "bytes": 96,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/r2body.actions",
+      "bytes": 205,
+      "extension": ".actions"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/r2body.bmp",
+      "bytes": 216,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/r2body.dat",
+      "bytes": 24,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/r2head.bmp",
+      "bytes": 192,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/r2head.dat",
+      "bytes": 49,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/red_flame.bmp",
+      "bytes": 864,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/red_flame.dat",
+      "bytes": 51,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/rob.bmp",
+      "bytes": 18776,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/rob.dat",
+      "bytes": 25,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/robot.actions",
+      "bytes": 1153,
+      "extension": ".actions"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/robot.bmp",
+      "bytes": 11904,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/robot.dat",
+      "bytes": 295,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/shooter.actions",
+      "bytes": 2355,
+      "extension": ".actions"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/shooter.bmp",
+      "bytes": 33208,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/shooter.dat",
+      "bytes": 900,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/tiles.bmp",
+      "bytes": 2360,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/tiles.dat",
+      "bytes": 77,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/tileset.dat",
+      "bytes": 27,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/weapon2.bmp",
+      "bytes": 1186,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/Nokia3510i/sprites/weapon2.dat",
+      "bytes": 20,
+      "extension": ".dat"
+    },
+    {
+      "path": "data/Nokia3510i/strings/Strings_EN.xml",
+      "bytes": 765,
+      "extension": ".xml"
+    },
+    {
+      "path": "data/Nokia3510i/strings/Strings_FR.xml",
+      "bytes": 811,
+      "extension": ".xml"
+    },
+    {
+      "path": "data/Nokia3510i/test/Player.spr",
+      "bytes": 16229,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/Shooter.spr",
+      "bytes": 14553,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/ani1.spr",
+      "bytes": 1011,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/ani2.spr",
+      "bytes": 1187,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/blink.spr",
+      "bytes": 153,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/blue_flame.spr",
+      "bytes": 238,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/boxbullets.spr",
+      "bytes": 493,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/bullet.spr",
+      "bytes": 16,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/computer.spr",
+      "bytes": 411,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/cursor.spr",
+      "bytes": 37,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/drob.spr",
+      "bytes": 718,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/dtitle.spr",
+      "bytes": 995,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/elevator.spr",
+      "bytes": 243,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/explosie_mica.spr",
+      "bytes": 850,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/font.spr",
+      "bytes": 2237,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/health.spr",
+      "bytes": 499,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/ibullets.spr",
+      "bytes": 59,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/ihealth.spr",
+      "bytes": 55,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/impact.spr",
+      "bytes": 121,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/li01.spr",
+      "bytes": 43,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/li02.spr",
+      "bytes": 40,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/mine.spr",
+      "bytes": 179,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/mninja.spr",
+      "bytes": 406,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/n.spr",
+      "bytes": 188,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/r2arms.spr",
+      "bytes": 205,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/r2body.spr",
+      "bytes": 82,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/r2head.spr",
+      "bytes": 87,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/red_flame.spr",
+      "bytes": 271,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/test/tiles.spr",
+      "bytes": 422,
+      "extension": ".spr"
+    },
+    {
+      "path": "data/Nokia3510i/tileset/tid4.dat16",
+      "bytes": 13428,
+      "extension": ".dat16"
+    },
+    {
+      "path": "data/tools/eddie/4boxes.arch",
+      "bytes": 19,
+      "extension": ".arch"
+    },
+    {
+      "path": "data/tools/eddie/ed_ammo.bmp",
+      "bytes": 4856,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/ed_automatic_elevator.bmp",
+      "bytes": 4856,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/ed_button.bmp",
+      "bytes": 4856,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/ed_elevator.bmp",
+      "bytes": 4856,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/ed_health.bmp",
+      "bytes": 4854,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/ed_mine.bmp",
+      "bytes": 4856,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/ed_prop.bmp",
+      "bytes": 4856,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/ed_robot.bmp",
+      "bytes": 4856,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/ed_shooter.bmp",
+      "bytes": 4856,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/ed_slasher.bmp",
+      "bytes": 4856,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/ed_trigger_endlevel.bmp",
+      "bytes": 4856,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/ed_trigger_savegame.bmp",
+      "bytes": 4856,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/ed_trigger_text.bmp",
+      "bytes": 4856,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/ed_weapon.bmp",
+      "bytes": 3294,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/itemrepository.txt",
+      "bytes": 316,
+      "extension": ".txt"
+    },
+    {
+      "path": "data/tools/eddie/main_ammo.bmp",
+      "bytes": 376,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/main_anim1.bmp",
+      "bytes": 1208,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/main_anim2.bmp",
+      "bytes": 2360,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/main_automatic_elevator.bmp",
+      "bytes": 1400,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/main_button.bmp",
+      "bytes": 1208,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/main_elevator.bmp",
+      "bytes": 1400,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/main_enemy_robot.bmp",
+      "bytes": 2744,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/main_enemy_shooter.bmp",
+      "bytes": 2436,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/main_enemy_slasher.bmp",
+      "bytes": 1496,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/main_health.bmp",
+      "bytes": 376,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/main_mine.bmp",
+      "bytes": 200,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/main_player.bmp",
+      "bytes": 1624,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/main_weapon.bmp",
+      "bytes": 376,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/playerpos.bmp",
+      "bytes": 4856,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/tileset.bmp",
+      "bytes": 79928,
+      "extension": ".bmp"
+    },
+    {
+      "path": "data/tools/eddie/tileset.txt",
+      "bytes": 3056,
+      "extension": ".txt"
+    },
+    {
+      "path": "data/tools/glyph_select.bmp",
+      "bytes": 2816,
+      "extension": ".bmp"
+    },
+    {
+      "path": "res/Nokia3510i_opt/01.data",
+      "bytes": 31054,
+      "extension": ".data"
+    },
+    {
+      "path": "res/Nokia3510i_opt/02.data",
+      "bytes": 5532,
+      "extension": ".data"
+    },
+    {
+      "path": "res/Nokia3510i_opt/03.data",
+      "bytes": 3820,
+      "extension": ".data"
+    },
+    {
+      "path": "res/Nokia3510i_opt/04.data",
+      "bytes": 4459,
+      "extension": ".data"
+    },
+    {
+      "path": "res/Nokia3510i_opt/jad/LethalMetal.jad",
+      "bytes": 266,
+      "extension": ".jad"
+    },
+    {
+      "path": "res/Nokia3510i_opt/jad/index.wml",
+      "bytes": 473,
+      "extension": ".wml"
+    },
+    {
+      "path": "res/Nokia3510i_opt/jar/01.data",
+      "bytes": 31054,
+      "extension": ".data"
+    },
+    {
+      "path": "res/Nokia3510i_opt/jar/02.data",
+      "bytes": 5532,
+      "extension": ".data"
+    },
+    {
+      "path": "res/Nokia3510i_opt/jar/03.data",
+      "bytes": 3820,
+      "extension": ".data"
+    },
+    {
+      "path": "res/Nokia3510i_opt/jar/04.data",
+      "bytes": 2237,
+      "extension": ".data"
+    },
+    {
+      "path": "res/Nokia3510i_opt/jar/05.data",
+      "bytes": 357,
+      "extension": ".data"
+    },
+    {
+      "path": "res/Nokia3510i_opt/jar/game.png",
+      "bytes": 3657,
+      "extension": ".png"
+    },
+    {
+      "path": "res/Nokia3510i_opt/jar/map1.map",
+      "bytes": 891,
+      "extension": ".map"
+    },
+    {
+      "path": "res/Nokia3510i_opt/jar/sound.nokia",
+      "bytes": 52,
+      "extension": ".nokia"
+    },
+    {
+      "path": "res/Nokia3510i_opt/jar/tid4.dat16",
+      "bytes": 13428,
+      "extension": ".dat16"
+    },
+    {
+      "path": "res/Nokia3510i_opt/manifest/MANIFEST.MF",
+      "bytes": 259,
+      "extension": ".mf"
+    },
+    {
+      "path": "res/Nokia3510i_ref/jad/LethalMetal.jad",
+      "bytes": 266,
+      "extension": ".jad"
+    },
+    {
+      "path": "res/Nokia3510i_ref/jad/index.wml",
+      "bytes": 473,
+      "extension": ".wml"
+    },
+    {
+      "path": "res/Nokia3510i_ref/jar/01.data",
+      "bytes": 31054,
+      "extension": ".data"
+    },
+    {
+      "path": "res/Nokia3510i_ref/jar/02.data",
+      "bytes": 5532,
+      "extension": ".data"
+    },
+    {
+      "path": "res/Nokia3510i_ref/jar/03.data",
+      "bytes": 3820,
+      "extension": ".data"
+    },
+    {
+      "path": "res/Nokia3510i_ref/jar/04.data",
+      "bytes": 4459,
+      "extension": ".data"
+    },
+    {
+      "path": "res/Nokia3510i_ref/jar/game.png",
+      "bytes": 3657,
+      "extension": ".png"
+    },
+    {
+      "path": "res/Nokia3510i_ref/jar/map1.map",
+      "bytes": 891,
+      "extension": ".map"
+    },
+    {
+      "path": "res/Nokia3510i_ref/jar/sound.nokia",
+      "bytes": 52,
+      "extension": ".nokia"
+    },
+    {
+      "path": "res/Nokia3510i_ref/jar/tid4.dat16",
+      "bytes": 13428,
+      "extension": ".dat16"
+    },
+    {
+      "path": "res/Nokia3510i_ref/manifest/MANIFEST.MF",
+      "bytes": 259,
+      "extension": ".mf"
+    }
+  ]
+}
