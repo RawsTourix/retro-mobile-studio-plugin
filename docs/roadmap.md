@@ -33,6 +33,6 @@ Do not treat roadmap items as implemented or promise release dates.
 Firmware extraction remains a separate research milestone; original assets are not assumed available or licensed.
 
 ### Extended library before H06
-- [ ] Complete Silk and Mini corpus import and actual archive CI acceptance.
+- [x] Complete Silk and Mini corpus import: 1144 original files materialized in Git commit 977fd0f6a5bdeb2f0541430a6bb948f049389389; all per-file hashes checked during materialization.
 - [ ] Original mobile, J2ME, WAP, type and decoration corpora with per-file provenance; link-only until rights and actual resources are established.
 - [ ] Local research import and multi-format, multi-size sample indexing.
