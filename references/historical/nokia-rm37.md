@@ -1,0 +1,36 @@
+# Nokia 6610i RM-37 offline firmware research
+
+Scope: source acquisition and read-only inspection of a lawfully obtained distribution file, not handset access or a flashing tool. Do not run legacy installers, modify firmware or upload proprietary images. Keep any downloaded firmware, intermediate data, extracted rasters and reports in ignored work/ or outside the checkout.
+
+## Source register
+
+- [DCT4 archive](https://nbpfan.bs0dd.net/index.php?dir=intres%2Ffirm%2FOFP_DCT4&lang=eng&page=cfil): lists RM-37_DP_ver_7_0_mcusw_04_20.exe (45.01 MB), and two update packages. Archive listing only.
+- [Flash files archive](https://firmware.center/firmware/Nokia/6610i%20%28RM-37%29/Flash%20Files/): lists RM-037 v.04.40 6610i.rar (7187 KB). Direct download attempt from chat runtime failed; no bytes or hashes verified.
+- [Version register](https://www.unlockme.co.uk/softwareversions/): RM-37 4.40 dated 28 November 2005. Third-party reference, not a signed manufacturer release record.
+- [2005 file naming evidence](https://www.elektroda.pl/rtvforum/topic317716.html): examples of RM-37 4.10 MCU/PPM/CNT naming. Do not confuse 6610 (NHL-4U) with 6610i (RM-37).
+
+## Tool matrix
+
+- [predeftool](https://github.com/gtrxAC/predeftool): author explicitly excludes S40v1 custom PPM filesystem; useful research lead for packaging but not a verified 6610i extractor.
+- [PPModd public release](https://nokiafree.org/forums/archive/index.php/t-84111.html): period DCT4/TIKU resource tool. Model support, availability and binary safety not verified. Do not run unknown executable in host environment.
+- [DCT4 firmware research](https://github.com/sp00nznet/nokia-recomp/blob/main/docs/FIRMWARE-FORMAT.md): Nokia 6100 container/descrambling work. Different model. No RM-37 acceptance.
+- [DCT3 font exporter](https://github.com/PJMOR/export-dct3-font): documented DCT3 glyph export; DCT4 compatibility only a hypothesis for a decoded PPM.
+- [NokiaPort 2002 PPM structure](https://nokiaport.de/RE/?p=ppm): DCT3 example with checksum, big-endian chunk length and four-byte name. Do not apply this layout to DCT4 without verifying actual decoded files.
+
+## Read-only first pass
+
+```
+python scripts/nokia_firmware_scan.py --input work/rm37/ppm.bin --out-dir work/rm37/scan
+```
+
+An optional --extract-local writes byte-exact carved PNG/GIFs to the local output directory. The tool does not accept a device handle, execute packages, decrypt, decompress proprietary formats, parse Nokia font tables, identify glyphs or write back. It reports PPM/FONT/ANIM etc. signatures as candidates. A DCT3-length hypothesis is not a validated chunk boundary. It verifies PNG chunk CRCs and walks GIF block boundaries, then decodes each frame with Pillow before reporting a standard-image candidate. It does not search JPEG/WBMP, encrypted data or proprietary bitmaps. No hits is not evidence that the resource is absent.
+
+## Acceptance gates
+
+1. Obtain a specific RM-37 distribution file from a lawful source; record actual SHA-256 and exact version.
+2. Inspect archive membership without running installer. Separate MCU, PPM and CNT; record hashes and locale evidence.
+3. Test scanner on each offline input. If raw signatures absent, investigate documented container/descrambling separately, then re-scan.
+4. Validate decoded PPM boundaries against independent tooling before interpreting FONT/ANIM. Identify formats and pixel/glyph metadata; never infer system role from a magic string.
+5. Keep original images local until rights established. Publish only methodology, synthetic fixtures and appropriately reviewed non-proprietary metadata.
+
+Current state: first-pass scanner and synthetic tests only. No actual RM-37 archive has been acquired, decoded or extracted. No device contact.
