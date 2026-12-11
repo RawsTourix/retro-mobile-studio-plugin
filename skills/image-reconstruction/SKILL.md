@@ -17,3 +17,5 @@ For structural reference digitization, read ../../references/reference-digitizat
 Before authoring reconstructed elements, read ../../references/historical/techniques.md (HIST-ICON-02, HIST-SPRITE-01, HIST-QA-01). For miniature icons follow ../../references/historical/reconstruct-mini-icon.md. Freeze measured target bounds and semantic landmarks before drawing, and keep failed visual candidates draft. Historical analogues guide technique, not replacement of reference geometry.
 
 For a matching miniature-icon category, generate a historical sample atlas using `scripts/historical_atlas.py` as documented in ../../references/historical/atlas.md. Inspect source crop and native samples separately. A sample is a technique reference, not a replacement for measured geometry.
+
+For additional reference samples, consult ../../references/historical/library.md and collections.json. Distinguish actual downloaded raster assets from link-only historical collections. If the extended library exists, select relevant samples with `scripts/reference_library.py search`; never replace the source's landmarks or proportions.
