@@ -11,3 +11,5 @@ Read ../../references/reconstruction.md. Identify whether input is a native rast
 Run the shared CLI from the plugin root: `python scripts/retro.py --help`. See ../../references/tooling.md for commands and dependencies.
 
 For axis-aligned integer-scaled element crops, optionally run `python scripts/grid.py crop.png --output grid-report.json`. Read ../../references/grid-analysis.md; treat candidate lattices as hypotheses, not proof of native resolution. Abstention is a valid result.
+
+For structural reference digitization, read ../../references/reference-digitization.md. Use `scripts/digitize_reference.py` with explicit measured regions and separate target dimensions, then author native sprites and assemble them with `scripts/render_page.py`. Analysis crops are not finished assets. Preserve reference aspect ratio; a static raster page is not a WML emulator.
