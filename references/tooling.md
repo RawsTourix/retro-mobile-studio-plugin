@@ -16,3 +16,6 @@ Pixel map JSON uses {"palette":{".":null,"X":"#253548"},"rows":[".XX.","XXXX"]}.
 
 ## Package tooling
 `python scripts/build_plugin.py --output dist/retro-mobile-studio-0.2.0.zip` creates a public-safe runtime ZIP. It does not validate the full official plugin schema or install the plugin. See `docs/build.md` in the source repository.
+
+## Reference digitization
+`python scripts/digitize_reference.py --input work/reference.png --spec work/spec.json --out-dir work/analysis` prepares crops and reports. `python scripts/render_page.py --layout work/layout.json --out-dir work/composed` assembles native assets without resampling. See `reference-digitization.md` for both example manifests.
