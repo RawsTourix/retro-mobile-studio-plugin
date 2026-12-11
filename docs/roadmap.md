@@ -3,8 +3,8 @@
 ## 0.1.x — baseline and reproducibility
 - [x] Six skills and shared Python CLI.
 - [x] Initial device profile and quality contract.
-- [ ] CI on supported Python versions; browser integration test separate from unit tests.
-- [ ] Reproducible plugin packaging and public-safe synthetic fixtures.
+- [ ] CI on supported Python versions; browser integration test separate from unit tests (configured in 0.1.1 candidate; verify results on exact commit before closing).
+- [ ] Reproducible plugin packaging and public-safe synthetic fixtures (implemented in 0.1.1 candidate; CI acceptance pending).
 - [ ] Define licensing and contribution policy with maintainer.
 
 ## 0.2 — grid reconstruction
