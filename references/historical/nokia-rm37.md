@@ -85,3 +85,11 @@ python scripts/rm37_anim_blocks.py --input work/rm37/rm-3704.40e --out-dir work/
 ```
 
 Core functions were exercised on the actual PPM using an independent local driver; exact repository CLI and synthetic CI acceptance remain pending. All proprietary input and output must stay local.
+
+### Complete observed raster decoding (RM-37 4.40)
+
+The remaining five formats are now decoded. 0105 is an MSB-first stream of one-bit values followed by 7-bit run counts; 0205 uses one-bit values followed by 3-bit run counts. Counts are literal, not count-minus-one. 0B05, 0C05, 0D05 use the same variable-length RLE control syntax as 0E, with symbol widths 1, 2, 4 bits respectively (0E uses 8). Pack decoded symbols MSB-first into the declared row bytes. Check decoded byte length, zero tail, row padding, and monochrome mask containment.
+
+Independent local decoder acceptance on the actual PPM with SHA-256 ca46ed173b8cf237cf06ff6897a0af7cafd38c9f87fd2a56edcde17ed3e6b9bb: all 656/656 raster references in 247 records decoded, covering 454 distinct (record, raster offset) locations and 372 distinct (dimensions, mode, pixels, mask) tuples. Per format: 0005=55, 0105=1, 0205=9, 0583=28, 0983=318, 0B05=8, 0C05=7, 0D05=5, 0E05=6, 0E83=214, 0F05=1, 0F83=4. No unsupported raster references. All five previously rejected icons 015, 022, 103, 121, 179 now render coherently. 237 unique tuples have a stored mask. A private local export contains native PNG previews, decoded byte streams, separate packed mask bytes and reference-to-raster mapping; ZIP CRC, pixel/mask SHA-256 and PNG dimensions were checked. It is not committed.
+
+This completes the observed raster compression formats for this particular PPM, not every Nokia firmware or the animation engine. Mask polarity, active theme selection, command playback behavior and timing remain unverified. The exact committed CLI still needs real-file acceptance; the independent local experiment established the decoding rules. Synthetic regression tests extend the existing decoder for all five newly supported formats. No firmware or proprietary graphics are published.
