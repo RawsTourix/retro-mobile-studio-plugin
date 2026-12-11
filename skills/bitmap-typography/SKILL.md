@@ -11,3 +11,5 @@ Read ../../references/pixel-art.md. Transcribe visible text with uncertainty for
 Run the shared CLI from the plugin root: `python scripts/retro.py --help`. See ../../references/tooling.md for commands and dependencies.
 
 Read ../../references/historical/techniques.md (HIST-TYPE-01). Treat custom lettering and browser text separately; measure glyph bounds and stroke weight before authoring. Historical font tutorials are not evidence for exact Nokia system glyphs.
+
+In a full repository checkout, inspect `library/historical/fonts/x11-misc-fixed/` and `library/historical/extended-index.json` when present. See ../../references/historical/extended-library.md; use `scripts/extended_references.py specimen` for native BDF comparisons. These are historical X11 fonts, not Nokia glyphs. Do not substitute one for a custom wordmark without checking reference geometry.

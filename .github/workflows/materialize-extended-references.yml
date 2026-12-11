@@ -1,0 +1,51 @@
+name: Verify extended historical references
+on:
+  push:
+    branches: [dev/mobile-font-references]
+    paths:
+      - '.github/workflows/materialize-extended-references.yml'
+      - 'library/historical/fonts/**'
+      - 'library/historical/tiles/**'
+      - 'library/historical/extended-index.json'
+  pull_request:
+    paths:
+      - 'library/historical/fonts/**'
+      - 'library/historical/tiles/**'
+      - 'library/historical/extended-index.json'
+      - 'scripts/extended_references.py'
+      - '.github/workflows/materialize-extended-references.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - name: Verify committed extended reference files
+        run: |
+          python - <<'PY'
+          import hashlib,json,sys
+          from pathlib import Path
+          sys.path.insert(0,'scripts')
+          from extended_references import verify_font,specimen
+          root=Path('library/historical')
+          index=json.loads((root/'extended-index.json').read_text())
+          expected=set()
+          for a in index['assets']:
+              p=root/a['file']
+              assert p.resolve().is_relative_to(root.resolve())
+              raw=p.read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==a['sha256']
+              if a['kind']=='bitmap_font':
+                  assert verify_font(a,raw)==a['analysis']
+                  specimen(raw,'RawsTourix WAP')
+              expected.add(p)
+          actual={p for d in ('fonts','tiles') for p in (root/d).rglob('*') if p.is_file()}
+          assert expected==actual
+          print('Verified',len(actual),'committed extended reference assets')
+          PY
