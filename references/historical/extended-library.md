@@ -18,3 +18,5 @@ Lethal Metal/Cyberninja is a genuine Series 40 J2ME project developed in 2003–
 
 ## Storage and acceptance
 Import reviewed sources only using `python scripts/extended_references.py import-reviewed --library library/historical`. The script validates the six Git blob hashes and embedded licenses, parses BDF metrics, checks PNG format and records file hashes. It refuses overwrite. The materialization job commits only the two new directories and extended index. An actual committed snapshot is required before claiming that the resources exist locally. The portable plugin retains its existing small icon corpus; no third-party BDF or PNG assets added to its runtime ZIP in this phase.
+
+The original eight files were committed at `3e4c66342a8155a095ce7600057ae2850157817c`. The materialization workflow has been replaced by read-only verification after the initial import. The extended index is now present in Git.
