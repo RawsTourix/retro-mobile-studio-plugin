@@ -47,3 +47,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] Acquire and inspect user-supplied RM-37 4.40 archive offline; validate 12 PPM section checksums. New narrow parser and synthetic tests added; exact-CLI real-file acceptance pending.
 - [ ] Full ANIM palette/compositing and FONT glyph decoding; 247 structural ANIM records and 40 candidate bitplanes identified offline.
+
+- [x] Decode observed RM-37 D4_FONT glyph-group structure and 23 vertical bitmap matrices; 5017 codepoint mappings across 14 records. Real FONT section specimens generated locally; synthetic CI pending.
+- [ ] Confirm font advance and style assignments against device screenshots; decode remaining ANIM formats without guessing colors.
