@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "fonts": [
+    {
+      "id": "x11-4x6",
+      "kind": "bitmap_font",
+      "file": "fonts/x11-misc-fixed/4x6.bdf",
+      "url": "https://raw.githubusercontent.com/IT-Studio-Rech/bdf-fonts/23a38b9c0c6c215c7c406c56c80295090fda3348/4x6.bdf",
+      "source": "https://github.com/IT-Studio-Rech/bdf-fonts/blob/23a38b9c0c6c215c7c406c56c80295090fda3348/4x6.bdf",
+      "revision": "23a38b9c0c6c215c7c406c56c80295090fda3348",
+      "git_blob_sha1": "259e61fcc1c48bc28b2e0b03b9bd987ce76a5efa",
+      "cell": [
+        4,
+        6
+      ],
+      "revision_year": 2002,
+      "year_basis": "BDF embedded revision comment, not first design date",
+      "creator": "X11 misc-fixed contributors; Unicode revisions coordinated by Markus Kuhn",
+      "license": "Public domain (embedded BDF COPYRIGHT)",
+      "platform": "X11 terminal; not Nokia",
+      "tags": [
+        "font",
+        "bitmap",
+        "typography",
+        "latin",
+        "cyrillic"
+      ]
+    },
+    {
+      "id": "x11-5x7",
+      "kind": "bitmap_font",
+      "file": "fonts/x11-misc-fixed/5x7.bdf",
+      "url": "https://raw.githubusercontent.com/IT-Studio-Rech/bdf-fonts/23a38b9c0c6c215c7c406c56c80295090fda3348/5x7.bdf",
+      "source": "https://github.com/IT-Studio-Rech/bdf-fonts/blob/23a38b9c0c6c215c7c406c56c80295090fda3348/5x7.bdf",
+      "revision": "23a38b9c0c6c215c7c406c56c80295090fda3348",
+      "git_blob_sha1": "d350138b247184a747a5590bf09090042934ed1b",
+      "cell": [
+        5,
+        7
+      ],
+      "revision_year": 2006,
+      "year_basis": "BDF embedded revision comment, not first design date",
+      "creator": "X11 misc-fixed contributors; Unicode revisions coordinated by Markus Kuhn",
+      "license": "Public domain (embedded BDF COPYRIGHT)",
+      "platform": "X11 terminal; not Nokia",
+      "tags": [
+        "font",
+        "bitmap",
+        "typography",
+        "latin",
+        "cyrillic"
+      ]
+    },
+    {
+      "id": "x11-5x8",
+      "kind": "bitmap_font",
+      "file": "fonts/x11-misc-fixed/5x8.bdf",
+      "url": "https://raw.githubusercontent.com/IT-Studio-Rech/bdf-fonts/23a38b9c0c6c215c7c406c56c80295090fda3348/5x8.bdf",
+      "source": "https://github.com/IT-Studio-Rech/bdf-fonts/blob/23a38b9c0c6c215c7c406c56c80295090fda3348/5x8.bdf",
+      "revision": "23a38b9c0c6c215c7c406c56c80295090fda3348",
+      "git_blob_sha1": "d14b630f55c1bfa7edc3b59285ea19d957306acb",
+      "cell": [
+        5,
+        8
+      ],
+      "revision_year": 2006,
+      "year_basis": "BDF embedded revision comment, not first design date",
+      "creator": "X11 misc-fixed contributors; Unicode revisions coordinated by Markus Kuhn",
+      "license": "Public domain (embedded BDF COPYRIGHT)",
+      "platform": "X11 terminal; not Nokia",
+      "tags": [
+        "font",
+        "bitmap",
+        "typography",
+        "latin",
+        "cyrillic"
+      ]
+    },
+    {
+      "id": "x11-6x9",
+      "kind": "bitmap_font",
+      "file": "fonts/x11-misc-fixed/6x9.bdf",
+      "url": "https://raw.githubusercontent.com/IT-Studio-Rech/bdf-fonts/23a38b9c0c6c215c7c406c56c80295090fda3348/6x9.bdf",
+      "source": "https://github.com/IT-Studio-Rech/bdf-fonts/blob/23a38b9c0c6c215c7c406c56c80295090fda3348/6x9.bdf",
+      "revision": "23a38b9c0c6c215c7c406c56c80295090fda3348",
+      "git_blob_sha1": "9fd9d846b2686bb31f54c9a51db59653bbcf3f6e",
+      "cell": [
+        6,
+        9
+      ],
+      "revision_year": 2006,
+      "year_basis": "BDF embedded revision comment, not first design date",
+      "creator": "X11 misc-fixed contributors; Unicode revisions coordinated by Markus Kuhn",
+      "license": "Public domain (embedded BDF COPYRIGHT)",
+      "platform": "X11 terminal; not Nokia",
+      "tags": [
+        "font",
+        "bitmap",
+        "typography",
+        "latin",
+        "cyrillic"
+      ]
+    },
+    {
+      "id": "x11-6x10",
+      "kind": "bitmap_font",
+      "file": "fonts/x11-misc-fixed/6x10.bdf",
+      "url": "https://raw.githubusercontent.com/IT-Studio-Rech/bdf-fonts/23a38b9c0c6c215c7c406c56c80295090fda3348/6x10.bdf",
+      "source": "https://github.com/IT-Studio-Rech/bdf-fonts/blob/23a38b9c0c6c215c7c406c56c80295090fda3348/6x10.bdf",
+      "revision": "23a38b9c0c6c215c7c406c56c80295090fda3348",
+      "git_blob_sha1": "d2eef6089b650c34ad196708f1c8bbac36822caf",
+      "cell": [
+        6,
+        10
+      ],
+      "revision_year": 2006,
+      "year_basis": "BDF embedded revision comment, not first design date",
+      "creator": "X11 misc-fixed contributors; Unicode revisions coordinated by Markus Kuhn",
+      "license": "Public domain (embedded BDF COPYRIGHT)",
+      "platform": "X11 terminal; not Nokia",
+      "tags": [
+        "font",
+        "bitmap",
+        "typography",
+        "latin",
+        "cyrillic"
+      ]
+    },
+    {
+      "id": "x11-6x12",
+      "kind": "bitmap_font",
+      "file": "fonts/x11-misc-fixed/6x12.bdf",
+      "url": "https://raw.githubusercontent.com/IT-Studio-Rech/bdf-fonts/23a38b9c0c6c215c7c406c56c80295090fda3348/6x12.bdf",
+      "source": "https://github.com/IT-Studio-Rech/bdf-fonts/blob/23a38b9c0c6c215c7c406c56c80295090fda3348/6x12.bdf",
+      "revision": "23a38b9c0c6c215c7c406c56c80295090fda3348",
+      "git_blob_sha1": "e28da29a4186438dbb09bc5f9754f5c65869cfcf",
+      "cell": [
+        6,
+        12
+      ],
+      "revision_year": 2008,
+      "year_basis": "BDF embedded revision comment, not first design date",
+      "creator": "X11 misc-fixed contributors; Unicode revisions coordinated by Markus Kuhn",
+      "license": "Public domain (embedded BDF COPYRIGHT)",
+      "platform": "X11 terminal; not Nokia",
+      "tags": [
+        "font",
+        "bitmap",
+        "typography",
+        "latin",
+        "cyrillic"
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "id": "surt-town-2009",
+      "kind": "tilesheet",
+      "file": "tiles/surt-2009/town_tiles.png",
+      "url": "https://opengameart.org/sites/default/files/town_tiles.png",
+      "source": "https://opengameart.org/content/town-tiles",
+      "creator": "surt",
+      "year": 2009,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "platform": "2D game art; not Nokia",
+      "tags": [
+        "town",
+        "tiles",
+        "architecture",
+        "decoration"
+      ]
+    },
+    {
+      "id": "surt-forest-2009",
+      "kind": "tilesheet",
+      "file": "tiles/surt-2009/forest_tiles.png",
+      "url": "https://opengameart.org/sites/default/files/forest_tiles.png",
+      "source": "https://opengameart.org/content/forest-tiles",
+      "creator": "surt",
+      "year": 2009,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "platform": "2D game art; not Nokia",
+      "tags": [
+        "forest",
+        "tiles",
+        "trees",
+        "plants",
+        "nature",
+        "decoration"
+      ]
+    }
+  ],
+  "mobile_research": [
+    {
+      "id": "lethal-metal",
+      "source": "https://github.com/stefandee/lethalmetal/tree/e0483c7ef81c8a95fff1822264e0d335c79ab365",
+      "revision": "e0483c7ef81c8a95fff1822264e0d335c79ab365",
+      "title": "Lethal Metal / Cyberninja",
+      "year": 2003,
+      "year_basis": "author describes 2003 art and 2004 playable build; 2005 original open-source release",
+      "platform": "Nokia Series 40 / J2ME",
+      "creator": "Iulian Agapie (original Cyberninja art); see project credits",
+      "license": "CC-BY-NC-SA-4.0 for graphics/audio, separate from GPL code",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "status": "research_link_only",
+      "notes": "Current mirror may contain outline replacements, later changes and different versions. Verify individual files, dates and rights before import; noncommercial graphics are not freely reusable for all purposes."
+    },
+    {
+      "id": "super-fx-ball",
+      "source": "https://github.com/mahmudahsan/Super-fx-ball",
+      "title": "Super FX Ball",
+      "year": 2007,
+      "platform": "J2ME",
+      "status": "research_link_only",
+      "notes": "Author states 2007 development; asset-specific license and original archive pending."
+    }
+  ]
+}
