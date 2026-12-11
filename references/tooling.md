@@ -25,3 +25,6 @@ Pixel map JSON uses {"palette":{".":null,"X":"#253548"},"rows":[".XX.","XXXX"]}.
 
 ## Historical raster samples
 `python scripts/historical_atlas.py --out-dir work/silk-atlas` produces unchanged original PNGs, atlas, index and attribution. Add `--category folder --size 14 12` for focused retrieval without resizing. See `historical/atlas.md`.
+
+## Japanese mobile pictograms
+`python scripts/mobile_pictograms.py search --topic cat` searches curated metadata only. `python scripts/mobile_pictograms.py index-local --manifest work/mobile/manifest.json --output work/mobile/index.json` indexes explicit local research files, with per-frame metrics and no copying or publishing. See `historical/mobile-pictograms.md`.
