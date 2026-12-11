@@ -23,3 +23,5 @@ Read ../../references/historical/mobile-pictograms.md for Japanese carrier and O
 For Nokia 6610i RM-37 offline firmware research, read ../../references/historical/nokia-rm37.md. Use `scripts/nokia_firmware_scan.py` only on explicitly supplied offline distribution files. A marker is not a verified chunk and a decoded PNG/GIF does not establish system role. Do not run installers, flash devices, write back or publish firmware-derived proprietary artwork.
 
 RM-37 4.40 plaintext PPM: `scripts/rm37_ppm.py` parses the measured transport and validates section checksums. ANIM row-packed planes remain candidate interpretations; FONT glyphs not decoded. Keep derived previews local; see measured source hashes in nokia-rm37.md.
+
+For RM-37 4.40 color ANIM research, `scripts/rm37_anim_color.py` decodes observed top-level 0983 prefix-coded indices and reads PALE RGB444 tables. Keep the selected palette explicit. Mask semantics and actual device theme are unverified; unsupported records are never fabricated. Local outputs only.
