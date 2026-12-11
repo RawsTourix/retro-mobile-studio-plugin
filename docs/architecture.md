@@ -18,3 +18,6 @@ Repository is the development source; private installed plugin is a separate rel
 
 ## Reproducible packaging
 `scripts/build_plugin.py` defines the public runtime payload explicitly. Unknown files are excluded rather than discovered recursively. Manifest parity, skill paths, symlinks and archive byte identity are tested independently of optional browser execution. CI tests the checkout before producing candidate artifacts; publishing and private-plugin updates are separate manual operations.
+
+## Historical evidence layer
+`references/historical/` separates source metadata (access and rights), operational technique cards, and a task recipe. Six existing skills read the relevant cards; the offline `historical_sources.py` query exposes source leads by topic. No downloaded artwork is shipped at this stage. Future licensed atlas assets must carry native dimensions, per-file provenance and attribution; source links do not grant redistribution rights.

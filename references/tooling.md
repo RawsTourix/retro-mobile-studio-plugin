@@ -15,7 +15,10 @@ python scripts/retro.py render-html index.html render.png --size 128 128
 Pixel map JSON uses {"palette":{".":null,"X":"#253548"},"rows":[".XX.","XXXX"]}. `sample-grid` is a manual candidate sampler, not automatic detection. `compare` requires equal dimensions and reports changed pixels. `validate-wml` checks XML and a limited subset only. Full device emulation and robust photographic grid recovery remain future work. An experimental integer-edge diagnostic is available: `python scripts/grid.py cropped.png --output grid-report.json`. See `grid-analysis.md`.
 
 ## Package tooling
-`python scripts/build_plugin.py --output dist/retro-mobile-studio-0.2.0.zip` creates a public-safe runtime ZIP. It does not validate the full official plugin schema or install the plugin. See `docs/build.md` in the source repository.
+`python scripts/build_plugin.py --output dist/retro-mobile-studio-0.3.0.zip` creates a public-safe runtime ZIP. It does not validate the full official plugin schema or install the plugin. See `docs/build.md` in the source repository.
 
 ## Reference digitization
 `python scripts/digitize_reference.py --input work/reference.png --spec work/spec.json --out-dir work/analysis` prepares crops and reports. `python scripts/render_page.py --layout work/layout.json --out-dir work/composed` assembles native assets without resampling. See `reference-digitization.md` for both example manifests.
+
+## Historical source catalog
+`python scripts/historical_sources.py --topic icons --topic folder` lists relevant source metadata. `--period-only` restricts results to dated period publications; `--include-leads` includes unavailable items. This searches sources, not actual raster assets. See `historical/techniques.md` and `historical/reconstruct-mini-icon.md`.

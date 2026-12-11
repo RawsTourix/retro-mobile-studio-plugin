@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-11",
+  "policy": "Source availability is not a license. No third-party assets are bundled in this phase. Conditional import requires a separate per-file rights and provenance review.",
+  "sources": [
+    {
+      "id": "mini-icons-2007",
+      "title": "How to Design Mini Icons",
+      "author": "Web Designer Wall (page attribution: Aigars Silkalns; text references N.Design Studio)",
+      "url": "https://webdesignerwall.com/tutorials/how-to-design-mini-icons",
+      "year": 2007,
+      "evidence": "period_tutorial",
+      "access": "text_reviewed",
+      "topics": [
+        "icons",
+        "outlines",
+        "palette",
+        "shading",
+        "reuse"
+      ],
+      "license": null,
+      "asset_policy": "link_only",
+      "locator": "Steps 1–8",
+      "notes": "14x14 transparent canvas, one-pixel pencil, outline-first, separate highlights/shadows, shared swatches, layer reuse. Tutorial uses interior gradients; not a prohibition on gradients."
+    },
+    {
+      "id": "nokia-wap-2002",
+      "title": "WAP Service Developer's Guide for Nokia Series 40 v1.0",
+      "author": "Nokia Corporation",
+      "url": "https://www.manualslib.com/manual/112389/Nokia-Series-40.html?page=17",
+      "year": 2002,
+      "evidence": "period_vendor_manual",
+      "access": "text_reviewed",
+      "topics": [
+        "wap",
+        "device",
+        "gif",
+        "layout",
+        "icons"
+      ],
+      "license": null,
+      "asset_policy": "link_only",
+      "locator": "p.17, sections 4.3 and 4.3.1",
+      "notes": "WBMP, static GIF87a, animated GIF89a; maximum visible static graphics area 122x96; images start own line, usable in tables; alternative text recommended. Family-level evidence, not tested on 6610i."
+    },
+    {
+      "id": "tietze-softgames",
+      "title": "Mobile Game Graphics for Softgames",
+      "author": "Christian Tietze",
+      "url": "https://christiantietze.de/portfolio/softgames/",
+      "year": 2004,
+      "year_approximate": true,
+      "evidence": "later_artist_portfolio",
+      "access": "text_reviewed",
+      "topics": [
+        "sprites",
+        "characters",
+        "banner",
+        "device",
+        "atlas"
+      ],
+      "license": null,
+      "asset_policy": "link_only",
+      "locator": "Stealth Tank; Hedoro; Lands of Gore",
+      "notes": "Artist recalls work around 2004 and lists multiple splash-screen sizes including 128x128. Portfolio describes sprite-sheet workflow. Individual artwork pixels not yet analyzed; later publication of period work."
+    },
+    {
+      "id": "silk-1-3",
+      "title": "Silk icon set 1.3",
+      "author": "Mark James",
+      "url": "https://github.com/legacy-icons/famfamfam-silk",
+      "year": null,
+      "era": "mid-2000s (exact release date pending verification)",
+      "evidence": "historical_asset_archive",
+      "access": "catalog_reviewed",
+      "topics": [
+        "icons",
+        "folder",
+        "music",
+        "games",
+        "chat",
+        "book",
+        "links",
+        "palette",
+        "atlas"
+      ],
+      "license": "CC-BY-2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "license_evidence": "https://github.com/legacy-icons/famfamfam-silk/blob/master/LICENSE.md",
+      "asset_policy": "conditional_import",
+      "locator": "Original author readme in LICENSE.md; individual PNGs",
+      "notes": "16x16 PNG icon corpus; original artwork attribution and license must accompany any import. Verify exact upstream revision, file identity, alpha characteristics and terms; not Nokia-native graphics. No asset files imported."
+    },
+    {
+      "id": "original-emoji",
+      "title": "Original Japanese emoji graphics and codes",
+      "author": "Archive maintained by Crissov; original creators vary",
+      "url": "https://github.com/Crissov/original-emoji",
+      "year": null,
+      "era": "multiple eras and providers",
+      "evidence": "historical_asset_archive",
+      "access": "catalog_reviewed",
+      "topics": [
+        "icons",
+        "characters",
+        "pictograms",
+        "atlas"
+      ],
+      "license": null,
+      "asset_policy": "link_only",
+      "locator": "Provider directories; per-file provenance pending",
+      "notes": "Archive contains multiple providers and eras, not a blanket historical date or redistribution license."
+    },
+    {
+      "id": "nfgman-2006",
+      "title": "Character Design for Mobile Devices",
+      "author": "NFGMan",
+      "url": "https://books.google.com/books?id=3wadJwAACAAJ",
+      "year": 2006,
+      "evidence": "period_book",
+      "access": "metadata_only",
+      "topics": [
+        "sprites",
+        "characters",
+        "icons",
+        "device"
+      ],
+      "license": null,
+      "asset_policy": "link_only",
+      "locator": "Bibliographic record; RotoVision, 191 pages",
+      "notes": "No chapter-level rules until lawful text is inspected."
+    },
+    {
+      "id": "henderson-pixel-font",
+      "title": "Creating a Pixel Font from scratch",
+      "author": "Cal Henderson",
+      "url": "https://www.iamcal.com/misc/fonts/pixfonttut/",
+      "year": null,
+      "evidence": "undated_tutorial",
+      "access": "partial_text_reviewed",
+      "topics": [
+        "typography",
+        "grid"
+      ],
+      "license": null,
+      "asset_policy": "link_only",
+      "locator": "Part 1: em units, DPI and pixel rasterization",
+      "notes": "Date unverified. Do not treat font design calculations as evidence for exact Nokia system glyphs. Part 2 unavailable in current review."
+    },
+    {
+      "id": "yu-basics-modern",
+      "title": "Pixel Art Tutorial: Basics",
+      "author": "Derek Yu",
+      "url": "https://derekyu.com/makegames/pixelart.html",
+      "year": null,
+      "evidence": "later_tutorial",
+      "access": "text_reviewed",
+      "topics": [
+        "icons",
+        "sprites",
+        "outlines",
+        "palette",
+        "shading"
+      ],
+      "license": null,
+      "asset_policy": "link_only",
+      "locator": "Sections 1–5, especially cleaning outlines and jaggies",
+      "notes": "Later version, not a 2000s primary source. Uses 96x96 example; adapt cautiously to tiny sprites."
+    },
+    {
+      "id": "yu-period-lead",
+      "title": "The Pixel Tutorial (historical version)",
+      "author": "Derek Yu",
+      "url": "https://www.gotoandplay.it/_articles/2006/05/pixel_p07.php",
+      "year": 2006,
+      "evidence": "unverified_lead",
+      "access": "unavailable",
+      "topics": [
+        "sprites",
+        "outlines"
+      ],
+      "license": null,
+      "asset_policy": "link_only",
+      "locator": "Archive lead only",
+      "notes": "Date suggested by URL; content not retrieved, no rules attributed."
+    },
+    {
+      "id": "penrod-lead",
+      "title": "Pixel Art / Mobile Customizations",
+      "author": "Mike Penrod",
+      "url": "https://mikepenrod.wordpress.com/category/art/2d/pixel-art/",
+      "year": null,
+      "evidence": "unverified_lead",
+      "access": "unavailable",
+      "topics": [
+        "sprites",
+        "icons",
+        "atlas"
+      ],
+      "license": null,
+      "asset_policy": "link_only",
+      "locator": "Portfolio lead",
+      "notes": "Not inspected in this review; verify work date and permission."
+    },
+    {
+      "id": "pixeljoint-lead",
+      "title": "PixelJoint tutorial thread",
+      "author": "PixelJoint contributors",
+      "url": "https://pixeljoint.com/forum/forum_posts.asp?TID=706",
+      "year": null,
+      "evidence": "unverified_lead",
+      "access": "unavailable",
+      "topics": [
+        "icons",
+        "typography",
+        "sprites"
+      ],
+      "license": null,
+      "asset_policy": "link_only",
+      "locator": "Forum thread lead",
+      "notes": "No extracted rules without readable source."
+    },
+    {
+      "id": "dan-dare-lead",
+      "title": "Mobile Phone / WAPsite Graphics",
+      "author": "Dan-Dare.org",
+      "url": "https://www.dan-dare.org/DareMobile.htm",
+      "year": null,
+      "evidence": "unverified_lead",
+      "access": "unavailable",
+      "topics": [
+        "wap",
+        "gif",
+        "banner",
+        "icons"
+      ],
+      "license": null,
+      "asset_policy": "link_only",
+      "locator": "Historic WAP graphics lead",
+      "notes": "Direct page unavailable in this review."
+    }
+  ]
+}
