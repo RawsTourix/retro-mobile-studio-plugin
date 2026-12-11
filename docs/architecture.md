@@ -15,3 +15,6 @@ Device profiles must record source and uncertainty; additional renderers must id
 
 ## Release discipline
 Repository is the development source; private installed plugin is a separate release target. Build portable packages from reviewed source. Private reference overlays require explicit inclusion and must not be committed publicly. Verify version parity, manifests, six skills, unit tests and asset references before release. Do not claim device compatibility from HTML alone.
+
+## Reproducible packaging
+`scripts/build_plugin.py` defines the public runtime payload explicitly. Unknown files are excluded rather than discovered recursively. Manifest parity, skill paths, symlinks and archive byte identity are tested independently of optional browser execution. CI tests the checkout before producing candidate artifacts; publishing and private-plugin updates are separate manual operations.

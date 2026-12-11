@@ -7,3 +7,6 @@
 
 ## Public repository import
 Historical results above refer to the private package baseline. Re-run tests from this repository before treating them as current CI evidence. Public manifest and documentation were adapted; private visual assets are excluded.
+
+## 0.1.1 development candidate
+The 0.1.0 results above are historical. New package and synthetic fixture tests must be run on the candidate commit. See GitHub Actions for observed results; no handset or installed-plugin test is implied.

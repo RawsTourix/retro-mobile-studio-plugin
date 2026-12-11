@@ -5,7 +5,7 @@
 A modular agent plugin for authentic retro mobile graphics, pixel art, image reconstruction, bitmap typography, and WAP development. Initial target: Nokia 6610i (RM-37).
 
 ## Status
-Version 0.1.0 — initial development baseline. Six skills share offline Python utilities. No hosted MCP server is required. The device-specific browser viewport and real handset compatibility still require verification. This public source version excludes private reference images and personal metadata.
+Version 0.1.1 — reproducible-build development candidate. Six skills share offline Python utilities. No hosted MCP server is required. The device-specific browser viewport and real handset compatibility still require verification. This public source version excludes private reference images and personal metadata.
 
 ## Skills
 - Image Reconstruction — geometry, element maps and candidate pixel grids.
@@ -22,7 +22,13 @@ python -m pip install -r requirements.txt
 python scripts/retro.py --help
 python -m unittest discover -s tests -v
 ```
-Optional browser rendering: install Playwright and Chromium; run the optional browser test with `RETRO_TEST_BROWSER=1`. HTML is a mockup, not a WML emulator.
+Optional browser rendering: `python -m pip install -r requirements-browser.txt`, then `python -m playwright install chromium`. Set `RETRO_TEST_BROWSER=1` and run the tests. HTML is a mockup, not a WML emulator.
+
+## Build a plugin archive
+```sh
+python scripts/build_plugin.py --output dist/retro-mobile-studio-0.1.1.zip
+```
+The builder validates manifest parity and uses an explicit public-file allowlist. ZIP entries are sorted, stored uncompressed, and have fixed timestamps and permissions; the same source bytes produce the same archive bytes. No local references, tests, caches, credentials, or arbitrary unlisted files are included. An archive is a release candidate, not evidence of successful installation. See [build and CI](docs/build.md).
 
 See [tooling](references/tooling.md), [architecture](docs/architecture.md), [roadmap](docs/roadmap.md), [quality contract](references/quality-contract.md) and [historical sources](references/sources.md). The portable plugin manifest is `plugin.json`; the compatibility manifest is `.codex-plugin/plugin.json`.
 

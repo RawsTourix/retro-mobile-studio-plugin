@@ -1,0 +1,18 @@
+{
+  "palette": {
+    ".": null,
+    "K": "#334455",
+    "P": "#dd88aa",
+    "W": "#ffffff"
+  },
+  "rows": [
+    ".KKKKKK.",
+    "KPPWWPPK",
+    "KPWWWWPK",
+    "KWWPPWWK",
+    "KWWPPWWK",
+    "KPWWWWPK",
+    "KPPWWPPK",
+    ".KKKKKK."
+  ]
+}

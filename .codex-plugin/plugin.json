@@ -17,7 +17,7 @@
     "shortDescription": "Pixel art & retro WAP"
   },
   "name": "retro-mobile-studio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Reconstruct reference graphics, create native-resolution pixel art, research legacy devices, build WML and verify retro mobile interfaces with deterministic Python tools.",
   "author": {
     "name": "Raws Tourix"

@@ -1,0 +1,100 @@
+"""Build the public runtime ZIP from an explicit, versioned allowlist."""
+import argparse
+import hashlib
+import json
+import re
+import stat
+import zipfile
+from pathlib import Path, PurePosixPath
+
+ROOT = Path(__file__).resolve().parents[1]
+SKILLS = (
+    "bitmap-typography", "device-research", "image-reconstruction",
+    "pixel-art", "visual-qa", "wap-development",
+)
+PAYLOAD = tuple(sorted((
+    "plugin.json", ".codex-plugin/plugin.json", "README.md",
+    "requirements.txt", "requirements-browser.txt",
+    "assets/icon.svg", "assets/references/README.md", "assets/templates/index.wml",
+    "docs/architecture.md", "docs/build.md", "docs/roadmap.md",
+    "references/devices/nokia-6610i.json", "references/element-map.example.json",
+    "references/pixel-art.md", "references/quality-contract.md",
+    "references/reconstruction.md", "references/sources.md",
+    "references/tooling.md", "references/wap.md",
+    "scripts/retro.py",
+    *(f"skills/{name}/SKILL.md" for name in SKILLS),
+)))
+
+def read_public(root, relative):
+    p = PurePosixPath(relative)
+    if p.is_absolute() or ".." in p.parts:
+        raise ValueError(f"Unsafe path: {relative}")
+    path = root
+    for part in p.parts:
+        path = path / part
+        if path.is_symlink():
+            raise ValueError(f"Symlink rejected: {relative}")
+    if not path.is_file():
+        raise ValueError(f"Missing regular file: {relative}")
+    return path.read_bytes()
+
+def validate(payload):
+    portable = json.loads(payload["plugin.json"])
+    compat = json.loads(payload[".codex-plugin/plugin.json"])
+    for key in ("name", "version", "description", "author", "keywords"):
+        if portable.get(key) != compat.get(key) or not portable.get(key):
+            raise ValueError(f"Manifest mismatch: {key}")
+    if portable["name"] != "retro-mobile-studio":
+        raise ValueError("Unexpected plugin name")
+    if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", portable["version"]):
+        raise ValueError("Expected numeric release version")
+    ui = portable["extensions"]["com.openai"]["interface"]
+    if ui != compat["interface"]:
+        raise ValueError("Interface manifests differ")
+    if compat.get("skills") != "./skills":
+        raise ValueError("Unexpected skill directory")
+    for key in ("logo", "composerIcon"):
+        value = ui.get(key, "")
+        if not value.startswith("./") or value[2:] not in payload:
+            raise ValueError(f"Missing manifest asset: {key}")
+    if "email" in portable["author"] or "email" in compat["author"]:
+        raise ValueError("Personal author email is not part of public manifest")
+    for name in SKILLS:
+        text = payload[f"skills/{name}/SKILL.md"].decode("utf-8")
+        parts = text.split("---", 2)
+        if len(parts) != 3 or parts[0].strip():
+            raise ValueError(f"Missing skill frontmatter: {name}")
+        fields = parts[1].splitlines()
+        if f"name: {name}" not in fields or not any(
+            line.startswith("description: ") and line[13:].strip() for line in fields
+        ):
+            raise ValueError(f"Missing or mismatched skill metadata: {name}")
+    return portable["version"]
+
+def build(root, output):
+    root = Path(root).resolve()
+    output = Path(output)
+    payload = {p: read_public(root, p) for p in PAYLOAD}
+    version = validate(payload)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    # Exclusive creation protects previous builds. ZIP_STORED avoids zlib variance.
+    with output.open("xb") as handle:
+        with zipfile.ZipFile(handle, "w", compression=zipfile.ZIP_STORED) as archive:
+            for path, content in payload.items():
+                info = zipfile.ZipInfo(path, date_time=(1980, 1, 1, 0, 0, 0))
+                info.create_system = 3
+                info.external_attr = (stat.S_IFREG | 0o644) << 16
+                info.compress_type = zipfile.ZIP_STORED
+                archive.writestr(info, content)
+    data = output.read_bytes()
+    return {"version": version, "files": len(payload), "bytes": len(data),
+            "sha256": hashlib.sha256(data).hexdigest(), "archive": str(output)}
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", required=True, type=Path)
+    args = parser.parse_args()
+    print(json.dumps(build(ROOT, args.output), indent=2))
+
+if __name__ == "__main__":
+    main()
