@@ -1,0 +1,10 @@
+name: RM-37 archive acquisition probe (manual only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  note:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Historical external download returned 403. User-supplied archive was inspected offline; no public firmware download or upload is required."

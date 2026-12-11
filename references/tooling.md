@@ -28,3 +28,6 @@ Pixel map JSON uses {"palette":{".":null,"X":"#253548"},"rows":[".XX.","XXXX"]}.
 
 ## Japanese mobile pictograms
 `python scripts/mobile_pictograms.py search --topic cat` searches curated metadata only. `python scripts/mobile_pictograms.py index-local --manifest work/mobile/manifest.json --output work/mobile/index.json` indexes explicit local research files, with per-frame metrics and no copying or publishing. See `historical/mobile-pictograms.md`.
+
+## Nokia offline inspection
+`python scripts/nokia_firmware_scan.py --input work/rm37/ppm.bin --out-dir work/rm37/scan` reports signatures and fully decoded standard PNG/GIF candidates. `--extract-local` writes exact carved bytes to ignored work only (or outside the checkout). No firmware decoding, modification, hardware access or public asset import. See `historical/nokia-rm37.md`.

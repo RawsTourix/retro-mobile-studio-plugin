@@ -13,3 +13,5 @@ Run the shared CLI from the plugin root: `python scripts/retro.py --help`. See .
 Read ../../references/historical/techniques.md (HIST-TYPE-01). Treat custom lettering and browser text separately; measure glyph bounds and stroke weight before authoring. Historical font tutorials are not evidence for exact Nokia system glyphs.
 
 In a full repository checkout, inspect `library/historical/fonts/x11-misc-fixed/` and `library/historical/extended-index.json` when present. See ../../references/historical/extended-library.md; use `scripts/extended_references.py specimen` for native BDF comparisons. These are historical X11 fonts, not Nokia glyphs. Do not substitute one for a custom wordmark without checking reference geometry.
+
+For explicitly supplied Nokia RM-37 4.40 PPM research, see ../../references/historical/nokia-rm37.md and `scripts/rm37_font.py`. The measured native bitmap decoder covers 14 font records; use local specimens to study authentic glyph geometry. Do not claim system font names, exact advance or LCD rendering without independent verification, or publish proprietary glyph files.

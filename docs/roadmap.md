@@ -44,3 +44,26 @@ Firmware extraction remains a separate research milestone; original assets are n
 - [ ] Inspect sprite sheets, animation metadata and per-file versions; do not assert original 2003 color graphics without evidence.
 
 - [ ] Japanese mobile pictogram catalog and local research index: 38 motif-level leads across three providers, five collection records; CI pending. Original artwork and per-file date/rights verification remain pending.
+
+- [x] Acquire and inspect user-supplied RM-37 4.40 archive offline; validate 12 PPM section checksums. New narrow parser and synthetic tests added; exact-CLI real-file acceptance pending.
+- [ ] Full ANIM palette/compositing and FONT glyph decoding; 247 structural ANIM records and 40 candidate bitplanes identified offline.
+
+- [x] Decode observed RM-37 D4_FONT glyph-group structure and 23 vertical bitmap matrices; 5017 codepoint mappings across 14 records. Real FONT section specimens generated locally; synthetic CI pending.
+- [ ] Confirm font advance and style assignments against device screenshots; decode remaining ANIM formats without guessing colors.
+
+- [x] Exploratory decode of all 89 top-level 0983 images with complete prefix tables and exact pixel counts; 8 PALE tables located. Production candidate CLI and eight synthetic tests added; CI and exact CLI real-file acceptance pending.
+- [ ] Decode other compression methods (including high-byte variants of 05, 0e83 and 0f83), nested animations, and confirm theme/mask semantics.
+
+- [x] Traverse all 247 RM-37 ANIM command tables; experimentally decode 626/656 raster references including 0E, 0F and 0583. All 13 startup raster blocks recovered. Candidate core and nine synthetic regression tests committed; exact CLI acceptance and CI pending.
+- [ ] Decode the remaining 30 raster references (0105/0205/0b05/0c05/0d05), verify playback and palette/mask semantics.
+
+- [x] Experimentally decode all 656/656 RM-37 4.40 ANIM raster references across 12 observed formats; 372 distinct raster/mask tuples. Private organized export verified. Decoder changes and synthetic tests committed; exact repository CLI acceptance and final CI pending.
+- [ ] Verify mask compositing, palette/theme selection and playback control/timing; do not equate complete raster decoding with complete ANIM playback.
+
+- [x] Cross-check PALE/SCHM mapping of COMM and seven schemes, identify 19 varying palette indices and 135 affected assets; validate all 237 masks against stored pixel values. Exact display core passed local acceptance; private 372 RGBA previews generated under stated hypothesis.
+- [x] Classify all 247 command sequences and generate round-trip-verified single-play startup GIF under explicit ms hypothesis.
+- [ ] Independently verify active theme, mask semantics and original timing, repeat semantics and 15 complex command sequences. Full integrated repository CLI real-file acceptance and final CI pending.
+
+- [x] Real-file acceptance of the CI52 packaged RM-37 parsers: 656/656 references, 372/372 RGBA matches, 5017 font mappings, byte-identical startup GIF.
+- [x] Inspect all 247 timelines; 39 repeat-like pairs, 15 backdrop candidates, 57 Y/X candidates; six local candidate previews. Timeline code and six tests committed, final CI pending.
+- [ ] Playback semantics require independent evidence (especially record 216 opcode 1/6, repeat counts, clipping and active theme). Do not block the pixel-art reconstruction module on full animation emulation.

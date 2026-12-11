@@ -19,3 +19,17 @@ See ../../references/historical/extended-collections.json for genuine J2ME resea
 Read ../../references/historical/mobile-research.md for the restricted Lethal Metal corpus. In a repository checkout, inspect `library/historical/research-only/lethalmetal/` if present. Distinguish the later mirror, the 2005 modified art release and the original commercial artwork. Research-only files are not default export candidates and must not enter the runtime ZIP.
 
 Read ../../references/historical/mobile-pictograms.md for Japanese carrier and Openwave WAP pictogram research. Use `scripts/mobile_pictograms.py search` for identifier-level leads. Vendor artwork is not included and rights remain unverified. Local user-supplied files may be indexed with the research-only manifest, never published automatically.
+
+For Nokia 6610i RM-37 offline firmware research, read ../../references/historical/nokia-rm37.md. Use `scripts/nokia_firmware_scan.py` only on explicitly supplied offline distribution files. A marker is not a verified chunk and a decoded PNG/GIF does not establish system role. Do not run installers, flash devices, write back or publish firmware-derived proprietary artwork.
+
+RM-37 4.40 plaintext PPM: `scripts/rm37_ppm.py` parses the measured transport and validates section checksums. ANIM row-packed planes remain candidate interpretations; FONT glyphs not decoded. Keep derived previews local; see measured source hashes in nokia-rm37.md.
+
+For RM-37 4.40 color ANIM research, `scripts/rm37_anim_color.py` decodes observed top-level 0983 prefix-coded indices and reads PALE RGB444 tables. Keep the selected palette explicit. Mask semantics and actual device theme are unverified; unsupported records are never fabricated. Local outputs only.
+
+The measured nested ANIM reader `scripts/rm37_anim_blocks.py` supports 0005, 0583, 0983, 0e05/83, and 0f05/83. Preserve the distinction between repeated references, unique decoded raster/mask pairs and actual animation frames. Never infer playback control or apply unverified mask polarity. See ../../references/historical/nokia-rm37.md.
+
+All twelve observed RM-37 4.40 ANIM raster formats are now covered by `rm37_anim_blocks.py`: the remaining 0105/0205 use literal run lengths and 0B/0C/0D use the 0E control syntax with 1/2/4-bit symbols. Independent local real-file decoding reached 656/656 references. Keep mask polarity, actual theme and playback as separate acceptance gates; private raster exports must not enter Git or the runtime ZIP.
+
+`rm37_display.py` verifies the PALE/SCHM scheme correspondence and offers opt-in mask=1 opaque composition and lossless indexed GIF previews with explicitly assumed delay units. The integrated raster CLI accepts --scheme, --apply-mask-hypothesis and --startup-preview-assume-ms. Do not equate the verified stored palette tables or GIF round-trip with verified on-device presentation. All firmware-derived images stay local.
+
+The exact CI52 runtime package passed real RM-37 PPM acceptance (656 reference hashes and 372 RGBA previews match prior independent study). `rm37_timeline.py` inspects all commands and creates bounded candidate frame sequences from a local explicit-mask display export. Opcode 4 backdrop and opcode 1/4 Y/X placement have strong data support; repeat counts, terminal behavior, clipping and timing are unverified. Refuse preview of record 216's unknown opcode 1/6 rather than guessing.
