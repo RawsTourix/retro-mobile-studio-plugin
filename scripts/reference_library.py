@@ -71,8 +71,12 @@ def scan_archive(pack,archive):
             if i.file_size>MAX_FILE:raise ValueError("Asset too large")
             data=z.read(i)
             with Image.open(io.BytesIO(data)) as im:
-                if list(im.size)!=pack["size"] or im.format!={".png":"PNG",".gif":"GIF"}[pack["extension"]]:
+                if im.format!={".png":"PNG",".gif":"GIF"}[pack["extension"]]:
+                    raise ValueError("Unexpected format: "+leaf)
+                if pack.get("size") is not None and list(im.size)!=pack["size"]:
                     raise ValueError("Unexpected format or native size: "+leaf)
+                if pack.get("size_bounds") and not all(pack["size_bounds"][0]<=n<=pack["size_bounds"][1] for n in im.size):
+                    raise ValueError("Native dimensions out of bounds: "+leaf)
                 frames=getattr(im,"n_frames",1)
                 m=metrics(im)
             # Compact index; full palette can be computed on selected assets later.
@@ -137,7 +141,10 @@ def preview(root,assets,out,zoom=4):
     out=Path(out)
     if out.exists():raise FileExistsError("Choose a new output path")
     root=Path(root).resolve()
-    cols=min(6,len(assets));cw=max(160,16*zoom+16);ch=16*zoom+48
+    cols=min(6,len(assets))
+    max_w=max(a["metrics_first_frame"]["native_size"][0] for a in assets)
+    max_h=max(a["metrics_first_frame"]["native_size"][1] for a in assets)
+    cw=max(160,max_w*zoom+16);ch=max_h*zoom+48
     sheet=Image.new("RGB",(max(480,cols*cw),((len(assets)+cols-1)//cols)*ch+44),"#f0f0f0")
     draw=ImageDraw.Draw(sheet)
     draw.text((8,4),"Silk / Mini by Mark James - see library ATTRIBUTION.txt",fill="black")
@@ -153,7 +160,7 @@ def preview(root,assets,out,zoom=4):
             pic=im.convert("RGBA").resize((im.width*zoom,im.height*zoom),Image.Resampling.NEAREST)
         x=(i%cols)*cw+8;y=(i//cols)*ch+40
         sheet.paste(pic,(x,y),pic)
-        draw.text((x,y+16*zoom+3),a["id"][:25],fill="black")
+        draw.text((x,y+max_h*zoom+3),a["id"][:25],fill="black")
     out.parent.mkdir(parents=True,exist_ok=True)
     with out.open("xb") as f:sheet.save(f,format="PNG")
 
