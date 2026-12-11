@@ -27,3 +27,5 @@ RM-37 4.40 plaintext PPM: `scripts/rm37_ppm.py` parses the measured transport an
 For RM-37 4.40 color ANIM research, `scripts/rm37_anim_color.py` decodes observed top-level 0983 prefix-coded indices and reads PALE RGB444 tables. Keep the selected palette explicit. Mask semantics and actual device theme are unverified; unsupported records are never fabricated. Local outputs only.
 
 The measured nested ANIM reader `scripts/rm37_anim_blocks.py` supports 0005, 0583, 0983, 0e05/83, and 0f05/83. Preserve the distinction between repeated references, unique decoded raster/mask pairs and actual animation frames. Never infer playback control or apply unverified mask polarity. See ../../references/historical/nokia-rm37.md.
+
+All twelve observed RM-37 4.40 ANIM raster formats are now covered by `rm37_anim_blocks.py`: the remaining 0105/0205 use literal run lengths and 0B/0C/0D use the 0E control syntax with 1/2/4-bit symbols. Independent local real-file decoding reached 656/656 references. Keep mask polarity, actual theme and playback as separate acceptance gates; private raster exports must not enter Git or the runtime ZIP.
