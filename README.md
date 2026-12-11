@@ -37,3 +37,6 @@ No proprietary Nokia firmware or third-party graphics are distributed here. Upst
 
 ## Experimental pixel-grid analysis
 Run `python scripts/grid.py crop.png --output grid-report.json` to inspect candidate integer lattices on axis-aligned enlarged pixel art. See [scope and limitations](references/grid-analysis.md). This is not a native-resolution recovery guarantee.
+
+## Structural reference digitization
+The analysis stage preserves measured reference geometry, produces region crops and reports; the separate native composition stage assembles authored sprites without resampling. See [reference digitization](references/reference-digitization.md). The real WAP design remains a private acceptance case, not a distributed fixture.
