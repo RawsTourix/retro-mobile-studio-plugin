@@ -1,0 +1,49 @@
+name: Materialize historical library (development snapshot)
+on:
+  push:
+    branches: [dev/full-reference-library]
+    paths:
+      - '.github/workflows/materialize-reference-library.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  snapshot:
+    if: github.repository == 'RawsTourix/retro-mobile-studio-plugin' && github.ref == 'refs/heads/dev/full-reference-library'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    concurrency:
+      group: historical-library-development-snapshot
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - name: Materialize originals, attribution and index from pinned collections
+        run: |
+          test ! -e library/historical
+          python scripts/reference_library.py build --download-cache work/downloads --out-dir library/historical
+      - name: Verify snapshot content and commit only the library
+        run: |
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          root = Path('library/historical')
+          index = json.loads((root / 'index.json').read_text())
+          for asset in index['assets']:
+              assert hashlib.sha256((root / asset['file']).read_bytes()).hexdigest() == asset['sha256']
+          assert len(list((root / 'originals').rglob('*.png'))) + len(list((root / 'originals').rglob('*.gif'))) == len(index['assets'])
+          print('Verified', len(index['assets']), 'original assets')
+          PY
+          git add -- library/historical/
+          git diff --cached --stat | tail -n 5
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Materialize attributed historical reference library"
+          git push origin HEAD:refs/heads/dev/full-reference-library
