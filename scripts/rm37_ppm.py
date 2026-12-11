@@ -83,11 +83,16 @@ def bitplanes(record):
     a,z=struct.unpack_from(">II",record,4)
     if a!=12 or z<=a+8 or z>len(record):return None
     w,h,k,flags=struct.unpack_from(">HHHH",record,a)
-    if flags&255!=5 or not (1<=w<=128 and 1<=h<=128):return None
+    if flags!=0x0005 or not (1<=w<=128 and 1<=h<=128):return None
     if k!=((w+7)//8)*h or a+8+k>z or z+k>len(record):return None
     if any(record[a+8+k:z]) or any(record[z+k:]):return None
+    first,second=record[a+8:a+8+k],record[z:z+k]
+    stride=(w+7)//8
+    padding=(1<<(stride*8-w))-1
+    if any((first[y*stride+stride-1]|second[y*stride+stride-1])&padding for y in range(h)):return None
+    if any(x&~y for x,y in zip(first,second)):return None
     return {"size":[w,h],"flags":f"{flags:04x}","bytes_per_plane":k,
-            "interpretation":"row-packed MSB-first candidate; palette and mask polarity unverified"},record[a+8:a+8+k],record[z:z+k]
+            "interpretation":"0005 row-packed MSB-first candidate; subset and padding checks passed; palette and mask polarity unverified"},first,second
 
 def render_plane(raw,w,h):
     stride=(w+7)//8
@@ -103,17 +108,22 @@ def analyze(data):
     sections=parse_sections(payload)
     by_name={m["name"]:b for m,b in sections}
     records=anim_entries(by_name["ANIM"])
-    candidates=[]
+    candidates=[];unsupported=[]
     for ident,record in records:
         result=bitplanes(record)
         if result:
             m,a,b=result;candidates.append((dict(m,id=f"{ident:08x}"),a,b))
+        elif len(record)>=20 and record[:8]==b"\0\2\0\0\0\0\0\x0c":
+            w,h,k,flags=struct.unpack_from(">HHHH",record,12)
+            if flags&255==5:
+                unsupported.append({"id":f"{ident:08x}","size":[w,h],"flags":f"{flags:04x}","reason":"unsupported flags or inconsistent bitplanes"})
     font=by_name["FONT"]
     if len(font)<40 or font[12:20]!=b"D4_FONT\0":raise ValueError("Unsupported FONT header")
     report={"input_sha256":hashlib.sha256(data).hexdigest(),"transport_records":count,
             "flash_base":f"{base:08x}","payload_bytes":len(payload),
             "payload_sha256":hashlib.sha256(payload).hexdigest(),"sections":[m for m,_ in sections],
             "anim_record_count":len(records),"bitplane_candidates":[m for m,_,_ in candidates],
+            "unsupported_05_records":unsupported,
             "font_count_field_candidate":u32(font,36),
             "notice":"Observed RM-37 plaintext PPM variant only. No full ANIM color decoding, glyph decoding or device validation."}
     return report,candidates
