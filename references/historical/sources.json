@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "reviewed_on": "2026-12-11",
-  "policy": "Source availability is not a license. No third-party assets are bundled in this phase. Conditional import requires a separate per-file rights and provenance review.",
+  "policy": "Source availability is not a license. The initial six Silk PNGs are included with CC BY 2.5 attribution; all additional imports require separate per-file rights and provenance review.",
   "sources": [
     {
       "id": "mini-icons-2007",
