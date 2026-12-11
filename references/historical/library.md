@@ -26,3 +26,6 @@ collections.json also lists original Japanese mobile pictograms (DoCoMo's docume
 Synthetic tests verify importer, count/license checks, byte preservation, search, preview and no-overwrite behavior. A separate CI job downloads the pinned data and builds the actual corpus; inspect that job and its artifact before claiming an imported full collection. The runtime package intentionally retains only the small existing bundled sample and the library tools.
 
 Native Mini GIF sizes vary; preserve each original logical screen, including 16x15. The first real import exposed the incorrect fixed-size assumption.
+
+## Permanent repository snapshot
+The canonical public data path is `library/historical/`, separate from runtime package files. The materialization workflow is restricted to the development branch and generates `originals/silk/`, `originals/mini/`, `licenses/`, `index.json`, and `ATTRIBUTION.txt`. A snapshot is considered present only after its files are committed and independently checked in Git. GitHub Actions artifacts are temporary convenience copies, not canonical storage. Research-only sources remain catalog links and may not be copied here without rights review.
