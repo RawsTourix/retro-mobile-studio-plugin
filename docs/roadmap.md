@@ -63,3 +63,7 @@ Firmware extraction remains a separate research milestone; original assets are n
 - [x] Cross-check PALE/SCHM mapping of COMM and seven schemes, identify 19 varying palette indices and 135 affected assets; validate all 237 masks against stored pixel values. Exact display core passed local acceptance; private 372 RGBA previews generated under stated hypothesis.
 - [x] Classify all 247 command sequences and generate round-trip-verified single-play startup GIF under explicit ms hypothesis.
 - [ ] Independently verify active theme, mask semantics and original timing, repeat semantics and 15 complex command sequences. Full integrated repository CLI real-file acceptance and final CI pending.
+
+- [x] Real-file acceptance of the CI52 packaged RM-37 parsers: 656/656 references, 372/372 RGBA matches, 5017 font mappings, byte-identical startup GIF.
+- [x] Inspect all 247 timelines; 39 repeat-like pairs, 15 backdrop candidates, 57 Y/X candidates; six local candidate previews. Timeline code and six tests committed, final CI pending.
+- [ ] Playback semantics require independent evidence (especially record 216 opcode 1/6, repeat counts, clipping and active theme). Do not block the pixel-art reconstruction module on full animation emulation.
