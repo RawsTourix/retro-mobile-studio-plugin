@@ -15,4 +15,4 @@ python scripts/retro.py render-html index.html render.png --size 128 128
 Pixel map JSON uses {"palette":{".":null,"X":"#253548"},"rows":[".XX.","XXXX"]}. `sample-grid` is a manual candidate sampler, not automatic detection. `compare` requires equal dimensions and reports changed pixels. `validate-wml` checks XML and a limited subset only. Full device emulation and robust photographic grid recovery remain future work. An experimental integer-edge diagnostic is available: `python scripts/grid.py cropped.png --output grid-report.json`. See `grid-analysis.md`.
 
 ## Package tooling
-`python scripts/build_plugin.py --output dist/retro-mobile-studio-0.1.1.zip` creates a public-safe runtime ZIP. It does not validate the full official plugin schema or install the plugin. See `docs/build.md` in the source repository.
+`python scripts/build_plugin.py --output dist/retro-mobile-studio-0.2.0.zip` creates a public-safe runtime ZIP. It does not validate the full official plugin schema or install the plugin. See `docs/build.md` in the source repository.
