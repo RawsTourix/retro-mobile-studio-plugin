@@ -15,3 +15,5 @@ For axis-aligned integer-scaled element crops, optionally run `python scripts/gr
 For structural reference digitization, read ../../references/reference-digitization.md. Use `scripts/digitize_reference.py` with explicit measured regions and separate target dimensions, then author native sprites and assemble them with `scripts/render_page.py`. Analysis crops are not finished assets. Preserve reference aspect ratio; a static raster page is not a WML emulator.
 
 Before authoring reconstructed elements, read ../../references/historical/techniques.md (HIST-ICON-02, HIST-SPRITE-01, HIST-QA-01). For miniature icons follow ../../references/historical/reconstruct-mini-icon.md. Freeze measured target bounds and semantic landmarks before drawing, and keep failed visual candidates draft. Historical analogues guide technique, not replacement of reference geometry.
+
+For a matching miniature-icon category, generate a historical sample atlas using `scripts/historical_atlas.py` as documented in ../../references/historical/atlas.md. Inspect source crop and native samples separately. A sample is a technique reference, not a replacement for measured geometry.

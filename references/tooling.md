@@ -22,3 +22,6 @@ Pixel map JSON uses {"palette":{".":null,"X":"#253548"},"rows":[".XX.","XXXX"]}.
 
 ## Historical source catalog
 `python scripts/historical_sources.py --topic icons --topic folder` lists relevant source metadata. `--period-only` restricts results to dated period publications; `--include-leads` includes unavailable items. This searches sources, not actual raster assets. See `historical/techniques.md` and `historical/reconstruct-mini-icon.md`.
+
+## Historical raster samples
+`python scripts/historical_atlas.py --out-dir work/silk-atlas` produces unchanged original PNGs, atlas, index and attribution. Add `--category folder --size 14 12` for focused retrieval without resizing. See `historical/atlas.md`.
