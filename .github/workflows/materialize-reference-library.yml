@@ -1,0 +1,38 @@
+name: Verify permanent historical library
+on:
+  push:
+    branches: [dev/full-reference-library]
+    paths:
+      - '.github/workflows/materialize-reference-library.yml'
+      - 'library/historical/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check committed original files
+        run: |
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          root = Path('library/historical')
+          index = json.loads((root / 'index.json').read_text())
+          expected = set()
+          for asset in index['assets']:
+              path = root / asset['file']
+              assert path.resolve().is_relative_to(root.resolve())
+              assert hashlib.sha256(path.read_bytes()).hexdigest() == asset['sha256']
+              expected.add(path)
+          actual = {p for p in (root / 'originals').rglob('*') if p.is_file()}
+          assert expected == actual
+          assert len(actual) == 1144
+          assert (root / 'ATTRIBUTION.txt').is_file()
+          assert all((root / 'licenses' / (c['id']+'.txt')).is_file() for c in index['collections'])
+          print('Verified', len(actual), 'committed original assets')
+          PY

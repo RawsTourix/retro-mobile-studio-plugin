@@ -1,0 +1,11 @@
+Silk icon set 1.3 by Mark James
+http://www.famfamfam.com/lab/icons/silk/
+https://creativecommons.org/licenses/by/2.5/
+License notice: licenses/silk.txt
+Original files unmodified.
+
+Mini icon set by Mark James
+http://www.famfamfam.com/lab/icons/mini/
+https://github.com/legacy-icons/famfamfam-mini/blob/c43d2bb11966290ae1c665ea8db1fb2a20596a5b/LICENSE.md
+License notice: licenses/mini.txt
+Original files unmodified.

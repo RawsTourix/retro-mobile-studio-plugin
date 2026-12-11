@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "packs": [
+    {
+      "id": "silk",
+      "title": "Silk icon set 1.3",
+      "creator": "Mark James",
+      "repo": "legacy-icons/famfamfam-silk",
+      "revision": "d6056f5c28e46c28403888ab7c013aced3928ec8",
+      "subdir": "src",
+      "extension": ".png",
+      "expected_count": [
+        999,
+        1000
+      ],
+      "size": [
+        16,
+        16
+      ],
+      "license": "CC-BY-2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "original_source": "http://www.famfamfam.com/lab/icons/silk/",
+      "license_evidence": "https://github.com/legacy-icons/famfamfam-silk/blob/d6056f5c28e46c28403888ab7c013aced3928ec8/LICENSE.md",
+      "license_marker": "Creative Commons Attribution 2.5",
+      "era": "mid-2000s",
+      "year": null,
+      "platform": "historical web"
+    },
+    {
+      "id": "mini",
+      "title": "Mini icon set",
+      "creator": "Mark James",
+      "repo": "legacy-icons/famfamfam-mini",
+      "revision": "c43d2bb11966290ae1c665ea8db1fb2a20596a5b",
+      "subdir": "src",
+      "extension": ".gif",
+      "expected_count": [
+        144,
+        144
+      ],
+      "size": null,
+      "license": "LicenseRef-FamFamFam-Mini",
+      "license_url": "https://github.com/legacy-icons/famfamfam-mini/blob/c43d2bb11966290ae1c665ea8db1fb2a20596a5b/LICENSE.md",
+      "original_source": "http://www.famfamfam.com/lab/icons/mini/",
+      "license_evidence": "https://github.com/legacy-icons/famfamfam-mini/blob/c43d2bb11966290ae1c665ea8db1fb2a20596a5b/LICENSE.md",
+      "license_marker": "144 GIF icons available for free use for any purpose",
+      "era": "mid-2000s",
+      "year": null,
+      "platform": "historical web",
+      "size_bounds": [
+        1,
+        64
+      ],
+      "notes": "Native GIF dimensions vary; icon_alert.gif has a 16x15 logical screen. Never resize originals."
+    }
+  ],
+  "research_collections": [
+    {
+      "id": "docomo-original",
+      "title": "NTT DoCoMo original emoji, 1999",
+      "source": "https://www.moma.org/collection/works/196070",
+      "native_size": [
+        12,
+        12
+      ],
+      "documented_count": 176,
+      "platform": "mobile",
+      "status": "research_link_only",
+      "notes": "Museum confirms the original set and grid; no redistribution permission established."
+    },
+    {
+      "id": "japanese-mobile",
+      "title": "Japanese mobile emoji archive",
+      "source": "https://emoji.digital/",
+      "status": "research_link_only",
+      "platform": "mobile",
+      "notes": "Provider and era must be established for each resource. No blanket license."
+    },
+    {
+      "id": "softbank-1999",
+      "title": "J-Phone / SoftBank emoji archive",
+      "source": "https://emojipedia.org/softbank/1999",
+      "status": "research_link_only",
+      "platform": "mobile",
+      "notes": "Includes animated designs; confirm provenance and permission per image."
+    },
+    {
+      "id": "softgames",
+      "title": "Christian Tietze mobile game graphics",
+      "source": "https://christiantietze.de/portfolio/softgames/",
+      "status": "research_link_only",
+      "platform": "J2ME",
+      "notes": "Original period work, retrospective publication; sprites and 128x128 compositions."
+    },
+    {
+      "id": "nokia",
+      "title": "Nokia Series 40 WAP and firmware assets",
+      "source": "https://www.manualslib.com/manual/112389/Nokia-Series-40.html",
+      "status": "research_link_only",
+      "platform": "Series 40",
+      "notes": "Obtain resources from lawful local copies or own handset, read-only. Do not redistribute firmware."
+    },
+    {
+      "id": "wap",
+      "title": "Dan-Dare WAP graphics",
+      "source": "https://www.dan-dare.org/DareMobile.htm",
+      "status": "unverified_lead",
+      "platform": "WAP",
+      "notes": "Access and asset rights pending."
+    },
+    {
+      "id": "fugue-2008",
+      "title": "Fugue icons early release",
+      "source": "https://shop.smashingmagazine.com/2008/07/55-free-high-quality-icon-sets/",
+      "status": "research_link_only",
+      "platform": "web",
+      "notes": "2008 article mentions 358-icon edition. Current larger release is not automatically a period corpus; locate original version."
+    },
+    {
+      "id": "fonts",
+      "title": "Historical bitmap font leads",
+      "source": "https://www.dafont.com/micropixel.font",
+      "status": "research_link_only",
+      "platform": "bitmap typography",
+      "notes": "2008 listing; original license and actual glyph raster pending. No claim of Nokia font."
+    }
+  ]
+}
