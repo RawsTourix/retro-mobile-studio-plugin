@@ -5,7 +5,7 @@
 A modular agent plugin for authentic retro mobile graphics, pixel art, image reconstruction, bitmap typography, and WAP development. Initial target: Nokia 6610i (RM-37).
 
 ## Status
-Version 0.1.1 — reproducible-build development candidate. Six skills share offline Python utilities. No hosted MCP server is required. The device-specific browser viewport and real handset compatibility still require verification. This public source version excludes private reference images and personal metadata.
+Version 0.2.0 — experimental grid-analysis development candidate. Six skills share offline Python utilities. No hosted MCP server is required. The device-specific browser viewport and real handset compatibility still require verification. This public source version excludes private reference images and personal metadata.
 
 ## Skills
 - Image Reconstruction — geometry, element maps and candidate pixel grids.
@@ -26,7 +26,7 @@ Optional browser rendering: `python -m pip install -r requirements-browser.txt`,
 
 ## Build a plugin archive
 ```sh
-python scripts/build_plugin.py --output dist/retro-mobile-studio-0.1.1.zip
+python scripts/build_plugin.py --output dist/retro-mobile-studio-0.2.0.zip
 ```
 The builder validates manifest parity and uses an explicit public-file allowlist. ZIP entries are sorted, stored uncompressed, and have fixed timestamps and permissions; the same source bytes produce the same archive bytes. No local references, tests, caches, credentials, or arbitrary unlisted files are included. An archive is a release candidate, not evidence of successful installation. See [build and CI](docs/build.md).
 
