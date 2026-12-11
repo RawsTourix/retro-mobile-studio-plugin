@@ -23,3 +23,5 @@ For additional reference samples, consult ../../references/historical/library.md
 In a full repository checkout the canonical historical raster library is `library/historical/`; inspect its index and original images. The portable runtime still includes six offline samples; do not assume the full repository library is bundled in the plugin.
 
 Use the measured H06 baseline in ../../references/historical/graphics-analysis.md to guide candidate selection; never let corpus statistics override the user's source proportions or detail. Separate historical style hypotheses from pixel reconstruction fidelity.
+
+Use ../../references/historical/geometry-analysis.md and `scripts/geometry_analysis.py compare` with explicitly annotated binary masks on a common target canvas and task-specific landmark tolerances. Never automatically resize or align away differences. Audit sub-element bounds, not only the page/banner envelope; a generated photo-like source is not a native pixel grid.
