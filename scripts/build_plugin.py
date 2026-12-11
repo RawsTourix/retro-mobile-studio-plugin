@@ -22,6 +22,8 @@ PAYLOAD = tuple(sorted((
     "references/reconstruction.md", "references/sources.md",
     "references/tooling.md", "references/wap.md",
     "scripts/retro.py", "scripts/grid.py", "references/grid-analysis.md",
+    "scripts/historical_sources.py", "references/historical/sources.json",
+    "references/historical/techniques.md", "references/historical/reconstruct-mini-icon.md",
     "scripts/digitize_reference.py", "scripts/render_page.py",
     "references/reference-digitization.md", "references/digitization.example.json",
     "references/page-layout.example.json",
