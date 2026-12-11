@@ -11,7 +11,7 @@
 - [ ] Estimate independent horizontal/vertical pitches, phase and confidence (experimental integer-raster diagnostic added; CI and broader acceptance pending).
 - [ ] Distinguish art grid from LCD subpixels, compression and moire; abstain on incoherent grids.
 - [ ] Synthetic fixtures with known grids, perspective, JPEG, noise and non-grid negative controls (integer-grid and basic negative controls added; photo/JPEG pending).
-- [ ] Per-element reconstruction master separate from 128×128 adaptation.
+- [ ] Per-element reconstruction master separate from 128×128 adaptation (analysis and composition pipeline implemented in candidate; real reference acceptance pending).
 - [ ] RawsTourix WAP V3 acceptance: thin contours, proportions, cat/banner/icons, native GIFs and nearest-neighbor comparisons. Private input stays local.
 
 ## Later milestones (proposed)
