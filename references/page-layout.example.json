@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "canvas": [
+    128,
+    128
+  ],
+  "background": "#f2efff",
+  "layers": [
+    {
+      "id": "example_icon",
+      "file": "sprites/example.png",
+      "xy": [
+        8,
+        56
+      ],
+      "size": [
+        12,
+        10
+      ],
+      "status": "draft"
+    }
+  ]
+}
