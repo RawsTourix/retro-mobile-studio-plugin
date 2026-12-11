@@ -5,7 +5,7 @@
 A modular agent plugin for authentic retro mobile graphics, pixel art, image reconstruction, bitmap typography, and WAP development. Initial target: Nokia 6610i (RM-37).
 
 ## Status
-Version 0.2.0 — experimental grid-analysis development candidate. Six skills share offline Python utilities. No hosted MCP server is required. The device-specific browser viewport and real handset compatibility still require verification. This public source version excludes private reference images and personal metadata.
+Version 0.3.0 — historical graphics knowledge development candidate. Six skills share offline Python utilities. No hosted MCP server is required. The device-specific browser viewport and real handset compatibility still require verification. This public source version excludes private reference images and personal metadata.
 
 ## Skills
 - Image Reconstruction — geometry, element maps and candidate pixel grids.
@@ -26,7 +26,7 @@ Optional browser rendering: `python -m pip install -r requirements-browser.txt`,
 
 ## Build a plugin archive
 ```sh
-python scripts/build_plugin.py --output dist/retro-mobile-studio-0.2.0.zip
+python scripts/build_plugin.py --output dist/retro-mobile-studio-0.3.0.zip
 ```
 The builder validates manifest parity and uses an explicit public-file allowlist. ZIP entries are sorted, stored uncompressed, and have fixed timestamps and permissions; the same source bytes produce the same archive bytes. No local references, tests, caches, credentials, or arbitrary unlisted files are included. An archive is a release candidate, not evidence of successful installation. See [build and CI](docs/build.md).
 
@@ -40,3 +40,6 @@ Run `python scripts/grid.py crop.png --output grid-report.json` to inspect candi
 
 ## Structural reference digitization
 The analysis stage preserves measured reference geometry, produces region crops and reports; the separate native composition stage assembles authored sprites without resampling. See [reference digitization](references/reference-digitization.md). The real WAP design remains a private acceptance case, not a distributed fixture.
+
+## Historical knowledge (H01–H02)
+The [source catalog](references/historical/sources.json) distinguishes period sources, later portfolios, modern supplements, and unavailable leads. [Technique cards](references/historical/techniques.md) and the [miniature icon recipe](references/historical/reconstruct-mini-icon.md) connect evidence to concrete reconstruction decisions. Query `python scripts/historical_sources.py --topic icons --topic folder`. Catalog entries are links, not bundled images or redistribution permission; an atlas and automated geometry/visual QA remain future work.
