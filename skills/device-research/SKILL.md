@@ -13,3 +13,5 @@ Run the shared CLI from the plugin root: `python scripts/retro.py --help`. See .
 Use ../../references/historical/sources.json and `python scripts/historical_sources.py --topic device` for curated evidence. Preserve evidence class, access status and uncertainty. Conditional asset import requires per-file provenance and rights review; do not copy link-only artwork into the public package.
 
 Consult ../../references/historical/collections.json for the mobile-first research queue and pinned redistributable collections. Do not import link-only or user-private artwork into a public release.
+
+See ../../references/historical/extended-collections.json for genuine J2ME research leads and license restrictions, notably Lethal Metal. Do not confuse the code license with graphics rights or assume the current mirror contains only period-original artwork.
