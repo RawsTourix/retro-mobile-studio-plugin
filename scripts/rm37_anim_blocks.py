@@ -107,11 +107,15 @@ def main():
     from pathlib import Path
     from PIL import Image
     from rm37_ppm import unpack_transport,parse_sections,anim_entries
-    from rm37_anim_color import palettes,rgb444
+    from rm37_display import themes,NAMES,render,classify,write_indexed_gif
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--input',required=True,type=Path)
     parser.add_argument('--out-dir',required=True,type=Path)
-    parser.add_argument('--palette',type=int,choices=range(8),default=0)
+    selection=parser.add_mutually_exclusive_group()
+    selection.add_argument('--palette',type=int,choices=range(8))
+    selection.add_argument('--scheme',choices=NAMES)
+    parser.add_argument('--apply-mask-hypothesis',action='store_true')
+    parser.add_argument('--startup-preview-assume-ms',action='store_true')
     parser.add_argument('--export-local',action='store_true')
     args=parser.parse_args()
     root=Path(__file__).resolve().parents[1];out=args.out_dir.resolve()
@@ -122,11 +126,13 @@ def main():
     data=args.input.read_bytes()
     payload,_,_=unpack_transport(data)
     sections={m['name']:raw for m,raw in parse_sections(payload)}
-    palette=palettes(sections['PALE'])[args.palette]
-    records=[];unique={};counts=Counter();errors=Counter()
+    schemes=themes(sections['PALE'],sections['SCHM'])
+    scheme=args.scheme or NAMES[args.palette if args.palette is not None else 0]
+    palette=schemes[scheme]
+    records=[];unique={};counts=Counter();errors=Counter();classes=Counter();startup=[];durations=[]
     for ident,record in anim_entries(sections['ANIM']):
         ident-=0x80000000
-        refs=[]
+        refs=[];commands=parse_commands(record);category=classify(commands);classes[category]+=1
         for p,op,t,offset,raw,mask in raster_refs(record):
             item=dict(command_offset=p,opcode=op,parameter_raw=t,raster_offset=offset)
             try:
@@ -139,27 +145,29 @@ def main():
                 if key not in unique:
                     unique[key]=len(unique)
                 counts[f'{f:04x}']+=1
+                if ident==0 and op==3:
+                    startup.append(key);durations.append(t)
                 item.update(status='decoded',format=f'{f:04x}',size=[w,h],
                             raster_id=unique[key],pixel_sha256=hashlib.sha256(pixels).hexdigest(),
                             mask_present=plane is not None)
             refs.append(item)
-        records.append(dict(id=ident,commands=parse_commands(record),references=refs))
+        records.append(dict(id=ident,commands=commands,command_class=category,references=refs))
     out.mkdir(parents=True,exist_ok=False)
     if args.export_local:
         (out/'rasters').mkdir()
         for (w,h,mode,pixels,plane),index in unique.items():
-            im=Image.new('RGB',(w,h),'white')
-            if mode==5:
-                stride=(w+7)//8
-                im.putdata([(0,0,0) if pixels[y*stride+x//8]&(128>>(x%8)) else (255,255,255)
-                            for y in range(h) for x in range(w)])
-            else:im.putdata([rgb444(palette[v]) for v in pixels])
+            im,_=render(w,h,mode,pixels,plane,palette,apply_mask=args.apply_mask_hypothesis)
             im.save(out/'rasters'/f'{index:04d}.png')
-    report=dict(input_sha256=hashlib.sha256(data).hexdigest(),palette=args.palette,
+    if args.startup_preview_assume_ms:
+        if len(startup)!=13 or records[0]['command_class']!='linear':raise ValueError('Unexpected startup sequence')
+        write_indexed_gif(startup,durations,palette,out/'startup-preview.gif')
+    report=dict(input_sha256=hashlib.sha256(data).hexdigest(),palette=NAMES.index(scheme),scheme=scheme,
+                command_classes=dict(classes),mask_hypothesis_applied=args.apply_mask_hypothesis,
+                startup_preview_assumed_ms=durations if args.startup_preview_assume_ms else None,
                 record_count=len(records),decoded_references=sum(counts.values()),
                 decoded_by_format=dict(counts),unsupported_references=sum(errors.values()),
                 errors=dict(errors),distinct_raster_mask_pairs=len(unique),records=records,
-                notice='Stored command order only. Mask not applied; playback timing and active theme unverified.')
+                notice='Stored command order only; optional mask=1 opaque is a data-supported hypothesis. Active theme, playback semantics and time units unverified.')
     (out/'report.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
     print(json.dumps({k:v for k,v in report.items() if k!='records'}))
 
