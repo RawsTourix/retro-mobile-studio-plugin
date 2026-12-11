@@ -82,3 +82,28 @@ def classify(commands):
         if depth:raise ValueError('Unbalanced repeat-like commands')
         return 'repeat_like'
     return 'complex'
+
+def write_indexed_gif(frames,durations,palette,path):
+    """Single-play linear preview. Callers explicitly supply assumed milliseconds."""
+    if not frames or len(frames)!=len(durations) or any(type(t) is not int or not 10<=t<=655350 or t%10 for t in durations):
+        raise ValueError('GIF timing must be positive whole centiseconds')
+    w,h,_,_,_=frames[0]
+    if len(palette)!=256 or any(not 0<=v<=4095 for v in palette):raise ValueError('Invalid palette')
+    flat=[v for word in palette for v in rgb444(word)];images=[]
+    for fw,fh,mode,pixels,mask in frames:
+        if (fw,fh,mode,mask)!=(w,h,0x83,None) or len(pixels)!=w*h:
+            raise ValueError('Preview requires equal-size unmasked indexed frames')
+        im=Image.frombytes('P',(w,h),pixels);im.putpalette(flat);images.append(im)
+    # In-memory round-trip before exclusive output: reject coalesced or altered frames.
+    import io
+    buf=io.BytesIO()
+    images[0].save(buf,format='GIF',save_all=True,append_images=images[1:],duration=durations,optimize=False,disposal=1)
+    buf.seek(0)
+    with Image.open(buf) as gif:
+        if gif.n_frames!=len(images):raise ValueError('GIF frame count mismatch')
+        for i,im in enumerate(images):
+            gif.seek(i)
+            if gif.convert('RGB').tobytes()!=im.convert('RGB').tobytes() or gif.info.get('duration')!=durations[i]:
+                raise ValueError('GIF round-trip mismatch')
+    from pathlib import Path
+    with Path(path).open('xb') as f:f.write(buf.getvalue())
