@@ -33,4 +33,23 @@ An optional --extract-local writes byte-exact carved PNG/GIFs to the local outpu
 4. Validate decoded PPM boundaries against independent tooling before interpreting FONT/ANIM. Identify formats and pixel/glyph metadata; never infer system role from a magic string.
 5. Keep original images local until rights established. Publish only methodology, synthetic fixtures and appropriately reviewed non-proprietary metadata.
 
-Current state: first-pass scanner and synthetic tests only. No actual RM-37 archive has been acquired, decoded or extracted. No device contact.
+Current state: user supplied the 4.40 RAR; offline examination of its plaintext PPM succeeded (see measured results below). No device contact.
+
+## Measured RM-37 4.40 results (2026-12-11)
+
+User-supplied archive SHA-256: e956ef19e9ecfb62085a44cbe2f7a614a5f7dd27de1ac3a92e2efca233c19e05. Both RAR members passed CRC-32 validation. No separate CNT member.
+
+- rm-3704.400: 6279213 bytes; SHA-256 bd15b129660750007db40672db914f577e87b3fd8a135d70d558617c965c105c.
+- rm-3704.40e: 1295603 bytes; SHA-256 ca46ed173b8cf237cf06ff6897a0af7cafd38c9f87fd2a56edcde17ed3e6b9bb.
+- Plaintext PPM recovered by removing 80 contiguous transport records at flash base 0x01800000, 1294600 payload bytes; SHA-256 6e9e69275fa57eec4ff94f1fe558f9c71e2ca68f3fbc178fa0759d37b7b9b982. No descrambling needed for this PPM. MCU not descrambled.
+- PPM header: V 4.40, 28-10-05, RM-37. First section at payload offset 44. Section layout: checksum, size, 4-byte tag, 8-byte version, content. All 12 nonterminal sections have valid modulo-2^32 sums of big-endian 32-bit words after the checksum. Terminal DUMFILE has a separate zero checksum convention.
+- ANIM: offset 0xc4144, 251356 bytes. Its observed COMM table has 247 sequential IDs 0x80000000..0x800000f6 and increasing offsets relative to the end of the table. Record boundaries verified as a structural observation. 40 records fit the tested two-plane row-packed hypothesis. Direct MSB-first local previews visibly resemble envelope, clock, headphones, music note, etc. This does not establish exact palette, transparency semantics, role, or pixel authenticity for unsupported encodings.
+- FONT: offset 0x11597c, 136296 bytes, D4_FONT version; 32-bit field at section+36 equals 14, candidate count only. Glyph format not decoded.
+- PALE: 5012 bytes; SCHM: 1500 bytes. Interpretations pending.
+- Raw distribution inputs had no PNG/GIF signatures.
+
+```
+python scripts/rm37_ppm.py --input work/rm37/rm-3704.40e --out-dir work/rm37/ppm-study --render-local-planes
+```
+
+The parser is narrowly scoped to this observed plaintext variant, and the public tests use synthetic records. Real-file results above were obtained by independent local exploratory parsing, not yet by running the exact committed CLI. No firmware bytes, proprietary rasters or contact sheets are committed.
