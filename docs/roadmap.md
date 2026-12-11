@@ -59,3 +59,7 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] Experimentally decode all 656/656 RM-37 4.40 ANIM raster references across 12 observed formats; 372 distinct raster/mask tuples. Private organized export verified. Decoder changes and synthetic tests committed; exact repository CLI acceptance and final CI pending.
 - [ ] Verify mask compositing, palette/theme selection and playback control/timing; do not equate complete raster decoding with complete ANIM playback.
+
+- [x] Cross-check PALE/SCHM mapping of COMM and seven schemes, identify 19 varying palette indices and 135 affected assets; validate all 237 masks against stored pixel values. Exact display core passed local acceptance; private 372 RGBA previews generated under stated hypothesis.
+- [x] Classify all 247 command sequences and generate round-trip-verified single-play startup GIF under explicit ms hypothesis.
+- [ ] Independently verify active theme, mask semantics and original timing, repeat semantics and 15 complex command sequences. Full integrated repository CLI real-file acceptance and final CI pending.
