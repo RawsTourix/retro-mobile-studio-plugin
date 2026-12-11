@@ -44,3 +44,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 - [ ] Inspect sprite sheets, animation metadata and per-file versions; do not assert original 2003 color graphics without evidence.
 
 - [ ] Japanese mobile pictogram catalog and local research index: 38 motif-level leads across three providers, five collection records; CI pending. Original artwork and per-file date/rights verification remain pending.
+
+- [ ] RM-37 offline first-pass scanner and synthetic tests; actual archive acquisition and format validation pending.
+- [ ] Verified DCT4 PPM FONT/ANIM parsing and private native resource inventory after actual inputs are obtained.
