@@ -51,7 +51,21 @@ class BlockTests(unittest.TestCase):
     def test_0983(self):
         table=struct.pack('>HBBHBB',0,1,2,1,1,3)
         self.assertEqual(ab.decode_block(block(3,1,3,0x983,b'\x02\0\0\0'+table+b'\x40'))[1],b'\x02\x03\x02')
+    def test_fixed_bit_runs(self):
+        # 3 zero bits, 2 one bits, 3 zero bits.
+        for flag,payload in [(0x105,b'\x03\x82\x03'),(0x205,b'\x3a\x30')]:
+            self.assertEqual(ab.decode_block(block(8,1,1,flag,payload))[1],b'\x18')
+    def test_variable_subbyte_runs(self):
+        # Identical 0B/0C/0D/0E control syntax, different symbol width.
+        for flag,width in [(0xb05,1),(0xc05,2),(0xd05,4)]:
+            repeat=8//width
+            value=(1<<width)-1
+            bits=f'{0:0{width}b}1'+'00'+f'{repeat-1:02b}' if repeat<=4 else f'{0:0{width}b}1'+'10'+f'{repeat-1:04b}'
+            bits+=f'{value:0{width}b}1'+('00'+f'{repeat-1:02b}' if repeat<=4 else '10'+f'{repeat-1:04b}')
+            self.assertEqual(ab.decode_block(block(8,2,2,flag,packed(bits)))[1],b'\0\xff')
+    def test_fixed_bit_overflow(self):
+        with self.assertRaises(ValueError):ab.decode_block(block(8,1,1,0x105,b'\x09'))
     def test_unsupported(self):
-        with self.assertRaises(NotImplementedError):ab.decode_block(block(1,1,1,0x0205,b'\0'))
+        with self.assertRaises(NotImplementedError):ab.decode_block(block(1,1,1,0x0305,b'\0'))
 
 if __name__=='__main__':unittest.main()
