@@ -31,3 +31,8 @@ Do not treat roadmap items as implemented or promise release dates.
 - [ ] H06: geometry constraints, per-element iterative visual QA and component exports.
 - [ ] H07: RawsTourix WAP reconstruction acceptance, using private local input.
 Firmware extraction remains a separate research milestone; original assets are not assumed available or licensed.
+
+### Extended library before H06
+- [ ] Complete Silk and Mini corpus import and actual archive CI acceptance.
+- [ ] Original mobile, J2ME, WAP, type and decoration corpora with per-file provenance; link-only until rights and actual resources are established.
+- [ ] Local research import and multi-format, multi-size sample indexing.
