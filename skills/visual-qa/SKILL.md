@@ -15,3 +15,5 @@ Read ../../references/historical/techniques.md (HIST-QA-01) for historical graph
 When historical analogues are available, use the attributed atlas to study actual pixels; compare at native scale and integer zoom. Do not treat its metrics as an automatic historical authenticity score.
 
 `graphics_analysis.py` measures native bounds, color count, alpha coverage, adjacent opaque color changes and exact alternating 2x2 patterns. These are descriptive diagnostics only; no automated authenticity or contour-thickness inference. Review the actual source and candidates at native scale.
+
+Use `geometry_analysis.py` to report foreground connectivity, holes, exposed pixel edges, reflection IoU and exact-RGB clusters. For opaque images alpha describes the canvas, not the semantic object. The explicit-mask comparison gate requires target-canvas agreement and user/agent annotated landmarks; passing does not replace visual QA.
