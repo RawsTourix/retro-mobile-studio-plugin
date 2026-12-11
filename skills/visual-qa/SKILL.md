@@ -13,3 +13,5 @@ Run the shared CLI from the plugin root: `python scripts/retro.py --help`. See .
 Read ../../references/historical/techniques.md (HIST-QA-01) for historical graphics review. Compare each candidate with its measured source crop before page assembly. Review semantic landmarks, contour character, relative scale, palette and native legibility. Report unresolved visual deviations separately from technical PASS; never label unreviewed elements accepted.
 
 When historical analogues are available, use the attributed atlas to study actual pixels; compare at native scale and integer zoom. Do not treat its metrics as an automatic historical authenticity score.
+
+`graphics_analysis.py` measures native bounds, color count, alpha coverage, adjacent opaque color changes and exact alternating 2x2 patterns. These are descriptive diagnostics only; no automated authenticity or contour-thickness inference. Review the actual source and candidates at native scale.
