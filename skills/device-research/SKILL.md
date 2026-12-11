@@ -11,3 +11,5 @@ Read ../../references/sources.md and ../../references/devices/nokia-6610i.json a
 Run the shared CLI from the plugin root: `python scripts/retro.py --help`. See ../../references/tooling.md for commands and dependencies.
 
 Use ../../references/historical/sources.json and `python scripts/historical_sources.py --topic device` for curated evidence. Preserve evidence class, access status and uncertainty. Conditional asset import requires per-file provenance and rights review; do not copy link-only artwork into the public package.
+
+Consult ../../references/historical/collections.json for the mobile-first research queue and pinned redistributable collections. Do not import link-only or user-private artwork into a public release.
