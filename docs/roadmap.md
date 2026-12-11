@@ -39,3 +39,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] Extended historical BDF typography and tilesheets: six original BDF files and two PNG tilesheets committed at 3e4c66342a8155a095ce7600057ae2850157817c; materialization and native specimens passed.
 - [ ] Review actual Lethal Metal asset provenance and noncommercial graphics license before local research import.
+
+- [ ] Import and verify a separate noncommercial Lethal Metal raster snapshot; distinguish original project date from per-file artwork provenance.
+- [ ] Inspect sprite sheets, animation metadata and per-file versions; do not assert original 2003 color graphics without evidence.
