@@ -25,3 +25,5 @@ For Nokia 6610i RM-37 offline firmware research, read ../../references/historica
 RM-37 4.40 plaintext PPM: `scripts/rm37_ppm.py` parses the measured transport and validates section checksums. ANIM row-packed planes remain candidate interpretations; FONT glyphs not decoded. Keep derived previews local; see measured source hashes in nokia-rm37.md.
 
 For RM-37 4.40 color ANIM research, `scripts/rm37_anim_color.py` decodes observed top-level 0983 prefix-coded indices and reads PALE RGB444 tables. Keep the selected palette explicit. Mask semantics and actual device theme are unverified; unsupported records are never fabricated. Local outputs only.
+
+The measured nested ANIM reader `scripts/rm37_anim_blocks.py` supports 0005, 0583, 0983, 0e05/83, and 0f05/83. Preserve the distinction between repeated references, unique decoded raster/mask pairs and actual animation frames. Never infer playback control or apply unverified mask polarity. See ../../references/historical/nokia-rm37.md.
