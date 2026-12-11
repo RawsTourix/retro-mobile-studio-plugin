@@ -21,3 +21,13 @@
 - 0.6: optional interactive pixel editor; evaluate MCP Apps only after stable core.
 
 Do not treat roadmap items as implemented or promise release dates.
+
+## 0.3 — Historical Graphics & Reconstruction (revised priority)
+- [ ] H01: source catalog, access and rights evidence (implemented in candidate; CI pending).
+- [ ] H02: technique cards and miniature-icon recipe wired into all six skills (implemented in candidate; CI pending).
+- [ ] H03: import a small, attributed and rights-verified raster corpus; no automatic redistribution.
+- [ ] H04: native asset analysis and atlas construction.
+- [ ] H05: sample selection using actual dimensions, category and era (source-level query implemented; asset-level matching pending).
+- [ ] H06: geometry constraints, per-element iterative visual QA and component exports.
+- [ ] H07: RawsTourix WAP reconstruction acceptance, using private local input.
+Firmware extraction remains a separate research milestone; original assets are not assumed available or licensed.
