@@ -51,3 +51,6 @@ The [source catalog](references/historical/sources.json) distinguishes period so
 The optional [reference library](references/historical/library.md) builds complete pinned Silk and Mini collections, indexes native pixel metrics and creates focused contact sheets. The full corpus is a separate data artifact rather than bloating the portable runtime. `references/historical/collections.json` distinguishes these packs from mobile research links with unresolved rights.
 
 The permanent historical corpus lives in [`library/historical/`](library/historical/) (1144 unchanged original files, index, licenses and attribution); an Actions artifact is not its canonical storage. The package retains a compact offline subset.
+
+## Extended typography and game-art reference families
+See [extended library](references/historical/extended-library.md): six historical X11 bitmap font variants and two 2009 CC0 tilesheets, with a dedicated extended index once materialized in Git. Mobile research leads remain separate from distributable assets.
