@@ -15,3 +15,5 @@ Use ../../references/historical/sources.json and `python scripts/historical_sour
 Consult ../../references/historical/collections.json for the mobile-first research queue and pinned redistributable collections. Do not import link-only or user-private artwork into a public release.
 
 See ../../references/historical/extended-collections.json for genuine J2ME research leads and license restrictions, notably Lethal Metal. Do not confuse the code license with graphics rights or assume the current mirror contains only period-original artwork.
+
+Read ../../references/historical/mobile-research.md for the restricted Lethal Metal corpus. In a repository checkout, inspect `library/historical/research-only/lethalmetal/` if present. Distinguish the later mirror, the 2005 modified art release and the original commercial artwork. Research-only files are not default export candidates and must not enter the runtime ZIP.

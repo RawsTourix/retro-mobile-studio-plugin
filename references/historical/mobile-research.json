@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "lethalmetal",
+  "title": "Lethal Metal (open-source Cyber Ninja derivative)",
+  "repository": "stefandee/lethalmetal",
+  "revision": "e0483c7ef81c8a95fff1822264e0d335c79ab365",
+  "source": "https://github.com/stefandee/lethalmetal/tree/e0483c7ef81c8a95fff1822264e0d335c79ab365",
+  "license_file": "LICENSE-CC-BY-NC-SA.txt",
+  "license": "CC-BY-NC-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "copyright": "Copyright (c) 2024 Stefan Dicu",
+  "credits": "Stefan Dicu and Lethal Metal contributors; Iulian Agapie credited for original Cyberninja art",
+  "scope": "noncommercial research only; separate from runtime and permissive corpus",
+  "history": {
+    "development": "2003–2004",
+    "open_release": 2005,
+    "sourceforge": "https://sourceforge.net/projects/lethalmetal/",
+    "developer_retrospective": "https://www.pirongames.com/nostalgia-cyber-ninja-mobile-j2me/",
+    "period_announcement": "https://gamedev.net/forums/topic/340628-lethal-metal-a-j2me-gpled-jumpnrun/",
+    "warning": "The author states that the open release has modified artwork, including outlines replacing originals. Individual asset dates and identity are not established."
+  },
+  "platform": {
+    "target": "Nokia 3510i / J2ME",
+    "resolution": [
+      96,
+      65
+    ],
+    "notes": "Master build is tuned for 3510i; not a 128x128 Nokia 6610i resource pack."
+  },
+  "allowed_roots": [
+    "data",
+    "res"
+  ],
+  "extensions": [
+    ".png",
+    ".gif",
+    ".bmp"
+  ],
+  "evidence": "pinned later mirror of 2005 release; per-asset period originality unverified"
+}

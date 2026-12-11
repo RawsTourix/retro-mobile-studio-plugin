@@ -54,3 +54,6 @@ The permanent historical corpus lives in [`library/historical/`](library/histori
 
 ## Extended typography and game-art reference families
 See [extended library](references/historical/extended-library.md): six historical X11 bitmap font variants and two 2009 CC0 tilesheets, with a dedicated extended index once materialized in Git. Mobile research leads remain separate from distributable assets.
+
+## Mobile research corpus
+A separate [J2ME research collection](references/historical/mobile-research.md) preserves the pinned Lethal Metal open-release derivative under CC BY-NC-SA 4.0. Its permanent path is `library/historical/research-only/lethalmetal/` after verified materialization. It is not Nokia firmware, not confirmed original commercial artwork and not part of the runtime ZIP.

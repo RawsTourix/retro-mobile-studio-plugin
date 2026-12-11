@@ -1,0 +1,25 @@
+name: Verify restricted J2ME research
+on:
+  push:
+    branches: [dev/j2me-research-corpus]
+    paths:
+      - '.github/workflows/materialize-mobile-research.yml'
+      - 'library/historical/research-only/**'
+  pull_request:
+    paths:
+      - 'library/historical/research-only/**'
+      - 'scripts/mobile_research.py'
+      - '.github/workflows/materialize-mobile-research.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/mobile_research.py verify --library library/historical/research-only/lethalmetal
