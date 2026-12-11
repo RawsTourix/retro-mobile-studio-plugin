@@ -53,3 +53,6 @@ python scripts/rm37_ppm.py --input work/rm37/rm-3704.40e --out-dir work/rm37/ppm
 ```
 
 The parser is narrowly scoped to this observed plaintext variant, and the public tests use synthetic records. Real-file results above were obtained by independent local exploratory parsing, not yet by running the exact committed CLI. No firmware bytes, proprietary rasters or contact sheets are committed.
+
+### Visual QA correction
+The first 40 structural candidates included five visibly inconsistent records (decimal IDs 015, 022, 103, 121, 179). Their format fields are 0205, 0F05, 0B05, 0C05, 0B05 respectively, rather than 0005. All five have nonzero first-plane row padding and first-plane bits outside the second plane. All 35 remaining 0005 records pass both checks. Restrict the candidate renderer to exact 0005 with zero padding and first-plane subset of second. This is evidence for a black/white plus mask hypothesis, not proof of display colors or full ANIM decoding. Unsupported records remain in the inventory, not repaired by guessing. No proprietary previews committed.
