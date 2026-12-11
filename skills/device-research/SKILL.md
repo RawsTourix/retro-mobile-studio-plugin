@@ -21,3 +21,5 @@ Read ../../references/historical/mobile-research.md for the restricted Lethal Me
 Read ../../references/historical/mobile-pictograms.md for Japanese carrier and Openwave WAP pictogram research. Use `scripts/mobile_pictograms.py search` for identifier-level leads. Vendor artwork is not included and rights remain unverified. Local user-supplied files may be indexed with the research-only manifest, never published automatically.
 
 For Nokia 6610i RM-37 offline firmware research, read ../../references/historical/nokia-rm37.md. Use `scripts/nokia_firmware_scan.py` only on explicitly supplied offline distribution files. A marker is not a verified chunk and a decoded PNG/GIF does not establish system role. Do not run installers, flash devices, write back or publish firmware-derived proprietary artwork.
+
+RM-37 4.40 plaintext PPM: `scripts/rm37_ppm.py` parses the measured transport and validates section checksums. ANIM row-packed planes remain candidate interpretations; FONT glyphs not decoded. Keep derived previews local; see measured source hashes in nokia-rm37.md.
