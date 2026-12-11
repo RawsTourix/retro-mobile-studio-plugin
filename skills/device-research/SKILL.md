@@ -1,0 +1,11 @@
+---
+name: device-research
+description: "Research legacy mobile screen, browser, firmware resources, SDKs and original UI references."
+---
+# Device Research
+
+Read ../../references/quality-contract.md before processing. Explicit user requirements take precedence. Use only requested assets and keep originals unchanged. Distinguish confirmed evidence, inference and artistic decisions. Never claim a physical-device test unless performed. Use the tool environment to run Python when available; otherwise provide the script and clearly mark unexecuted steps.
+
+Read ../../references/sources.md and ../../references/devices/nokia-6610i.json as an initial profile, not universal Nokia facts. Verify claims with exact model, firmware and source; mark family-level information as provisional. Read original documentation where available; log URL, edition, pages, access date, evidence and conflicts. For firmware, use offline copies only, hash input, inspect containers without executing untrusted installers; do not flash or modify user's phone. Extract only with permission and compatible tools; retain provenance and rights. If local reference photographs are provided, label them as display photographs, not firmware dumps. See ../../assets/references/README.md. Keep screenshots containing private messages out of reference datasets. Deliver updated device profile, source inventory and extraction report; leave unknown fields unknown.
+
+Run the shared CLI from the plugin root: `python scripts/retro.py --help`. See ../../references/tooling.md for commands and dependencies.

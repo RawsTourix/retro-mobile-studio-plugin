@@ -1,0 +1,11 @@
+---
+name: visual-qa
+description: "Render and compare legacy mobile graphics or WAP mockups and diagnose concrete visual regressions."
+---
+# Visual Qa
+
+Read ../../references/quality-contract.md before processing. Explicit user requirements take precedence. Use only requested assets and keep originals unchanged. Distinguish confirmed evidence, inference and artistic decisions. Never claim a physical-device test unless performed. Use the tool environment to run Python when available; otherwise provide the script and clearly mark unexecuted steps.
+
+Read ../../references/quality-contract.md. Use `inspect`, `zoom`, `compare` and `render-html` where applicable. Render the exact authored HTML at native viewport, device scale 1, screenshot without cropping away overflow; record resource loading and overflow. HTML is not a WML emulator. Compare aligned images at 1:1 and integer nearest-neighbor zoom; never compare different dimensions by silent resizing. Report per-element geometry, palette, legibility, clipping, original stroke thickness and changed pixels when meaningful; metrics alone cannot establish artistic quality. Retain previous revision and exact source; propose targeted fixes rather than redoing accepted elements. Distinguish local tests, emulator tests and physical-device tests. Deliver comparison PNG and concise reproducible QA report.
+
+Run the shared CLI from the plugin root: `python scripts/retro.py --help`. See ../../references/tooling.md for commands and dependencies.

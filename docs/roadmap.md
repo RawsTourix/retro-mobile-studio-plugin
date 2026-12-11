@@ -1,0 +1,23 @@
+# Roadmap
+
+## 0.1.x — baseline and reproducibility
+- [x] Six skills and shared Python CLI.
+- [x] Initial device profile and quality contract.
+- [ ] CI on supported Python versions; browser integration test separate from unit tests.
+- [ ] Reproducible plugin packaging and public-safe synthetic fixtures.
+- [ ] Define licensing and contribution policy with maintainer.
+
+## 0.2 — grid reconstruction
+- [ ] Estimate independent horizontal/vertical pitches, phase and confidence.
+- [ ] Distinguish art grid from LCD subpixels, compression and moire; abstain on incoherent grids.
+- [ ] Synthetic fixtures with known grids, perspective, JPEG, noise and non-grid negative controls.
+- [ ] Per-element reconstruction master separate from 128×128 adaptation.
+- [ ] RawsTourix WAP V3 acceptance: thin contours, proportions, cat/banner/icons, native GIFs and nearest-neighbor comparisons. Private input stays local.
+
+## Later milestones (proposed)
+- 0.3: read-only firmware resource research; verify extraction format and rights.
+- 0.4: sourced palette, glyph and sprite reference catalog.
+- 0.5: original browser SDK/emulator integration and handset verification.
+- 0.6: optional interactive pixel editor; evaluate MCP Apps only after stable core.
+
+Do not treat roadmap items as implemented or promise release dates.

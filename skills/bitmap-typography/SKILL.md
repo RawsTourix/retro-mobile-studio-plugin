@@ -1,0 +1,11 @@
+---
+name: bitmap-typography
+description: "Recover reference lettering, design bitmap glyphs and check readable text on small screens."
+---
+# Bitmap Typography
+
+Read ../../references/quality-contract.md before processing. Explicit user requirements take precedence. Use only requested assets and keep originals unchanged. Distinguish confirmed evidence, inference and artistic decisions. Never claim a physical-device test unless performed. Use the tool environment to run Python when available; otherwise provide the script and clearly mark unexecuted steps.
+
+Read ../../references/pixel-art.md. Transcribe visible text with uncertainty for ambiguous characters; preserve spelling and case. Distinguish system-rendered text from custom bitmap banners. Measure glyph height, baseline, spacing and width from source; compare plausible pixel grids. For custom text use a native bitmap glyph map or licensed pixel font; never claim a system font match without evidence. Use `pixel-map` for hand-authored glyph strips. Keep system text as text in WML unless the user asks for an image. Use integer placement and nearest-neighbor zoom. Report width and clipping, and preserve user-approved wording. Do not make blurry photo edges darker as a substitute for shape recovery.
+
+Run the shared CLI from the plugin root: `python scripts/retro.py --help`. See ../../references/tooling.md for commands and dependencies.

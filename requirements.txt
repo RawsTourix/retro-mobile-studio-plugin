@@ -1,0 +1,2 @@
+Pillow>=10
+# optional browser render: playwright (and installed Chromium)

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Raws Tourix"
+  },
+  "description": "Reconstruct reference graphics, create native-resolution pixel art, research legacy devices, build WML and verify retro mobile interfaces with deterministic Python tools.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "composerIcon": "./assets/icon.svg",
+        "defaultPrompt": [
+          "Reconstruct the attached reference for Nokia 6610i.",
+          "Create a native-resolution GIF icon set.",
+          "Validate my WML page and render a comparison."
+        ],
+        "developerName": "Raws Tourix",
+        "displayName": "Retro Mobile Studio",
+        "logo": "./assets/icon.svg",
+        "longDescription": "Six focused workflows, device profiles and offline Python tools for authentic small-screen graphics and WAP development.",
+        "shortDescription": "Pixel art & retro WAP"
+      }
+    }
+  },
+  "keywords": [
+    "pixel-art",
+    "WML",
+    "Nokia",
+    "retro",
+    "reconstruction"
+  ],
+  "name": "retro-mobile-studio",
+  "version": "0.1.0"
+}

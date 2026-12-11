@@ -1,0 +1,11 @@
+---
+name: pixel-art
+description: "Draw or refine native-resolution icons, sprites, banners and GIFs for legacy phones."
+---
+# Pixel Art
+
+Read ../../references/quality-contract.md before processing. Explicit user requirements take precedence. Use only requested assets and keep originals unchanged. Distinguish confirmed evidence, inference and artistic decisions. Never claim a physical-device test unless performed. Use the tool environment to run Python when available; otherwise provide the script and clearly mark unexecuted steps.
+
+Read ../../references/pixel-art.md and the selected device profile. Determine target dimensions from layout budget, not invented native resolution. Create explicit palette and rows with one symbol per pixel; use `pixel-map` to generate PNG and `gif` for indexed GIF. Use transparency only when intended and keep opaque colors distinct from transparent index. For icons, prioritize silhouette, original stroke width, local clusters and purposeful intermediate colors. Never globally dilate outlines or smooth previews. Compare each icon separately and in context. Deliver native PNG/GIF, nearest-neighbor preview and source pixel maps or Python generator. For adaptation from a larger source, preserve a reconstruction master separately.
+
+Run the shared CLI from the plugin root: `python scripts/retro.py --help`. See ../../references/tooling.md for commands and dependencies.

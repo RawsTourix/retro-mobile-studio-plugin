@@ -1,0 +1,30 @@
+{
+  "source": {
+    "path": "reference.png",
+    "kind": "generated_reference",
+    "sha256": null,
+    "size": null
+  },
+  "target": {
+    "device": "Nokia 6610i",
+    "width": 128,
+    "height": 128
+  },
+  "elements": [
+    {
+      "id": "banner",
+      "bbox_xyxy": null,
+      "candidate_grid": null,
+      "palette": null,
+      "protected": [
+        "silhouette",
+        "stroke width",
+        "relative proportions"
+      ],
+      "confidence": "unknown",
+      "notes": "Measure on actual source."
+    }
+  ],
+  "transform": null,
+  "decisions": []
+}

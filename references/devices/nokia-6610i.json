@@ -1,0 +1,35 @@
+{
+  "model": "Nokia 6610i",
+  "type": "RM-37",
+  "platform": "DCT4 / early Series 40",
+  "display": {
+    "width": 128,
+    "height": 128,
+    "colors": 4096,
+    "status": "documented model specification; verify physical geometry if needed"
+  },
+  "wap": {
+    "content_width": 122,
+    "content_height": 96,
+    "status": "provisional family-level reference from Nokia 7210 developer guide; not independently measured on 6610i",
+    "image_formats": [
+      "WBMP",
+      "GIF87a",
+      "GIF89a"
+    ],
+    "format_status": "family-level guide, actual behavior needs device check",
+    "actual_firmware_version": null,
+    "native_font": null,
+    "browser_layout_exact": null
+  },
+  "java": {
+    "jar_limit_bytes": null,
+    "profile": null,
+    "status": "verify exact model and firmware before enforcing"
+  },
+  "references": [
+    "https://www.manualslib.com/manual/112389/Nokia-Series-40.html?page=11",
+    "https://www.manualslib.com/manual/112389/Nokia-Series-40.html?page=17",
+    "https://www.manualslib.com/manual/112176/Nokia-6610i.html"
+  ]
+}
