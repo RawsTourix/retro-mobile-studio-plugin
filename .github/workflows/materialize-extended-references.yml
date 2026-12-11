@@ -1,0 +1,53 @@
+name: Materialize extended historical references
+on:
+  push:
+    branches: [dev/mobile-font-references]
+    paths:
+      - '.github/workflows/materialize-extended-references.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  snapshot:
+    if: github.repository == 'RawsTourix/retro-mobile-studio-plugin' && github.ref == 'refs/heads/dev/mobile-font-references'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    concurrency:
+      group: historical-extended-development-snapshot
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: Import reviewed historical data
+        run: python scripts/extended_references.py import-reviewed --library library/historical
+      - name: Verify and generate native font specimens
+        run: |
+          mkdir -p work
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          root=Path('library/historical')
+          index=json.loads((root/'extended-index.json').read_text())
+          assert len(index['assets']) == 8
+          for a in index['assets']:
+              assert hashlib.sha256((root/a['file']).read_bytes()).hexdigest()==a['sha256']
+              print(a['id'], a['analysis'].get('native_cell', a['analysis'].get('native_size')), a['analysis'].get('glyph_count'))
+          PY
+          for f in library/historical/fonts/x11-misc-fixed/*.bdf; do
+            python scripts/extended_references.py specimen --font "$f" --text 'RawsTourix WAP' --output "work/$(basename "$f" .bdf).png" --zoom 4
+          done
+      - name: Commit only new historical data
+        run: |
+          git add -- library/historical/fonts/ library/historical/tiles/ library/historical/extended-index.json
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Materialize reviewed bitmap fonts and 2009 tilesheets"
+          git push origin HEAD:refs/heads/dev/mobile-font-references
