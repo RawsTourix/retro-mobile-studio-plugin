@@ -66,3 +66,5 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 
 ## Historical Graphics Analysis
 [H06 empirical baseline](references/historical/graphics-analysis.md) compares 1516 real native raster resources and documents evidence-informed design rules. `scripts/graphics_analysis.py` computes descriptive metrics without modifying artwork or claiming automatic authenticity. Firmware-derived per-asset reports remain local.
+
+[H06 geometry diagnostics](references/historical/geometry-analysis.md) adds native connectivity, silhouette symmetry, exact-color clusters and explicit-mask/landmark comparisons. No inferred segmentation, resizing or automatic authenticity claim.
