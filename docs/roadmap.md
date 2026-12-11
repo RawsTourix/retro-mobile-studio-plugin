@@ -53,3 +53,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] Exploratory decode of all 89 top-level 0983 images with complete prefix tables and exact pixel counts; 8 PALE tables located. Production candidate CLI and eight synthetic tests added; CI and exact CLI real-file acceptance pending.
 - [ ] Decode other compression methods (including high-byte variants of 05, 0e83 and 0f83), nested animations, and confirm theme/mask semantics.
+
+- [x] Traverse all 247 RM-37 ANIM command tables; experimentally decode 626/656 raster references including 0E, 0F and 0583. All 13 startup raster blocks recovered. Candidate core and nine synthetic regression tests committed; exact CLI acceptance and CI pending.
+- [ ] Decode the remaining 30 raster references (0105/0205/0b05/0c05/0d05), verify playback and palette/mask semantics.
