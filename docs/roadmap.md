@@ -50,3 +50,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] Decode observed RM-37 D4_FONT glyph-group structure and 23 vertical bitmap matrices; 5017 codepoint mappings across 14 records. Real FONT section specimens generated locally; synthetic CI pending.
 - [ ] Confirm font advance and style assignments against device screenshots; decode remaining ANIM formats without guessing colors.
+
+- [x] Exploratory decode of all 89 top-level 0983 images with complete prefix tables and exact pixel counts; 8 PALE tables located. Production candidate CLI and eight synthetic tests added; CI and exact CLI real-file acceptance pending.
+- [ ] Decode other compression methods (including high-byte variants of 05, 0e83 and 0f83), nested animations, and confirm theme/mask semantics.
