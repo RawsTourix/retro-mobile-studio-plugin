@@ -138,7 +138,7 @@ def preview(root,assets,out,zoom=4):
     if out.exists():raise FileExistsError("Choose a new output path")
     root=Path(root).resolve()
     cols=min(6,len(assets));cw=max(160,16*zoom+16);ch=16*zoom+48
-    sheet=Image.new("RGB",(cols*cw,((len(assets)+cols-1)//cols)*ch+44),"#f0f0f0")
+    sheet=Image.new("RGB",(max(480,cols*cw),((len(assets)+cols-1)//cols)*ch+44),"#f0f0f0")
     draw=ImageDraw.Draw(sheet)
     draw.text((8,4),"Silk / Mini by Mark James - see library ATTRIBUTION.txt",fill="black")
     draw.text((8,20),"Original historical web assets; first frames, nearest-neighbor",fill="black")
