@@ -11,3 +11,5 @@ Read ../../references/wap.md and device profile. Prefer WML for Nokia work unles
 Run the shared CLI from the plugin root: `python scripts/retro.py --help`. See ../../references/tooling.md for commands and dependencies.
 
 Read ../../references/historical/techniques.md (HIST-WAP-01) before generating an early Series 40 image menu. Ordinary inline icon/text layout is not guaranteed; investigate table-based markup on the target browser. Preserve alt text and leave system chrome to the browser. Do not claim a full raster is feasible WML.
+
+For historical browser pictograms, see the Openwave and KDDI records in ../../references/historical/mobile-pictograms.json. These are research leads, not Nokia-supported glyphs or cleared WML assets.

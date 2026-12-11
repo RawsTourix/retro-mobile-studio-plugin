@@ -42,3 +42,5 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] Import and verify a separate noncommercial Lethal Metal raster snapshot: 74 images (71 BMP, 3 PNG), 209 inventory records; per-file period originality remains unverified.
 - [ ] Inspect sprite sheets, animation metadata and per-file versions; do not assert original 2003 color graphics without evidence.
+
+- [ ] Japanese mobile pictogram catalog and local research index: 38 motif-level leads across three providers, five collection records; CI pending. Original artwork and per-file date/rights verification remain pending.

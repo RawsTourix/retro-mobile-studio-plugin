@@ -17,3 +17,5 @@ Consult ../../references/historical/collections.json for the mobile-first resear
 See ../../references/historical/extended-collections.json for genuine J2ME research leads and license restrictions, notably Lethal Metal. Do not confuse the code license with graphics rights or assume the current mirror contains only period-original artwork.
 
 Read ../../references/historical/mobile-research.md for the restricted Lethal Metal corpus. In a repository checkout, inspect `library/historical/research-only/lethalmetal/` if present. Distinguish the later mirror, the 2005 modified art release and the original commercial artwork. Research-only files are not default export candidates and must not enter the runtime ZIP.
+
+Read ../../references/historical/mobile-pictograms.md for Japanese carrier and Openwave WAP pictogram research. Use `scripts/mobile_pictograms.py search` for identifier-level leads. Vendor artwork is not included and rights remain unverified. Local user-supplied files may be indexed with the research-only manifest, never published automatically.
