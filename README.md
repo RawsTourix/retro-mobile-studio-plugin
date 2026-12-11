@@ -60,3 +60,6 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 
 ## Japanese mobile pictogram research
 [Provider and pictogram catalog](references/historical/mobile-pictograms.md): 38 motif-level research leads and five collection records, including Openwave WAP browser charts. Offline metadata search and explicit local raster indexing preserve source identity and decoded frame timing without redistribution. No vendor image bytes are bundled.
+
+## Nokia RM-37 offline research
+[RM-37 source and tool register](references/historical/nokia-rm37.md) and `scripts/nokia_firmware_scan.py` provide read-only signature diagnostics and validated standard PNG/GIF carving. No firmware or device-specific assets are bundled; no actual Nokia 6610i extraction is claimed.
