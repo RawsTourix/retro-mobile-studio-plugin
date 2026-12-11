@@ -1,36 +1,25 @@
-name: Materialize restricted J2ME research
+name: Verify restricted J2ME research
 on:
   push:
     branches: [dev/j2me-research-corpus]
     paths:
       - '.github/workflows/materialize-mobile-research.yml'
+      - 'library/historical/research-only/**'
+  pull_request:
+    paths:
+      - 'library/historical/research-only/**'
+      - 'scripts/mobile_research.py'
+      - '.github/workflows/materialize-mobile-research.yml'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  snapshot:
-    if: github.repository == 'RawsTourix/retro-mobile-studio-plugin' && github.ref == 'refs/heads/dev/j2me-research-corpus'
+  verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-    permissions:
-      contents: write
-    concurrency:
-      group: mobile-research-development-snapshot
-      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.sha }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: python -m pip install -r requirements.txt
-      - run: python -m unittest discover -s tests -v
-      - name: Materialize reviewed licensed artwork
-        run: python scripts/mobile_research.py import-reviewed --out-dir library/historical/research-only/lethalmetal
-      - name: Verify and commit only the restricted research corpus
-        run: |
-          python scripts/mobile_research.py verify --library library/historical/research-only/lethalmetal
-          git add -- library/historical/research-only/lethalmetal/
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Materialize restricted J2ME research snapshot"
-          git push origin HEAD:refs/heads/dev/j2me-research-corpus
+      - run: python scripts/mobile_research.py verify --library library/historical/research-only/lethalmetal
