@@ -56,3 +56,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] Traverse all 247 RM-37 ANIM command tables; experimentally decode 626/656 raster references including 0E, 0F and 0583. All 13 startup raster blocks recovered. Candidate core and nine synthetic regression tests committed; exact CLI acceptance and CI pending.
 - [ ] Decode the remaining 30 raster references (0105/0205/0b05/0c05/0d05), verify playback and palette/mask semantics.
+
+- [x] Experimentally decode all 656/656 RM-37 4.40 ANIM raster references across 12 observed formats; 372 distinct raster/mask tuples. Private organized export verified. Decoder changes and synthetic tests committed; exact repository CLI acceptance and final CI pending.
+- [ ] Verify mask compositing, palette/theme selection and playback control/timing; do not equate complete raster decoding with complete ANIM playback.
