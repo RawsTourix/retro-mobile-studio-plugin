@@ -36,3 +36,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 - [x] Complete Silk and Mini corpus import: 1144 original files materialized in Git commit 977fd0f6a5bdeb2f0541430a6bb948f049389389; all per-file hashes checked during materialization.
 - [ ] Original mobile, J2ME, WAP, type and decoration corpora with per-file provenance; link-only until rights and actual resources are established.
 - [ ] Local research import and multi-format, multi-size sample indexing.
+
+- [ ] Extended historical BDF typography and tilesheets: implementation in candidate; materialization and CI acceptance pending.
+- [ ] Review actual Lethal Metal asset provenance and noncommercial graphics license before local research import.
