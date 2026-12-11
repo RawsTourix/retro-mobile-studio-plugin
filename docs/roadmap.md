@@ -45,5 +45,5 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [ ] Japanese mobile pictogram catalog and local research index: 38 motif-level leads across three providers, five collection records; CI pending. Original artwork and per-file date/rights verification remain pending.
 
-- [ ] RM-37 offline first-pass scanner and synthetic tests; actual archive acquisition and format validation pending.
-- [ ] Verified DCT4 PPM FONT/ANIM parsing and private native resource inventory after actual inputs are obtained.
+- [x] Acquire and inspect user-supplied RM-37 4.40 archive offline; validate 12 PPM section checksums. New narrow parser and synthetic tests added; exact-CLI real-file acceptance pending.
+- [ ] Full ANIM palette/compositing and FONT glyph decoding; 247 structural ANIM records and 40 candidate bitplanes identified offline.
