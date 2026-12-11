@@ -38,10 +38,7 @@
         144,
         144
       ],
-      "size": [
-        16,
-        16
-      ],
+      "size": null,
       "license": "LicenseRef-FamFamFam-Mini",
       "license_url": "https://github.com/legacy-icons/famfamfam-mini/blob/c43d2bb11966290ae1c665ea8db1fb2a20596a5b/LICENSE.md",
       "original_source": "http://www.famfamfam.com/lab/icons/mini/",
@@ -49,7 +46,12 @@
       "license_marker": "144 GIF icons available for free use for any purpose",
       "era": "mid-2000s",
       "year": null,
-      "platform": "historical web"
+      "platform": "historical web",
+      "size_bounds": [
+        1,
+        64
+      ],
+      "notes": "Native GIF dimensions vary; icon_alert.gif has a 16x15 logical screen. Never resize originals."
     }
   ],
   "research_collections": [
