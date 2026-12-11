@@ -21,3 +21,5 @@ For a matching miniature-icon category, generate a historical sample atlas using
 For additional reference samples, consult ../../references/historical/library.md and collections.json. Distinguish actual downloaded raster assets from link-only historical collections. If the extended library exists, select relevant samples with `scripts/reference_library.py search`; never replace the source's landmarks or proportions.
 
 In a full repository checkout the canonical historical raster library is `library/historical/`; inspect its index and original images. The portable runtime still includes six offline samples; do not assume the full repository library is bundled in the plugin.
+
+Use the measured H06 baseline in ../../references/historical/graphics-analysis.md to guide candidate selection; never let corpus statistics override the user's source proportions or detail. Separate historical style hypotheses from pixel reconstruction fidelity.
