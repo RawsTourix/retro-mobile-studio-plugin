@@ -10,4 +10,4 @@ Read ../../references/pixel-art.md and the selected device profile. Determine ta
 
 Run the shared CLI from the plugin root: `python scripts/retro.py --help`. See ../../references/tooling.md for commands and dependencies.
 
-For miniature icons, read ../../references/historical/techniques.md (HIST-ICON-01, HIST-ICON-02, HIST-COLOR-01) and follow ../../references/historical/reconstruct-mini-icon.md. Use `python scripts/historical_sources.py --topic icons` from plugin root for source leads. No third-party artwork is bundled yet; do not claim to have inspected an unavailable sample.
+For miniature icons, read ../../references/historical/techniques.md (HIST-ICON-01, HIST-ICON-02, HIST-COLOR-01) and follow ../../references/historical/reconstruct-mini-icon.md. Use `python scripts/historical_sources.py --topic icons` from plugin root for source leads. Six attributed Silk web icons are bundled. Read ../../references/historical/atlas.md and generate a native sample atlas for the relevant category before drawing; do not claim to have inspected an unavailable sample.
