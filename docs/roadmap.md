@@ -67,3 +67,8 @@ Firmware extraction remains a separate research milestone; original assets are n
 - [x] Real-file acceptance of the CI52 packaged RM-37 parsers: 656/656 references, 372/372 RGBA matches, 5017 font mappings, byte-identical startup GIF.
 - [x] Inspect all 247 timelines; 39 repeat-like pairs, 15 backdrop candidates, 57 Y/X candidates; six local candidate previews. Timeline code and six tests committed, final CI pending.
 - [ ] Playback semantics require independent evidence (especially record 216 opcode 1/6, repeat counts, clipping and active theme). Do not block the pixel-art reconstruction module on full animation emulation.
+
+### H06 empirical analysis
+- [x] Measure 1516 real raster resources (372 RM-37, 1144 web icons), stratify by platform/native dimensions, establish six evidence-informed reconstruction recommendations; exact analysis script tested locally and seven synthetic tests passed.
+- [ ] Extend to typography, tiles, J2ME and semantic role labels; quantify geometry/contour and color-cluster characteristics.
+- [ ] Candidate reconstruction geometry contracts, visual QA and original WAP reference acceptance.
