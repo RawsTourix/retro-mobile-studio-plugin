@@ -96,3 +96,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] E08 conservative unknown-label proposals, fixed seeds and two-scale agreement; nine local tests, real crop trials and 372 native-asset label-withholding checks. No new art accepted; CI pending.
 - [ ] Reference-scale sampling and boundary evidence under actual RGB corruption, local model selection, then integrated reconstruction trials; validate on mixed shapes/patterns/text with known ground truth.
+
+- [x] E09 known-canvas reconstruction benchmark: 72 assets (40 RM-37, 24 historical web, 8 synthetic), 3456 cases, six corruptions, four samplers and raw/oracle palette distinction. Nine local tests passed. Prior CI68 success; new CI pending. No blind restoration or real-reference visual acceptance claimed.
+- [ ] Blind grid/palette and degradation hypotheses, integrate prior structural/refinement modules; test held-out corruption families and assets before new real WAP reconstruction.
