@@ -99,3 +99,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] E09 known-canvas reconstruction benchmark: 72 assets (40 RM-37, 24 historical web, 8 synthetic), 3456 cases, six corruptions, four samplers and raw/oracle palette distinction. Nine local tests passed. Prior CI68 success; new CI pending. No blind restoration or real-reference visual acceptance claimed.
 - [ ] Blind grid/palette and degradation hypotheses, integrate prior structural/refinement modules; test held-out corruption families and assets before new real WAP reconstruction.
+
+- [x] E10 initial adaptive sampling/observed palette candidates and strict integer-grid integration, 26 held-out asset IDs, 130 blind trials and 780 known-size scores, nine local tests. Negative results recorded; CI pending.
+- [ ] Robust degradation and phase/pitch hypotheses, spatially supported palette estimation, independent corruption-family tests. Current heuristic not accepted as universal reconstruction; WAP art remains unaccepted.
