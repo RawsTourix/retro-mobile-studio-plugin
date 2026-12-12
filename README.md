@@ -72,3 +72,5 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 [Component reconstruction E04](references/historical/component-reconstruction.md) compares three deterministic sampling methods and a separate explicit manual grid trace. The tool generates candidates rather than claiming automatic faithful pixel-art reconstruction.
 
 [Structured reconstruction E04c](references/historical/structured-reconstruction.md) adds explicit nested curve, font-glyph and per-glyph outline rasterizers; annotated geometry and actual visual review remain required.
+
+[Structural fitting E05](references/historical/structure-fitting.md) adds generic parallel line/circular band fitting, annotated contours and exact native periodic-pattern evidence. Unknown structures abstain; visual acceptance remains separate.
