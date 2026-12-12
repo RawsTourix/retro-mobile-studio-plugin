@@ -84,3 +84,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] E04d bounded reversible revision gate; real cloud trial 9/810 changed pixels, 715 locked unchanged, 8 synthetic tests passed locally. CI pending; candidate artistic review pending.
 - [ ] Semantic component routing, constrained candidate fitting, localized defect proposal and independent visual review across multiple component classes.
+
+- [x] E05 generic shared line/circle fitting, native band rasterization, closed polygon candidate and exact periodic tile evidence; real rainbow outer/inner trial, eight synthetic tests passed locally. CI pending; cloud/inner bands visual fidelity unresolved.
+- [ ] Region evidence extraction and multi-hypothesis structural routing; general offset curves, independent contour constraints, approximate patterns and text recognition. Avoid object-specific assumptions.
