@@ -90,3 +90,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] E06 exact/approximate color labeling, observed edge samples and competing constant/affine/periodic hypotheses; 9 local regression tests, 372 native assets preserve all opaque RGB values, real rainbow/WAP evidence extracted. Prior CI65 passed; new CI pending.
 - [ ] Spatially coherent segmentation, independent fitting and local structural classification; fix real cloud/band geometry and text recognition before artistic acceptance.
+
+- [x] E07 spatial component partition, adjacency graph and exact closed grid-edge contours; real E06 maps and 372 RM-37 assets round-trip; eight local tests including 100 random maps. CI pending.
+- [ ] Source-aware spatial refinement of uncertain labels with independent boundary checks, local structural hypotheses, text routing and visual reconstruction acceptance. No automatic semantic segmentation or occlusion inference yet.
