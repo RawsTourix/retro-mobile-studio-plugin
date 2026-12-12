@@ -68,3 +68,5 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 [H06 empirical baseline](references/historical/graphics-analysis.md) compares 1516 real native raster resources and documents evidence-informed design rules. `scripts/graphics_analysis.py` computes descriptive metrics without modifying artwork or claiming automatic authenticity. Firmware-derived per-asset reports remain local.
 
 [H06 geometry diagnostics](references/historical/geometry-analysis.md) adds native connectivity, silhouette symmetry, exact-color clusters and explicit-mask/landmark comparisons. No inferred segmentation, resizing or automatic authenticity claim.
+
+[Component reconstruction E04](references/historical/component-reconstruction.md) compares three deterministic sampling methods and a separate explicit manual grid trace. The tool generates candidates rather than claiming automatic faithful pixel-art reconstruction.

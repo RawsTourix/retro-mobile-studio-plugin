@@ -75,3 +75,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] H06 geometry baseline on the same 1516 actual rasters, explicit silhouette/landmark gate, eight local synthetic tests. Reopen original WAP experiment and confirm cat shrink via approximate region metadata. CI pending.
 - [ ] H06 target-canvas mapping and explicit annotated semantic masks/landmarks, candidate reconstruction and visual comparison. True stroke-width/contour-role analysis still pending.
+
+- [x] E04 first component trial on original generated WAP cat: 26x21 isolated target, explicit source mask, three sampling variants and local manual trace. Aspect error 0.63%; visual review pending. Generic sampler and seven regression tests added; CI pending.
+- [ ] Refine explicit role/landmark contracts, test multiple component classes and integrate native WML export after visual acceptance.
