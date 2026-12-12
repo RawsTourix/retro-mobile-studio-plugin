@@ -1,0 +1,19 @@
+# E08 — conservative spatial label refinement
+
+This module proposes labels for unknown opaque pixels in an E06 evidence map; it does not recover missing RGB pixels or semantic shapes. The original image remains available. Known labels are frozen, nonopaque unknowns cannot be changed, and all votes use the original seed labels, never previous proposals. A proposal requires the same dominant label at radii r and 2r (default r=2), at least three supporting neighbors at each scale, and weighted vote share >=0.85. Weight is (1-color_distance/65)^2/(1+spatial_distance_squared) for neighbors within the RGB distance gate. A candidate palette color must be within RGB Euclidean distance 65 and no more than 12 further away than the nearest palette prototype. These are explicit heuristic defaults, not learned probabilities or universal settings. The color metric is not perceptually uniform. Exact native labels are checked against source RGB. The source dimensions and label map are validated. CLI checks the original source file hash when present in the evidence report.
+
+```bash
+python scripts/spatial_refinement.py --image work/source.png --evidence work/evidence/report.json --out-dir work/refined
+```
+
+Optional --settings JSON overrides defaults. Output evidence.json retains proposed labels as a separate candidate, proposals.json records coordinates, support, vote shares and color distances, labels.png is a diagnostic (transparent cells = unknown, not reconstructed alpha). Do not feed proposed labels back as independent confirmed seeds; repeated propagation is not validated. Do not assume proposed labels are true. Never automatically remove small regions, erase dither, smooth edges, or turn unknown alpha into opaque art. The module does not detect actual dither intent, recover a grid, infer occlusion or revise already-known misclassifications.
+
+## Real experiments
+
+Reopened E07 private experiment, original E06 reports and source crops, with existing color prototypes and no threshold retuning. Rainbow/cloud: 2429 -> 2078 unknowns, 351 proposals, 1600 -> 1401 four-connected regions. WAP: 716 -> 541 unknowns, 175 proposals, 252 -> 238 regions. Zero changes to known labels. Remaining unknowns are deliberately unfilled. Region-count reduction is descriptive, not a visual quality score.
+
+Withheld-label tests: seeded random sample of approximately 10% of known labels, retaining original RGB, palette and other labels. Rainbow: 427 held out, 160 correct relative to original E06 label, 0 different, 267 abstentions. WAP: 274 held out, 271 correct relative to E06 label, 0 different, 3 abstentions. E06 labels are themselves approximate, not ground truth. This evaluates consistency on known cells only, not the correctness of newly proposed labels on naturally uncertain cells.
+
+Native corpus: 372 RGBA assets from the prior private RM-37 display archive, 621692 pixels. Exact labels preserved on all 372, zero nonopaque proposals. Seeded per-asset withheld-label test (about 10% of opaque labels, original RGB retained): 56073 hidden, 45441 recovered correctly, 0 wrong, 10632 abstained. Native RGB and well-separated palette aid the result; this is not an image corruption recovery benchmark. Nine local unit tests passed. Exact module/test blobs 4f6074950fe7f55de2c64d19c359117a92c0c27c and 086d7cbb4a9242706b52536a6834cfa23374f724 match local files. Previous CI67 succeeded. No private source, reports, firmware-derived assets or font files committed.
+
+Next: investigate reference-scale sampling and independent boundary evidence for structurally coherent regions, including synthetic noise/downsampling benchmarks with actual corrupted RGB and ground truth. Preserve authentic patterns and abstain when evidence is insufficient. The old cloud and rainbow remain visually rejected, WAP not accepted, cat unchanged. No new final artwork or generic semantic recognition claimed.
