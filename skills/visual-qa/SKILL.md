@@ -27,3 +27,5 @@ E04c uses mean per-letter mask IoU within explicit boxes, not whole-word IoU. Do
 Use the E04d revision gate to prove exact RGBA preservation outside the edit mask and verify rollback. A technically valid revision remains visually unreviewed. Compare source, previous candidate, revised candidate and diff; do not accept a revision solely because few pixels changed.
 
 E05 fit residuals measure agreement with annotated boundary samples, not whole-image fidelity. Check apparent widths at native raster scale, internal band boundaries and contour shape independently. Reject high-residual or degenerate fits. Never claim a low training residual proves accurate reconstruction.
+
+E06 color labels may be unknown; diagnostic alpha is not reconstructed transparency. Check edge coverage and sample provenance before fitting; a handful of noisy or correlated samples cannot validate an entire contour. Validation used for model selection is not an independent final test.
