@@ -93,3 +93,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] E07 spatial component partition, adjacency graph and exact closed grid-edge contours; real E06 maps and 372 RM-37 assets round-trip; eight local tests including 100 random maps. CI pending.
 - [ ] Source-aware spatial refinement of uncertain labels with independent boundary checks, local structural hypotheses, text routing and visual reconstruction acceptance. No automatic semantic segmentation or occlusion inference yet.
+
+- [x] E08 conservative unknown-label proposals, fixed seeds and two-scale agreement; nine local tests, real crop trials and 372 native-asset label-withholding checks. No new art accepted; CI pending.
+- [ ] Reference-scale sampling and boundary evidence under actual RGB corruption, local model selection, then integrated reconstruction trials; validate on mixed shapes/patterns/text with known ground truth.
