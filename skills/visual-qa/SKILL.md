@@ -33,3 +33,5 @@ E06 color labels may be unknown; diagnostic alpha is not reconstructed transpare
 E07 contour round-trip validates the observed label map, not source classification or artistic fidelity. Treat pseudocolors as diagnostics. Preserve unknowns, holes and diagonal detail; compare source evidence before fitting or merging fragmented regions. See ../../references/historical/spatial-regions.md.
 
 E08 withheld-label tests retain RGB, so their scores measure label consistency rather than restoration of missing pixels. Newly proposed ambiguous labels are unverified; fewer connected components does not prove fidelity. Inspect source evidence, preserve true small details and never treat unknowns as inferred transparency.
+
+E09 benchmark reports exact RGB, pooled and per-image accuracy, MAE, rare-color exact recall and observed color-edge F1. These are distinct diagnostics on known-original synthetic corruption, not semantic fidelity. Separate raw and oracle-palette results; use independent held-out assets and conditions for subsequent algorithm selection. See ../../references/historical/reconstruction-benchmark.md.
