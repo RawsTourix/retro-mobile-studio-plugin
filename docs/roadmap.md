@@ -78,3 +78,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] E04 first component trial on original generated WAP cat: 26x21 isolated target, explicit source mask, three sampling variants and local manual trace. Aspect error 0.63%; visual review pending. Generic sampler and seven regression tests added; CI pending.
 - [ ] Refine explicit role/landmark contracts, test multiple component classes and integrate native WML export after visual acceptance.
+
+- [x] E04c structured curve and glyph candidate rasterizers, nine font trials and explicit glyph master, seven synthetic tests passed locally; real component visual review pending.
+- [ ] Automatic/assisted semantic routing, constrained source fitting and localized revision gate; correct folder footprint and verify all revised components before page assembly.
