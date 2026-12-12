@@ -35,3 +35,5 @@ E07 contour round-trip validates the observed label map, not source classificati
 E08 withheld-label tests retain RGB, so their scores measure label consistency rather than restoration of missing pixels. Newly proposed ambiguous labels are unverified; fewer connected components does not prove fidelity. Inspect source evidence, preserve true small details and never treat unknowns as inferred transparency.
 
 E09 benchmark reports exact RGB, pooled and per-image accuracy, MAE, rare-color exact recall and observed color-edge F1. These are distinct diagnostics on known-original synthetic corruption, not semantic fidelity. Separate raw and oracle-palette results; use independent held-out assets and conditions for subsequent algorithm selection. See ../../references/historical/reconstruction-benchmark.md.
+
+E10 held-out real asset IDs separate known-size results from blind grid coverage. No original palette provided. Palette clustering may lower MAE while worsening exact RGB and detail; do not rank candidates on one metric. Report abstentions and failed hypotheses, not only successful cases. See ../../references/historical/adaptive-reconstruction.md.
