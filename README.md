@@ -76,3 +76,5 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 [Structural fitting E05](references/historical/structure-fitting.md) adds generic parallel line/circular band fitting, annotated contours and exact native periodic-pattern evidence. Unknown structures abstain; visual acceptance remains separate.
 
 [Structural evidence E06](references/historical/structural-evidence.md) extracts observed color-pair edge samples and compares constant, affine RGB and periodic models with abstention. It is a diagnostic, not a finished reconstruction or automatic semantic segmenter.
+
+[Spatial regions E07](references/historical/spatial-regions.md) extracts connected label regions, shared edges and reversible grid-boundary walks without filling unknown pixels or inferring semantic objects.
