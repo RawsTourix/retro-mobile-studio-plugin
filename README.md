@@ -70,3 +70,5 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 [H06 geometry diagnostics](references/historical/geometry-analysis.md) adds native connectivity, silhouette symmetry, exact-color clusters and explicit-mask/landmark comparisons. No inferred segmentation, resizing or automatic authenticity claim.
 
 [Component reconstruction E04](references/historical/component-reconstruction.md) compares three deterministic sampling methods and a separate explicit manual grid trace. The tool generates candidates rather than claiming automatic faithful pixel-art reconstruction.
+
+[Structured reconstruction E04c](references/historical/structured-reconstruction.md) adds explicit nested curve, font-glyph and per-glyph outline rasterizers; annotated geometry and actual visual review remain required.

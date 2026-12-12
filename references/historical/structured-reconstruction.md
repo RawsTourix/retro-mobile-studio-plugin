@@ -1,0 +1,19 @@
+# E04c — structured curve and typography candidates
+
+This follows the user's rejection of the folder/rainbow/WAP E04b traces. The approved cat is not modified. The private prior experiment was reopened, including both source crops (rainbow 78x86; WAP 99x35), palette/specification, prior trace, and approximate WAP target mask. The same native target canvases are retained: 27x30 and 34x12. This is reconstruction research, not recovery of a confirmed source pixel grid.
+
+## Curves
+The rainbow candidate uses seven explicitly colored nested elliptical bands sharing a center. Inner and outer semiaxes and intermediate normalized band boundaries are annotated estimates from the source, not an automatic ellipse fit. Strict ordering prevents crossing mathematical boundaries. The cloud uses an explicitly closed sequence of cubic Bezier segments, sampled to a polygon; rasterize once at target cell centers, with a one-pixel inside stroke chosen for this candidate. The cloud overlays the arc. The initial centered-stroke model produced visible gaps; the revised inside-stroke model is a separate rasterization decision, not automatic dilation. Inspect cloud silhouette, band widths, endpoints, visible bounds and stairs at native size. Exact source geometry, stroke appearance and visual acceptance are not established.
+
+## Typography
+Transcribe WAP first. Annotate target boxes independently for W, A, P on the shared baseline (11, exclusive bottom), common height 10 px; preserve spacing. Compare locally available font masters, normalized per glyph to these annotated boxes. This is a shape comparison, not font identification, natural font advance recovery or historical font provenance. Coverage downsample then binary threshold produces palette-exact pixels. A separate candidate defines manually annotated rounded polygon contours and explicit counter paths per letter, rasterized with even-odd fill. It is not automatic outline tracing or a font match. Neither method substitutes native Nokia system glyphs without evidence.
+
+Nine local font candidates were compared (DejaVu Sans Bold, Lato Black, FreeSans Bold, Noto Sans Bold, Comfortaa Bold, Liberation Sans Bold, Noto Sans Black, Noto Sans ExtraBold, Inter Black). Mean per-letter IoU inside fixed boxes relative to the previous approximate projected blue mask: 74.7, 71.6, 66.0, 71.6, 51.1, 61.7, 79.4, 75.6, 79.8 percent respectively. The custom outline candidate scored 83.3 percent. This is not whole-word IoU; pixels outside boxes are not evaluated and the mask is noisy. Do not directly compare these scores to the previous full-word trace IoU. Visual review still required. No source font identity claimed.
+
+## CLI
+```
+python scripts/structured_reconstruction.py --kind rainbow --spec work/rainbow.json --output work/rainbow.png
+python scripts/structured_reconstruction.py --kind text --spec work/text.json --font /path/to/font.ttf --output work/font.png
+python scripts/structured_reconstruction.py --kind outline-text --spec work/outlines.json --output work/wordmark.png
+```
+See structured-reconstruction.example.json for synthetic schema examples. Input geometry is explicit, not inferred. The tool produces candidates up to 128x128 with binary alpha. It does not perform OCR, automatically fit curves, validate topology of arbitrary paths, infer appropriate font sizes, or perform visual acceptance. Trusted, reviewed JSON annotations only. Font paths are user-supplied; font files are not redistributed. Local experiment PNG/GIF exports were round-trip checked for exact alpha and visible RGB (rainbow, outline WAP, Noto Black, Inter Black). Seven synthetic tests passed; exact local code blob f3c659df42eb9ae9cc77bd0ba3f1274d9d45e8d1. Private source, geometry annotations, renderings and font files excluded from Git. Future work: semantic router, constrained fitting and localized edit provenance, folder footprint and geometry, independent visual review.
