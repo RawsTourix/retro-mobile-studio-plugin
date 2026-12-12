@@ -36,3 +36,18 @@ Each trial compares center, area-vote, area-mean and manually specified trace wi
 | WAP | 92.20% | 100% | 71.19% | 3 |
 
 Area IoU is again by construction. Trace IoU is a diagnostic against approximate projected masks, not independent fidelity; WAP requires further shape review. Three trace PNGs were converted to GIF with explicit transparent index and palette; reopening verified every alpha value and all visible RGB pixels (hidden RGB irrelevant). Actual WML browser/device acceptance remains untested. Local ZIP contains the source crops, masks, candidate PNGs, trace maps, GIFs, report, comparison and reproducible Python driver. Private images and derived pixel maps remain local. User review of the three new traces remains pending. CI59 at cfc75542fdef862f635011ee306dae90e28f749d passed before this documentation-only update.
+
+
+## E04b user review — 2026-12-12
+
+The three new traces are NOT accepted as faithful reconstructions. User feedback: the folder is relatively acceptable but standardized and smaller; this may be appropriate as a separate 128x128 menu adaptation. Rainbow bands have crooked left edges; cloud side contour is crooked. WAP looks cartoonish; recognize the text first and reconstruct as typography. The previously accepted cat candidate 6 remains unchanged.
+
+Reopened the actual E04b ZIP/report and comparison. Trace canvas/visible alpha bounds (exclusive end): folder 14x10 / [1,0,14,10), rainbow 27x30 / [0,0,27,29), WAP 34x12 / [0,0,33,11). Canvas aspect agreement alone does not establish object size fidelity. Existing width-derived sizing is an experiment decision, not ground truth. Do not infer the desired larger folder size from the feedback.
+
+### Required routing before the next trial
+1. Transcribe all readable lettering first, including custom wordmarks; label text vs bitmap lettering vs other graphic. Route WAP to bitmap-typography. Compare glyphs W, A, P separately, establish baseline, cap height, per-glyph width, counter shapes, stem weights, spacing and terminal shapes against source. Compare plausible bold rounded typefaces or construct source-constrained glyphs; no generic cartoon glyph substitution. Keep wordmark geometry and native browser text separate.
+2. Distinguish regular object geometry, decorative curves and organic sprites. Folder: annotate tab position/height, corners, body edge lengths, outline width, tonal regions and actual visible bounds. Preserve source-relative footprint and individual character; a simplified menu-size icon must be separately named adaptation, not the faithful reconstruction.
+3. Rainbow: fit a common measured curve family to source band boundaries, compare projected band spacing, thickness, end positions and pixel step continuity. Keep band boundaries ordered, avoid independent jagged column decisions; no forced perfect circle or equal bands unless evidence supports it. Cloud: model separate lobes and their junctions, preserve source silhouette and verify side contour; compose rainbow and cloud with an explicit overlap order. Rasterize once to the target grid with no final antialiasing, sharpening or thickening. Review any local cell corrections explicitly.
+4. Record reconstruction vs adaptation, source and target object bounds (not just canvas), component role and target mapping before output. Review crop, overlay, native and integer-zoom render. Keep rejected candidates as failures; do not change approved cat. No overall page acceptance until component review.
+
+These are procedural requirements, not implemented curve-fitting or glyph-recognition tools. Next experiment should isolate structural-curve and text-specific approaches, then seek visual review.
