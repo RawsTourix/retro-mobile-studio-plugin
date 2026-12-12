@@ -25,3 +25,5 @@ Treat explicit user rejection as a failed visual acceptance gate regardless of I
 E04c uses mean per-letter mask IoU within explicit boxes, not whole-word IoU. Do not compare those metrics directly. Inspect glyph counters, alignment and weight, and assess curve/cloud contours visually; retain user rejection until reviewed. See ../../references/historical/structured-reconstruction.md.
 
 Use the E04d revision gate to prove exact RGBA preservation outside the edit mask and verify rollback. A technically valid revision remains visually unreviewed. Compare source, previous candidate, revised candidate and diff; do not accept a revision solely because few pixels changed.
+
+E05 fit residuals measure agreement with annotated boundary samples, not whole-image fidelity. Check apparent widths at native raster scale, internal band boundaries and contour shape independently. Reject high-residual or degenerate fits. Never claim a low training residual proves accurate reconstruction.
