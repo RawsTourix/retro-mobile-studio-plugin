@@ -21,3 +21,5 @@ Use `geometry_analysis.py` to report foreground connectivity, holes, exposed pix
 The E04 component experiment shows that mask IoU 1 can coexist with poor internal details. Check eyes, ears, feet, whiskers and other landmarks visually at native size. Compare different candidate methods; explicitly distinguish artistic manual traces from automatic output.
 
 Treat explicit user rejection as a failed visual acceptance gate regardless of IoU/GIF checks. Record actual visible bounds separately from canvas dimensions. For curved bands inspect pixel stair-step continuity, width and ordered boundaries; for text inspect individual letterforms, baseline and spacing. Preserve accepted components and revise only rejected ones. See E04b user review in ../../references/historical/component-reconstruction.md.
+
+E04c uses mean per-letter mask IoU within explicit boxes, not whole-word IoU. Do not compare those metrics directly. Inspect glyph counters, alignment and weight, and assess curve/cloud contours visually; retain user rejection until reviewed. See ../../references/historical/structured-reconstruction.md.
