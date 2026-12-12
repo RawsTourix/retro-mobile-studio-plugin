@@ -82,3 +82,5 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 [Spatial label refinement E08](references/historical/spatial-refinement.md) proposes unknown opaque labels with two-scale consensus and fixed original anchors. Proposals and visual acceptance remain separate.
 
 [Reconstruction benchmark E09](references/historical/reconstruction-benchmark.md) tests native sampling under six controlled degradations, separates raw RGB from privileged original-palette results, and measures exact pixels, rare colors and color-edge preservation. Known canvas only; no blind restoration claim.
+
+[Adaptive reconstruction E10](references/historical/adaptive-reconstruction.md) integrates conservative integer-grid detection and generates raw and observed-palette candidates. Held-out tests document both successes and limitations; no automatic acceptance.
