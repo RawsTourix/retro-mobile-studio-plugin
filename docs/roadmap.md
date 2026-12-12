@@ -81,3 +81,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] E04c structured curve and glyph candidate rasterizers, nine font trials and explicit glyph master, seven synthetic tests passed locally; real component visual review pending.
 - [ ] Automatic/assisted semantic routing, constrained source fitting and localized revision gate; correct folder footprint and verify all revised components before page assembly.
+
+- [x] E04d bounded reversible revision gate; real cloud trial 9/810 changed pixels, 715 locked unchanged, 8 synthetic tests passed locally. CI pending; candidate artistic review pending.
+- [ ] Semantic component routing, constrained candidate fitting, localized defect proposal and independent visual review across multiple component classes.
