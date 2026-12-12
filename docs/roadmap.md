@@ -87,3 +87,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] E05 generic shared line/circle fitting, native band rasterization, closed polygon candidate and exact periodic tile evidence; real rainbow outer/inner trial, eight synthetic tests passed locally. CI pending; cloud/inner bands visual fidelity unresolved.
 - [ ] Region evidence extraction and multi-hypothesis structural routing; general offset curves, independent contour constraints, approximate patterns and text recognition. Avoid object-specific assumptions.
+
+- [x] E06 exact/approximate color labeling, observed edge samples and competing constant/affine/periodic hypotheses; 9 local regression tests, 372 native assets preserve all opaque RGB values, real rainbow/WAP evidence extracted. Prior CI65 passed; new CI pending.
+- [ ] Spatially coherent segmentation, independent fitting and local structural classification; fix real cloud/band geometry and text recognition before artistic acceptance.
