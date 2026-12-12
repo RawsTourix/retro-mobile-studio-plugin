@@ -29,3 +29,5 @@ Use the E04d revision gate to prove exact RGBA preservation outside the edit mas
 E05 fit residuals measure agreement with annotated boundary samples, not whole-image fidelity. Check apparent widths at native raster scale, internal band boundaries and contour shape independently. Reject high-residual or degenerate fits. Never claim a low training residual proves accurate reconstruction.
 
 E06 color labels may be unknown; diagnostic alpha is not reconstructed transparency. Check edge coverage and sample provenance before fitting; a handful of noisy or correlated samples cannot validate an entire contour. Validation used for model selection is not an independent final test.
+
+E07 contour round-trip validates the observed label map, not source classification or artistic fidelity. Treat pseudocolors as diagnostics. Preserve unknowns, holes and diagonal detail; compare source evidence before fitting or merging fragmented regions. See ../../references/historical/spatial-regions.md.
