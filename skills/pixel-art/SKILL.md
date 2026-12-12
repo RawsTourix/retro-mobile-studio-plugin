@@ -27,3 +27,5 @@ For multi-band curves, measure a shared curve family and relative band thickness
 `structured_reconstruction.py --kind rainbow` rasterizes a reviewed nested ellipse family and closed Bezier cloud path directly to a native binary-alpha grid. Inspect visible shape and band widths; a nested curve model is not evidence of exact source geometry. See ../../references/historical/structured-reconstruction.md.
 
 Use `scripts/structure_fitting.py pattern` on verified native opaque regions to detect exact small repeating tiles or solid regions. Unknown/no exact repeat is a valid outcome. This is not automatic dither or gradient recognition. For parallel bands use distance-based levels; for closed shapes review inner-edge versus distance strokes. See ../../references/historical/structure-fitting.md.
+
+For opaque rectangular regions, E06 compares constant, affine RGB and small repeated-tile hypotheses using training and validation pixel errors. Validation also selects the tile; periodicity is not proof of intentional dithering. See ../../references/historical/structural-evidence.md. Do not flatten complex color structures into one model when no fit passes.

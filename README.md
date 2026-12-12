@@ -74,3 +74,5 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 [Structured reconstruction E04c](references/historical/structured-reconstruction.md) adds explicit nested curve, font-glyph and per-glyph outline rasterizers; annotated geometry and actual visual review remain required.
 
 [Structural fitting E05](references/historical/structure-fitting.md) adds generic parallel line/circular band fitting, annotated contours and exact native periodic-pattern evidence. Unknown structures abstain; visual acceptance remains separate.
+
+[Structural evidence E06](references/historical/structural-evidence.md) extracts observed color-pair edge samples and compares constant, affine RGB and periodic models with abstention. It is a diagnostic, not a finished reconstruction or automatic semantic segmenter.
