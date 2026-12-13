@@ -6,3 +6,6 @@
 *.wml text eol=lf
 *.svg text eol=lf
 *.yml text eol=lf
+
+# Historical source bytes are verified by SHA-256; never convert BDF line endings.
+library/historical/fonts/** -text
