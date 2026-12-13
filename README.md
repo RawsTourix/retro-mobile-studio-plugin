@@ -88,3 +88,5 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 [Degradation analysis E11](references/historical/degradation-analysis.md) estimates separate periodic edge and dark-line hypotheses and records both improvements and counterexamples under corrupted observations. No automatic grid acceptance or final raster recovery.
 
 [Inverse rendering E12](references/historical/inverse-rendering.md) compares explicit native and observation-model hypotheses with forward rendering, RGB/edge residuals and ambiguity gates. Known-canvas proposals and explicit manifests are supported; no automatic acceptance or native-grid proof.
+
+[E13 joint optimization](references/historical/joint-optimization.md) fits native colors and bounded crop/LCD/blur/JPEG models, ranks on withheld observation pixels, and retains near-tied candidates. Known canvas only; historical-family benchmark uses committed X11 fonts and surt tile crops.
