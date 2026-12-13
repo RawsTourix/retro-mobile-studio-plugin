@@ -1,2 +1,3 @@
 Pillow>=10
+numpy>=1.24,<3
 # optional browser render: playwright (and installed Chromium)
