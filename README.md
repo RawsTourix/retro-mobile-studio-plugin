@@ -84,3 +84,5 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 [Reconstruction benchmark E09](references/historical/reconstruction-benchmark.md) tests native sampling under six controlled degradations, separates raw RGB from privileged original-palette results, and measures exact pixels, rare colors and color-edge preservation. Known canvas only; no blind restoration claim.
 
 [Adaptive reconstruction E10](references/historical/adaptive-reconstruction.md) integrates conservative integer-grid detection and generates raw and observed-palette candidates. Held-out tests document both successes and limitations; no automatic acceptance.
+
+[Degradation analysis E11](references/historical/degradation-analysis.md) estimates separate periodic edge and dark-line hypotheses and records both improvements and counterexamples under corrupted observations. No automatic grid acceptance or final raster recovery.
