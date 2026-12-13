@@ -86,3 +86,5 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 [Adaptive reconstruction E10](references/historical/adaptive-reconstruction.md) integrates conservative integer-grid detection and generates raw and observed-palette candidates. Held-out tests document both successes and limitations; no automatic acceptance.
 
 [Degradation analysis E11](references/historical/degradation-analysis.md) estimates separate periodic edge and dark-line hypotheses and records both improvements and counterexamples under corrupted observations. No automatic grid acceptance or final raster recovery.
+
+[Inverse rendering E12](references/historical/inverse-rendering.md) compares explicit native and observation-model hypotheses with forward rendering, RGB/edge residuals and ambiguity gates. Known-canvas proposals and explicit manifests are supported; no automatic acceptance or native-grid proof.
