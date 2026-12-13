@@ -68,3 +68,32 @@ measurements. Fixed settings, no claim of improvement until CI logs verified.
 Next: compare against historical metrics; add robust noise-aware likelihood
 and blind canvas-size competition; preserve ambiguous candidates; evaluate
 the private WAP reference using measured element geometry and visual review.
+
+## Recorded E13 result
+
+Initial CI run 49155546138 (Ubuntu Python 3.12), all 9 E13 tests pass;
+246 total, 2 skipped. All 60 cases paired. Mean per-raster native RGB MAE:
+
+| Profile | Center | E12 | E13 |
+|---|---:|---:|---:|
+| clean | 0 | 0 | 0 |
+| crop | 0 | 0 | 0 |
+| LCD | 9.95620 | 11.31193 | 4.31553 |
+| JPEG | 3.09685 | 2.05231 | 2.62783 |
+| noise | 7.37352 | 2.93355 | 4.42901 |
+| fractional | 9.74900 | 9.74900 | 10.30722 |
+
+LCD exact-pixel mean increases from 7.469% to 14.072%, edge F1 from
+0.54555 to 0.55582. Noise, JPEG and fractional MAE regress relative to
+E12. Rare-color exact recall is zero for all four corrupted profiles
+for both E12 and E13; preserve this failure rather than claim general
+improvement. Clean/crop exact recovery is 100% for all three methods.
+E13 returns 33 conditional candidates and 27 ambiguous results.
+The initial Windows job correctly rejected the BDF bytes after Git
+checkout line-ending conversion; preserve historical fonts with a
+path-specific -text attribute rather than normalizing them during
+verification. No benchmark settings tuned after observing these results.
+
+E14 should retain both E12/E13 proposal families, consider censored
+noise at RGB endpoints and spatially supported palette hypotheses.
+Test new independent assets, not these same examples as a fresh holdout.
