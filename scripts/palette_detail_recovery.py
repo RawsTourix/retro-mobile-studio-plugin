@@ -36,10 +36,10 @@ def noise_evidence(blocks):
     # At endpoints the observable range is one-sided.
     ranges = (hi-lo).astype(float)
     clipped = ((lo == 0) & (mid < 25)) | ((hi == 255) & (mid > 230))
-    est = np.concatenate([ranges[interior]/2, ranges[clipped]])
+    est = ranges[interior]/2 if interior.sum() >= 12 else ranges[clipped]
     if len(est) < 12:
         return {"supported": False, "reason": "insufficient noise range evidence"}
-    amp = int(np.rint(np.quantile(est, .9)))
+    amp = int(np.rint(np.quantile(est, .95)))
     residual = blocks.astype(float)-blocks.mean(axis=(2, 3), keepdims=True)
     phase_bias = np.abs(residual.mean(axis=(0, 1))).max()
     # Centering within cells itself induces a small negative correlation.
@@ -84,6 +84,9 @@ def interval_palette(blocks, amplitude, pool=True):
     # Frequency-ordered seeds, then exact joint interval intersection.
     # A member can be merged only if a single color explains every sample.
     unique, inverse, counts = np.unique(out, axis=0, return_inverse=True, return_counts=True)
+    inverse = inverse.ravel()
+    if len(unique) > 2048:
+        return out, len(unique)  # bound pooling; retain per-cell estimate
     remaining = np.ones(len(out), dtype=bool)
     for k in sorted(range(len(unique)), key=lambda k: (-int(counts[k]), tuple(unique[k]))):
         members = np.flatnonzero(remaining & (inverse == k))
@@ -169,6 +172,8 @@ def palette_proposal(base, evidence, radius=5):
 def recover(observation, size):
     obs = opaque(observation)
     size = tuple(size)
+    if obs.width*obs.height*28 > 10_000_000:
+        raise ValueError("Observation exceeds bounded search budget")
     if not ints(size,2,1,128) or any(a < 2*b for a,b in zip(obs.size,size)):
         raise ValueError("Known canvas and >=2x observation required")
     proposals = known_canvas(obs,size)
