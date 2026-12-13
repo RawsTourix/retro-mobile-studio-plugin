@@ -101,6 +101,14 @@ class InverseRenderingTests(unittest.TestCase):
         self.assertEqual(report["best_trial"], "right")
         self.assertGreater(report["trials"][1]["loss"], 0)
 
+    def test_synthetic_benchmark(self):
+        from inverse_rendering_benchmark import benchmark
+        import json
+        report = benchmark()
+        self.assertEqual(len(report["cases"]), 40)
+        self.assertEqual(report["summary"]["clean"]["exact_best"], 8)
+        print("E12 BENCHMARK " + json.dumps(report["summary"], sort_keys=True), flush=True)
+
 
 if __name__ == "__main__":
     unittest.main()
