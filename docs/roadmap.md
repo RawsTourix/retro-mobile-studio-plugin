@@ -102,3 +102,6 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] E10 initial adaptive sampling/observed palette candidates and strict integer-grid integration, 26 held-out asset IDs, 130 blind trials and 780 known-size scores, nine local tests. Negative results recorded; CI pending.
 - [ ] Robust degradation and phase/pitch hypotheses, spatially supported palette estimation, independent corruption-family tests. Current heuristic not accepted as universal reconstruction; WAP art remains unaccepted.
+
+- [x] E11 separate periodic edge/dark-line diagnostics; 90 new-asset corruption trials, negative controls, nine local tests. Improved noisy coverage but wrong hypotheses and periodic-art ambiguity remain. Prior CI70 success; new CI pending.
+- [ ] Forward-render candidate observation models, test arbitration on independent assets/conditions including native patterns, fractional lattice and unknown crop. Keep structural reconstruction separate when no original lattice exists.
