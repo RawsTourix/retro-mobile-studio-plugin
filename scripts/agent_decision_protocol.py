@@ -133,7 +133,7 @@ def state_of(root):
         raise ValueError("Unknown protocol version")
     verify_files(root,meta["files"])
     state=dict(sequence=0,head=sha(canonical(meta)),current=meta["initial"],
-               proposals={},review=None)
+               proposals={},review=None,loop=None,inspections=[],refreshes=[],stop=None)
     paths=sorted((root/"events").glob("*.json"))
     if len(paths)>MAX_EVENTS:
         raise ValueError("Event budget exceeded")
@@ -166,6 +166,19 @@ def state_of(root):
             if p["revision"]!=state["current"]:
                 raise ValueError("Review does not target current revision")
             state["review"]=p
+        elif e["kind"]=="loop_start":
+            if state["loop"] is not None or p["revision"]!=state["current"]:
+                raise ValueError("Invalid loop start")
+            state["loop"]=dict(p,start_sequence=e["sequence"])
+        elif e["kind"] in ("loop_inspect","loop_refresh"):
+            if state["loop"] is None or state["stop"] is not None or p["revision"]!=state["current"]:
+                raise ValueError("Invalid loop evidence history")
+            target="inspections" if e["kind"]=="loop_inspect" else "refreshes"
+            state[target].append(p)
+        elif e["kind"]=="loop_stop":
+            if state["loop"] is None or state["stop"] is not None or p["revision"]!=state["current"]:
+                raise ValueError("Invalid loop stop")
+            state["stop"]=p
         else:
             raise ValueError("Unknown event")
         state["sequence"],state["head"]=e["sequence"],h
@@ -285,7 +298,7 @@ def current_image(root,state):
     return im
 
 
-def inspect_region(root,box=None,out_dir=None):
+def inspect_region(root,box=None,out_dir=None,*,loop_export=False):
     root,meta,state=state_of(root)
     box=checked_box(box or [0,0,*meta["size"]],meta["size"])
     x,y,X,Y=box
@@ -314,7 +327,7 @@ def inspect_region(root,box=None,out_dir=None):
              tools=TOOLS)
     if out_dir is not None:
         folder=local_dir(out_dir)
-        if folder.is_relative_to(root):
+        if folder.is_relative_to(root) and not (loop_export and folder.parent==root/"loop-artifacts"):
             raise ValueError("Inspection output must be separate from evidence workspace")
         folder.mkdir(parents=True,exist_ok=False)
         save_image(folder/"observation-crop.png",read_image(root/"evidence"/"observation.png","RGB").crop(tuple(ob)))
@@ -333,13 +346,17 @@ def inspect_region(root,box=None,out_dir=None):
     return out
 
 
-def require_evidence(meta,refs):
+def require_evidence(meta,refs,state=None):
     allowed={"source","observation","e15","e16","disagreement"}
     if "evidence/residual-bias.png" in meta["files"]:
         allowed.add("residual_bias")
     allowed.update(meta["candidates"])
     allowed.update(r["id"] for r in meta["regions"])
     allowed.update(c["id"] for c in meta["components"])
+    if state is not None:
+        for record in [*state["inspections"],*state["refreshes"]]:
+            allowed.add(record["id"])
+            allowed.update(r["id"] for r in record.get("regions",[]))
     if not isinstance(refs,list) or not refs or any(not isinstance(r,str) or r not in allowed for r in refs):
         raise ValueError("Explicit valid evidence references required")
     return list(dict.fromkeys(refs))
@@ -352,7 +369,7 @@ def propose(root,spec):
     if spec["parent"]!=state["current"]:
         raise ValueError("Stale parent")
     reason=text(spec["reason"],"proposal reason")
-    refs=require_evidence(meta,spec["evidence"])
+    refs=require_evidence(meta,spec["evidence"],state)
     box=checked_box(spec["box"],meta["size"])
     base=current_image(root,state)
     candidate=base.copy()
@@ -413,7 +430,7 @@ def decide(root,spec):
     if decision not in ("select","reject"):
         raise ValueError("Select or reject explicitly")
     reason=text(spec["reason"],"decision reason")
-    refs=require_evidence(meta,spec["evidence"])
+    refs=require_evidence(meta,spec["evidence"],state)
     override=decision=="select" and prop["loss_delta"]>1e-8
     explanation=text(spec.get("tradeoff"),"worse-score artistic tradeoff") if override else None
     payload=dict(id=spec["id"],decision=decision,reason=reason,evidence=refs,
