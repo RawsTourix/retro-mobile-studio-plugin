@@ -83,6 +83,8 @@ def next_packet(workspace):
         recommended="inspect"
     elif c["refresh"] is None and state["current"]!=meta["map_revision"]:
         recommended="refresh"
+    elif state["review"] and state["review"]["verdict"]!="pass" and c["remaining_revisions"]:
+        recommended="inspect"
     else:
         recommended="review"
     regions=c["refresh"]["regions"] if c["refresh"] else meta["regions"]
@@ -90,7 +92,7 @@ def next_packet(workspace):
         goal=state["loop"]["goal"],size=meta["size"],budget={k:c[k] for k in
             ("steps","remaining_steps","selected_revisions","remaining_revisions")},
         recommended_action=recommended,available_actions=actions,
-        whole_image_inspected=c["whole_image_inspected"],
+        whole_image_packet_exported=c["whole_image_inspected"],
         initial_maps_stale=state["current"]!=meta["map_revision"],
         fresh_diagnostic=c["refresh"],regions=regions,
         pending=c["pending"],previous_review=state["review"],
@@ -110,6 +112,7 @@ def record_files(root,folder):
 
 def inspect(root,meta,state,spec):
     box=adp.checked_box(spec.get("box",[0,0,*meta["size"]]),meta["size"])
+    reason=adp.text(spec["reason"],"inspection purpose")
     seq=state["sequence"]+1
     ident="i%04d"%seq
     folder=root/"loop-artifacts"/ident
@@ -124,7 +127,7 @@ def inspect(root,meta,state,spec):
                 adp.save_image(folder/("current-"+name+".png"),adp.read_image(path,"L",True).crop(box))
     payload=dict(id=ident,revision=state["current"],sequence=seq,box=list(box),
         whole=list(box)==[0,0,*meta["size"]],folder=folder.relative_to(root).as_posix(),
-        reason=adp.text(spec["reason"],"inspection purpose"),
+        reason=reason,
         refreshed_evidence=refresh["id"] if refresh else None,
         note="Exported visual packet; actual inspection must be performed by the agent.")
     adp.append_event(root,state,"loop_inspect",payload,record_files(root,folder))
