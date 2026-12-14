@@ -67,6 +67,22 @@ class AgentProtocolTests(unittest.TestCase):
         self.assertFalse(out["maps_stale"])
         self.assertTrue(out["alternatives"])
 
+    def test_inspection_exports_actual_crops(self):
+        folder=self.path/"inspection"
+        out=inspect_region(self.root,[2,3,5,7],folder)
+        with Image.open(folder/"observation-crop.png") as im:
+            self.assertEqual(im.size,(12,20))
+            self.assertEqual(im.tobytes(),self.obs.crop((8,15,20,35)).tobytes())
+        with Image.open(folder/"native-zoom.png") as im:
+            self.assertEqual(im.size,(18,24))
+        self.assertTrue((folder/"inspection.json").is_file())
+        self.assertTrue(out["alternatives"][0]["inspection_file"])
+
+    def test_diagnostic_regions_are_not_edit_permissions(self):
+        p=propose(self.root,self.proposal((11,11),box=(11,11,12,12)))
+        self.assertEqual(p["changed_pixels"],1)
+        self.assertEqual(p["box"],[11,11,12,12])
+
     def test_advisory_override_and_revision(self):
         p=propose(self.root,self.proposal())
         self.assertGreater(p["loss_delta"],0)
