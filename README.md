@@ -98,3 +98,5 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 [E16 spatial adaptive reconstruction](references/historical/spatial-adaptive-reconstruction.md) adds bounded optical-region partitioning, local degradation models, connected-component evidence, structural proposals and residual-bias diagnostics. No automatic semantic recognition or visual acceptance.
 
 [E17 Agent Decision Protocol](references/agent-decision-protocol.md) exposes private evidence workspaces, region inspection, reversible explicit edits, justified mathematical overrides and mandatory whole-image artistic review. Algorithmic diagnostics are advisory; no automatic acceptance.
+
+[E18 Agent Reconstruction Loop](references/agent-reconstruction-loop.md) provides a resumable bounded controller for an external visual agent, with revision-bound refreshed diagnostics, candidate patches, explicit artistic review and unaccepted stop states. The agent is the decision maker; no bundled model API or automatic acceptance.
