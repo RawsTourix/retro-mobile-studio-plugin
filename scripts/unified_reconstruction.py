@@ -147,6 +147,7 @@ def reconstruct(obs, size, *, external=(), locked=None, fuse=True):
     if locked is not None and np.asarray(locked).shape!=(size[1],size[0]):
         raise ValueError("Lock mask size mismatch")
     trials=known_canvas(obs,size)
+    base_models={key_model(m):m for _,_,m in trials}
     # E14 internally calls E13 and supplies its near alternatives and model scores.
     best14, near14, report14=recover(obs,size)
     for i,(im,row) in enumerate(near14):
@@ -161,9 +162,7 @@ def reconstruct(obs, size, *, external=(), locked=None, fuse=True):
     # Structural hypotheses are explicitly authored native rasters, not
     # automatically inferred E05–E08 geometry. Compare them with the same
     # finite model bank used for existing proposals.
-    models={key_model(m):m for _,_,m in trials}
-    # Bound the external model bank to the six standard models plus the E13 best.
-    base_models={key_model(m):m for _,_,m in known_canvas(obs,size)[:6]}
+    # Bound external evaluation to the standard E12 models plus E13 best.
     if best13 is not None:
         m=Model(**report13["best"]["model"])
         base_models[key_model(m)]=m
@@ -218,18 +217,29 @@ def reconstruct(obs, size, *, external=(), locked=None, fuse=True):
     maps=disagreement(list(distinct.values()))
     combined=disagreement([*distinct.values(),*competing])
     best_loss=compare(obs,render(chosen,model))["loss"] if family!="bounded-noise-hypothesis" else None
+    regions=[]
+    spread=np.asarray(maps)
+    for y in range(0,size[1],8):
+        for x in range(0,size[0],8):
+            block=spread[y:y+8,x:x+8]
+            if np.any(block):
+                regions.append(dict(box=[x,y,min(x+8,size[0]),min(y+8,size[1])],
+                                    changed_pixels=int(np.count_nonzero(block)),
+                                    max_channel_range=int(block.max())))
     report=dict(status="unreviewed_candidate",size=list(size),family=family,
                 best_sha256=raster_id(chosen),general_best=general,
                 chosen_forward_loss=best_loss,local_edits=edits,fusion_status=fusion_status,
-                candidates=len(distinct),general_trials=[r for r,_,_ in rows],
+                candidates=len(distinct),disagreement_regions=regions,general_trials=[r for r,_,_ in rows],
                 noise_evidence=report14["noise_evidence"],noise_trials=report14["noise_trials"],
                 uncertain_pixels=int(np.count_nonzero(np.asarray(maps))),
                 cross_family_disagreement_pixels=int(np.count_nonzero(np.asarray(combined))),
                 notice="Scores use observed pixels already used in proposal generation. "
                        "Candidate disagreement is not probability or a bound on actual error; "
                        "same-canvas only. No automatic acceptance or semantic reconstruction.")
-    # Preserve the best other family even when the noise gate routes away.
-    saved={**distinct,**{raster_id(im):im for im in competing}}
+    # Save all evaluated distinct rasters, not just near candidates. Maps use
+    # the narrower declared sets above, rather than every rejected proposal.
+    saved={**{raster_id(im):im for _,im,_ in rows},**distinct,**{raster_id(im):im for im in competing}}
+    report["saved_distinct_rasters"]=len(saved)
     return chosen,saved,maps,combined,report
 
 
