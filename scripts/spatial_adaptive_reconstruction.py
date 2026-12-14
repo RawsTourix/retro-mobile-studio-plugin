@@ -10,11 +10,12 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 from inverse_rendering import Model, opaque, render, compare, raster_id, ints
-from palette_detail_recovery import cells, noise_evidence, recover, detail_mask
+from palette_detail_recovery import cells, recover, detail_mask
 from unified_reconstruction import reconstruct
 from structural_evidence import palette_evidence, hypotheses
 from spatial_regions import segment
 from structure_fitting import exact_pattern
+from spatial_refinement import propose as propose_unknown
 
 MIN_SIDE=6
 MAX_LEAVES=8
@@ -70,7 +71,7 @@ def partition(block, threshold=.075):
     return leaves,decisions
 
 
-def structural_report(im):
+def evidence_for(im):
     a=np.asarray(im)
     colors,counts=np.unique(a.reshape(-1,3),axis=0,return_counts=True)
     if len(colors)<=256:
@@ -79,6 +80,11 @@ def structural_report(im):
         # Frequent observed colors only. Uncertain pixels stay unknown.
         order=sorted(range(len(colors)),key=lambda i:(-int(counts[i]),tuple(colors[i])))[:32]
         evidence=palette_evidence(im,[colors[i].tolist() for i in order],max_distance=12,min_margin=3)
+    return evidence
+
+
+def structural_report(im):
+    evidence=evidence_for(im)
     regions=segment(evidence)
     # Full contours are exact on the provisional labels, never fitted to
     # idealized shapes. Compact summary; no huge embedded coordinate lists.
@@ -109,6 +115,16 @@ def structural_candidates(im):
         candidate=Image.fromarray(np.clip(np.rint(a),0,255).astype(np.uint8))
         if raster_id(candidate)!=raster_id(im):
             result.append((m["kind"],candidate))
+    evidence=evidence_for(im)
+    if 0<evidence['unknown_pixels']<=1024 and evidence['palette']:
+        updated,rep=propose_unknown(im,evidence)
+        h['unknown_label_proposals']=rep['proposed']
+        if rep['proposed']:
+            a=np.array(im)
+            for i,(old,new) in enumerate(zip(evidence['labels'],updated['labels'])):
+                if old<0 and new>=0:
+                    a[i//w,i%w]=updated['palette'][new]
+            result.append(('unknown_labels',Image.fromarray(a)))
     return result,h
 
 
@@ -132,7 +148,7 @@ def spatial_reconstruct(observation,size,*,baseline=None):
         raise ValueError("Invalid native canvas")
     if baseline is None:
         baseline=reconstruct(obs,size)
-    anchor,bank,spread,cross,prior=baseline
+    anchor,_,spread,_,prior=baseline
     if anchor.size!=size:
         raise ValueError("Baseline canvas mismatch")
     block=cells(obs,size)
@@ -160,7 +176,7 @@ def spatial_reconstruct(observation,size,*,baseline=None):
             x,y,X,Y=box
             native=anchor.crop(tuple(box))
             local=obs.crop((x*sx,y*sy,X*sx,Y*sy))
-            best,alts,report=recover(local,native.size)
+            best,_,report=recover(local,native.size)
             mode=report["mode"]
             row=report["forward_trials"][0]
             m=Model(**row["model"])
