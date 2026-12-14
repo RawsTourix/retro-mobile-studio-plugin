@@ -26,3 +26,6 @@ The initial historical raster corpus is indexed in `assets/historical/silk-1-3.j
 
 ## Agent decision layer (E17)
 The agent receives versioned diagnostic evidence, native pixel coordinates and competing candidates. It may investigate any region and select a worse-scoring reconstruction with an explicit source-based tradeoff. Hard constraints apply to native dimensions, edit masks, user locks and revision integrity, not heuristic rankings. Artistic review covers the whole image and declared components; a later selected revision invalidates that review. See ../references/agent-decision-protocol.md. E18 orchestration and E19 practical acceptance remain separate.
+
+## Agent reconstruction cycle (E18)
+The host visual agent drives `scripts/agent_reconstruction_loop.py` with revision- and event-head-bound actions. The controller provides advisory routing, exact inspection packets, bounded edits, updated fixed-model diagnostics, and explicit terminal outcomes. It resumes from the E17 event chain and never invents artistic judgments. No embedded LLM or network service. See ../references/agent-reconstruction-loop.md; E19 practical acceptance remains pending.
