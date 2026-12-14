@@ -94,3 +94,5 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 [E14 palette/detail recovery](references/historical/palette-detail-recovery.md) adds clipped-uniform-noise color interval inference and conservative palette proposals alongside E12/E13 candidates. No automatic acceptance.
 
 [E15 unified reconstruction](references/historical/unified-reconstruction.md) combines E12–E14 proposals, strict/periodic grid diagnostics, explicit structural rasters, bounded local substitutions and native-pixel disagreement maps. No automatic visual acceptance.
+
+[E16 spatial adaptive reconstruction](references/historical/spatial-adaptive-reconstruction.md) adds bounded optical-region partitioning, local degradation models, connected-component evidence, structural proposals and residual-bias diagnostics. No automatic semantic recognition or visual acceptance.
