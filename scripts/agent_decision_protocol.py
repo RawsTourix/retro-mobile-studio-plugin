@@ -198,15 +198,15 @@ def connected_boxes(mask):
 
 def evidence_regions(spread,bias,components):
     result=[]
+    for c in components:
+        result.append(dict(id="r%03d"%len(result),box=c["box"],kind="declared_component",
+                           label=c["label"],authority="user_or_agent_annotation"))
     for name,im,threshold in (("disagreement",spread,1),("residual_bias",bias,4)):
         if im is None:
             continue
         for box,n in connected_boxes(np.asarray(im)>=threshold)[:24]:
             result.append(dict(id="r%03d"%len(result),box=box,kind=name,pixels=n,
                                threshold=threshold,authority="advisory"))
-    for c in components:
-        result.append(dict(id="r%03d"%len(result),box=c["box"],kind="declared_component",
-                           label=c["label"],authority="user_or_agent_annotation"))
     return result[:MAX_REGIONS]
 
 
@@ -235,8 +235,8 @@ def create_workspace(root,source,size,*,components=(),source_class="unknown",loc
         raise ValueError("Expected native binary lock mask")
     base=reconstruct(obs,size) if baseline is None else baseline
     s=spatial_reconstruct(obs,size,baseline=base) if spatial is None else spatial
-    best,local,spread,bias,rep=s
-    if best.size!=size or base[0].size!=size:
+    best,_,spread,bias,rep=s
+    if best.size!=size or base[0].size!=size or spread.mode!='L' or spread.size!=size or bias.mode!='L' or bias.size!=size:
         raise ValueError("Candidate canvas mismatch")
     root.mkdir(parents=True)
     for name in ("evidence","candidates","revisions","events","proposals"):
@@ -294,7 +294,17 @@ def inspect_region(root,box=None):
     ob=[math.floor(x*W/w),math.floor(y*H/h),math.ceil(X*W/w),math.ceil(Y*H/h)]
     im=current_image(root,state).crop(box)
     colors=Counter(im.getdata())
+    current=np.asarray(im,dtype=np.int16)[:,:,:3]
+    differences=[]
+    for sha256,rel in meta["candidates"].items():
+        a=np.asarray(read_image(artifact(root,rel),"RGB",True).crop(box),dtype=np.int16)
+        delta=np.abs(a-current)
+        differences.append(dict(candidate=sha256,changed_pixels=int(np.any(delta,axis=2).sum()),
+                                mean_rgb_difference=float(delta.mean())))
+    differences.sort(key=lambda r:(r["changed_pixels"],r["mean_rgb_difference"],r["candidate"]))
     out=dict(revision=state["current"],box=list(box),observation_box=ob,
+             observation_file="evidence/observation.png",candidate_file="revisions/"+state["current"]+".png",
+             alternatives=differences,
              coordinate_note="Rounded enclosing observation rectangle; no optical proof.",
              palette=[dict(rgba=list(c),count=n) for c,n in colors.most_common(32)],
              palette_count=len(colors),pixels=[list(c) for c in im.getdata()],
@@ -367,6 +377,7 @@ def propose(root,spec):
     elif digest(read_image(root/rel,"RGBA",True))!=digest(result):
         raise ValueError("Existing revision mismatch")
     payload=dict(id=pid,parent=state["current"],result=digest(result),box=list(box),
+                 maps_stale=state["current"]!=meta["map_revision"],
                  reason=reason,evidence=refs,changed_pixels=report["changed_pixels"],
                  before=before,after=after,loss_delta=after["loss"]-before["loss"],
                  model_notice="Fixed global observation model; may be inappropriate for spatial distortion. Advisory only.",
