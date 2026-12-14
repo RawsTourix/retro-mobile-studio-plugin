@@ -285,7 +285,7 @@ def current_image(root,state):
     return im
 
 
-def inspect_region(root,box=None):
+def inspect_region(root,box=None,out_dir=None):
     root,meta,state=state_of(root)
     box=checked_box(box or [0,0,*meta["size"]],meta["size"])
     x,y,X,Y=box
@@ -312,6 +312,24 @@ def inspect_region(root,box=None):
              maps_stale=state["current"]!=meta["map_revision"],
              suggestions=[r for r in meta["regions"] if not (r["box"][2]<=x or r["box"][0]>=X or r["box"][3]<=y or r["box"][1]>=Y)],
              tools=TOOLS)
+    if out_dir is not None:
+        folder=local_dir(out_dir)
+        if folder.is_relative_to(root):
+            raise ValueError("Inspection output must be separate from evidence workspace")
+        folder.mkdir(parents=True,exist_ok=False)
+        save_image(folder/"observation-crop.png",read_image(root/"evidence"/"observation.png","RGB").crop(tuple(ob)))
+        save_image(folder/"native-crop.png",im)
+        save_image(folder/"native-zoom.png",im.resize((im.width*6,im.height*6),Image.Resampling.NEAREST))
+        for name in ("disagreement","residual-bias"):
+            path=root/"evidence"/(name+".png")
+            if path.is_file():
+                save_image(folder/(name+".png"),read_image(path,"L",True).crop(box))
+        for i,row in enumerate(differences[:4]):
+            alt=read_image(artifact(root,meta["candidates"][row["candidate"]]),"RGB",True).crop(box)
+            name="alternative-%d.png"%i
+            save_image(folder/name,alt)
+            row["inspection_file"]=name
+        write_json(folder/"inspection.json",out)
     return out
 
 
@@ -452,6 +470,7 @@ def main():
         q.add_argument("--workspace",type=Path,required=True)
         if cmd=="inspect":
             q.add_argument("--box",nargs=4,type=int)
+            q.add_argument("--out-dir",type=Path)
         elif cmd in ("propose","decide","review"):
             q.add_argument("--spec",type=Path,required=True)
     a=p.parse_args()
@@ -463,7 +482,7 @@ def main():
         _,meta,state=state_of(a.workspace)
         out=dict(state=state,authority=meta["authority"],regions=meta["regions"],tools=TOOLS)
     elif a.command=="inspect":
-        out=inspect_region(a.workspace,a.box)
+        out=inspect_region(a.workspace,a.box,a.out_dir)
     else:
         out={"propose":propose,"decide":decide,"review":review}[a.command](a.workspace,read_json(a.spec))
     print(json.dumps(out,indent=2,ensure_ascii=False))
