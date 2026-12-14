@@ -92,3 +92,5 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 [E13 joint optimization](references/historical/joint-optimization.md) fits native colors and bounded crop/LCD/blur/JPEG models, ranks on withheld observation pixels, and retains near-tied candidates. Known canvas only; historical-family benchmark uses committed X11 fonts and surt tile crops.
 
 [E14 palette/detail recovery](references/historical/palette-detail-recovery.md) adds clipped-uniform-noise color interval inference and conservative palette proposals alongside E12/E13 candidates. No automatic acceptance.
+
+[E15 unified reconstruction](references/historical/unified-reconstruction.md) combines E12–E14 proposals, strict/periodic grid diagnostics, explicit structural rasters, bounded local substitutions and native-pixel disagreement maps. No automatic visual acceptance.
