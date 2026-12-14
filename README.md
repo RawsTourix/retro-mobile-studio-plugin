@@ -96,3 +96,5 @@ A separate [J2ME research collection](references/historical/mobile-research.md) 
 [E15 unified reconstruction](references/historical/unified-reconstruction.md) combines E12–E14 proposals, strict/periodic grid diagnostics, explicit structural rasters, bounded local substitutions and native-pixel disagreement maps. No automatic visual acceptance.
 
 [E16 spatial adaptive reconstruction](references/historical/spatial-adaptive-reconstruction.md) adds bounded optical-region partitioning, local degradation models, connected-component evidence, structural proposals and residual-bias diagnostics. No automatic semantic recognition or visual acceptance.
+
+[E17 Agent Decision Protocol](references/agent-decision-protocol.md) exposes private evidence workspaces, region inspection, reversible explicit edits, justified mathematical overrides and mandatory whole-image artistic review. Algorithmic diagnostics are advisory; no automatic acceptance.
