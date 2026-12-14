@@ -105,3 +105,8 @@ Firmware extraction remains a separate research milestone; original assets are n
 
 - [x] E11 separate periodic edge/dark-line diagnostics; 90 new-asset corruption trials, negative controls, nine local tests. Improved noisy coverage but wrong hypotheses and periodic-art ambiguity remain. Prior CI70 success; new CI pending.
 - [ ] Forward-render candidate observation models, test arbitration on independent assets/conditions including native patterns, fractional lattice and unknown crop. Keep structural reconstruction separate when no original lattice exists.
+
+### Agent-driven reconstruction
+- [x] E17: evidence workspace, explicit decisions and artistic review protocol (CI passed).
+- [ ] E18: bounded host-agent controller, refreshed diagnostics and review/stop gates implemented in candidate; verify exact-head CI.
+- [ ] E19: practical WAP reference trial with real visual inspection; private input stays local.
