@@ -79,7 +79,7 @@ These are not original Nokia resources. Private RM-37 display exports
 remain explicitly local and optional; derived mask/scheme assumptions
 must be disclosed. Research-only Lethal Metal graphics are not packaged
 or default reusable assets. Link-only entries are not available pixels.
-Do not silently fetch network archives. Use actual samples, not just the
+An explicit --research-library library/historical/research-only/lethalmetal can be used for noncommercial local study only; do not reuse its assets as unrestricted output. Do not silently fetch network archives. Use actual samples, not just the
 catalog metadata, and preserve attribution when reusing licensed artwork.
 
 study.json describes availability, native measurements and sample roles.
