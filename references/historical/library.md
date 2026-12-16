@@ -1,5 +1,7 @@
 # Full historical reference library
 
+**Integration update:** the reviewed public Silk/Mini corpus is included in the portable drawing-first candidate. Use `scripts/studio_study.py` as the main agent entry point. Statements below about the optional library describe older builds.
+
 The small built-in Silk corpus remains usable offline. The extended library is a separate, optional data directory, not an automatic part of the plugin archive. It retains original PNG/GIF bytes, native resolution, source revisions, author credits, license notices, per-file SHA-256 and first-frame pixel metrics.
 
 ## Two whole collections
