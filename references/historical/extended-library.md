@@ -1,5 +1,7 @@
 # Extended historical references: typography, tiles and mobile research
 
+**Integration update:** six verified BDF fonts and two CC0 tilesheets are now bundled with the public corpus. `scripts/studio_study.py --focus type` provides specimens. The original notes below describe earlier phases; restricted research remains outside the portable bundle.
+
 The existing 1144-icon index is retained unchanged. The additional asset families live in `library/historical/fonts/` and `library/historical/tiles/`, indexed by `extended-index.json`. The latter stores source, license, original SHA-256, dimensions or font coverage, and a separate mobile research queue. It is an extension, not a replacement for the icon index.
 
 ## Fonts
