@@ -3,9 +3,7 @@ import argparse
 import hashlib
 import io
 import json
-import re
 from pathlib import Path
-from collections import Counter
 from PIL import Image, ImageDraw
 from historical_atlas import load, metrics
 from reference_library import search
@@ -46,7 +44,7 @@ def rank_size(e,size):
     return abs(w-size[0])+abs(h-size[1])
 
 
-def samples(library,query,size,focus,limit,nokia=None,word=None):
+def samples(library,query,size,focus,limit,nokia=None,word=None,research=None):
     """Separate named hits from technique examples; never imply semantic matches."""
     results=[]
     library=Path(library)
@@ -62,7 +60,7 @@ def samples(library,query,size,focus,limit,nokia=None,word=None):
         # filename match. Rank by size first, then descriptive pixel evidence.
         seen={e["id"] for e,_,_ in results}
         pool=[]
-        for e in sorted(index["assets"],key=lambda e:(rank_size(e,size),e["id"]))[:160]:
+        for e in sorted(index["assets"],key=lambda e:(rank_size(e,size),hashlib.sha256(e["id"].encode()).digest()))[:160]:
             if e["id"] in seen:
                 continue
             im=raster(verified(library,e))
@@ -109,12 +107,27 @@ def samples(library,query,size,focus,limit,nokia=None,word=None):
             local.append((meta,im,"device_native_size_analogue_not_semantic_match"))
         results=local+results
 
+    if research is not None:
+        research=Path(research)
+        data=json.loads((research/"index.json").read_text(encoding="utf-8"))
+        collection=data["collection"]
+        if collection["id"]!="lethalmetal" or collection["license"]!="CC-BY-NC-SA-4.0":
+            raise ValueError("Expected separate Lethal Metal research collection")
+        available.append("Explicit noncommercial J2ME research collection; per-asset date unverified")
+        local=[]
+        for e in sorted(data["assets"],key=lambda e:(rank_size(e,size),e["id"]))[:limit]:
+            im=raster(verified(research,e))
+            meta=dict(e,platform="Nokia 3510i/J2ME later mirror",creator=collection["credits"])
+            local.append((meta,im,"noncommercial_research_only"))
+        results=local+results
+
     extended=library/"extended-index.json"
     if extended.is_file():
         data=json.loads(extended.read_text(encoding="utf-8"))
         available.append("Six X11 bitmap fonts and two CC0 game tilesheets")
         if focus=="type" or word:
             fonts=[e for e in data["assets"] if e["kind"]=="bitmap_font"]
+            font_results=[]
             for e in sorted(fonts,key=lambda e:(abs(e["cell"][1]-size[1]),abs(e["cell"][0]-size[0]),e["id"]))[:3]:
                 try:
                     im=specimen(verified(library,e),word or "Aa 123").convert("RGBA")
@@ -123,7 +136,8 @@ def samples(library,query,size,focus,limit,nokia=None,word=None):
                     if "Missing glyph" not in str(exc):
                         raise
                     continue
-                results.insert(0,(e,im,"native_bitmap_font_specimen"))
+                font_results.append((e,im,"native_bitmap_font_specimen"))
+            results=font_results+results
         if focus in ("texture","layout"):
             for e in data["assets"]:
                 if e["kind"]=="tilesheet":
@@ -131,7 +145,7 @@ def samples(library,query,size,focus,limit,nokia=None,word=None):
     return results,available
 
 
-def study(out,*,library=LIBRARY,query="",size,focus="shape",limit=6,nokia=None,word=None,reference=None):
+def study(out,*,library=LIBRARY,query="",size,focus="shape",limit=6,nokia=None,word=None,reference=None,research=None):
     out=Path(out).resolve()
     if out.exists() or ((ROOT/"plugin.json").exists() and out.is_relative_to(ROOT) and not out.is_relative_to(ROOT/"work")):
         raise ValueError("Choose new private output folder outside repository or in work/")
@@ -139,7 +153,7 @@ def study(out,*,library=LIBRARY,query="",size,focus="shape",limit=6,nokia=None,w
         raise ValueError("Invalid target size or sample limit")
     if focus not in GUIDANCE or (word is not None and (not word or len(word)>32)):
         raise ValueError("Invalid study focus or specimen text")
-    records,available=samples(library,query,size,focus,limit,nokia,word)
+    records,available=samples(library,query,size,focus,limit,nokia,word,research)
     if reference:
         raw=Path(reference).read_bytes()
         with Image.open(io.BytesIO(raw)) as im:
@@ -196,12 +210,13 @@ def main():
     p.add_argument("--limit",type=int,default=6)
     p.add_argument("--library",type=Path,default=LIBRARY)
     p.add_argument("--nokia-display",type=Path,help="Explicit private local RM-37 display export")
+    p.add_argument("--research-library",type=Path,help="Explicit noncommercial Lethal Metal study corpus; do not reuse as output artwork")
     p.add_argument("--text",dest="word")
     p.add_argument("--reference",type=Path)
     p.add_argument("--out-dir",type=Path,required=True)
     a=p.parse_args()
     report=study(a.out_dir,library=a.library,query=a.query,size=a.size,focus=a.focus,limit=a.limit,
-                 nokia=a.nokia_display,word=a.word,reference=a.reference)
+                 nokia=a.nokia_display,word=a.word,reference=a.reference,research=a.research_library)
     print(json.dumps(dict(atlas=report["atlas"],samples=len(report["samples"]),
                           available=report["available"],guidance=report["guidance"],
                           report=str(a.out_dir/"study.json")),ensure_ascii=False,indent=2))
