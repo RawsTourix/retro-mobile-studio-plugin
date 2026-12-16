@@ -37,8 +37,13 @@ forward-render loss determines artistic acceptance.
    silhouette/landmarks, then contours, internal clusters, palette and
    texture. Use as many colors as justified by the reference. Compare
    against the source at native and nearest-neighbor zoom; change the
-   drawing rather than merely rationalizing a bad fit. For simple work
-   do not run the full E01–E18 reconstruction pipeline.
+   drawing rather than merely rationalizing a bad fit. Compare each edit
+   against the previous candidate at equal native scale and zoom. Keep a
+   better baseline even if it is algorithmically generated or less tidy;
+   do not redraw a satisfactory element merely to simplify its palette,
+   sharpen it or make it conform to a historical example. A local failure
+   is not a reason to redraw the whole image. For simple work do not run
+   the full E01–E18 reconstruction pipeline.
 5. For a page or multi-element image, plan target boxes BEFORE drawing
    components. Keep a faithful master separately if needed. Preserve
    important relationships, relative visual weights, baselines, reading
