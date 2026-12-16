@@ -15,7 +15,8 @@ class PackageTests(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.base = Path(self.tmp.name)
         self.root = self.base / "source"
-        for name in bp.PAYLOAD:
+        self.expected = sorted([*bp.PAYLOAD,*bp.public_library(ROOT)])
+        for name in self.expected:
             dest = self.root / name
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / name, dest)
@@ -23,7 +24,8 @@ class PackageTests(unittest.TestCase):
         self.tmp.cleanup()
     def test_identical_archives_and_private_exclusion(self):
         for name in ("assets/references/local/private.jpg", ".env",
-                     "scripts/unknown.py", "assets/references/unapproved.png"):
+                     "scripts/unknown.py", "assets/references/unapproved.png",
+                     "library/historical/research-only/private.png"):
             dest = self.root / name
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_bytes(b"SYNTHETIC-PRIVATE-SENTINEL")
@@ -34,10 +36,21 @@ class PackageTests(unittest.TestCase):
         self.assertEqual(a.read_bytes(), b.read_bytes())
         with zipfile.ZipFile(a) as archive:
             self.assertIsNone(archive.testzip())
-            self.assertEqual(archive.namelist(), list(bp.PAYLOAD))
+            self.assertEqual(archive.namelist(), self.expected)
+            self.assertEqual(ma["library_assets"],1152)
             for entry in archive.infolist():
                 self.assertEqual(entry.date_time, (1980, 1, 1, 0, 0, 0))
                 self.assertNotIn(b"SYNTHETIC-PRIVATE-SENTINEL", archive.read(entry))
+    def test_library_asset_tamper(self):
+        path=next(self.root/name for name in self.expected if name.startswith("library/historical/originals/"))
+        path.write_bytes(b"modified")
+        with self.assertRaisesRegex(ValueError,"Historical source byte mismatch"):
+            bp.build(self.root,self.base/"bad.zip")
+    def test_library_index_tamper(self):
+        p=self.root/"library/historical/index.json"
+        p.write_bytes(p.read_bytes()+b" ")
+        with self.assertRaisesRegex(ValueError,"Unreviewed library metadata"):
+            bp.build(self.root,self.base/"bad.zip")
     def test_manifest_mismatch(self):
         p = self.root / ".codex-plugin/plugin.json"
         manifest = json.loads(p.read_text(encoding="utf-8"))

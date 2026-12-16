@@ -5,7 +5,17 @@
 A modular agent plugin for authentic retro mobile graphics, pixel art, image reconstruction, bitmap typography, and WAP development. Initial target: Nokia 6610i (RM-37).
 
 ## Status
-Version 0.3.0 — historical graphics knowledge development candidate. Six skills share offline Python utilities. No hosted MCP server is required. The device-specific browser viewport and real handset compatibility still require verification. This public source version excludes private reference images and personal metadata.
+Version 0.3.0 — drawing-first integration candidate. Six skills share offline Python utilities. No hosted MCP server is required. The device-specific browser viewport and real handset compatibility still require verification. This public source version excludes private reference images and personal metadata.
+
+## Start here
+
+Read [Studio workflow](references/studio-workflow.md). The agent studies actual native samples, draws on the requested grid, adapts the composition deliberately, and performs visual QA. The full reconstruction engine is optional.
+
+```sh
+python scripts/studio_study.py --query folder --size 13 11 --focus shape --out-dir work/folder-study
+```
+
+Open the generated atlas and study report; use the examples as technique guidance, not replacement artwork. The portable package now contains the reviewed public library (1144 icons, six BDF fonts, two tilesheets). Private RM-37 resources and noncommercial research corpora remain separate.
 
 ## Skills
 - Image Reconstruction — geometry, element maps and candidate pixel grids.
@@ -28,12 +38,12 @@ Optional browser rendering: `python -m pip install -r requirements-browser.txt`,
 ```sh
 python scripts/build_plugin.py --output dist/retro-mobile-studio-0.3.0.zip
 ```
-The builder validates manifest parity and uses an explicit public-file allowlist. ZIP entries are sorted, stored uncompressed, and have fixed timestamps and permissions; the same source bytes produce the same archive bytes. No local references, tests, caches, credentials, or arbitrary unlisted files are included. An archive is a release candidate, not evidence of successful installation. See [build and CI](docs/build.md).
+The builder validates manifest parity and uses an explicit public-file allowlist. ZIP entries are sorted, stored uncompressed, and have fixed timestamps and permissions; the same source bytes produce the same archive bytes. No local references, tests, caches, credentials, or arbitrary unlisted files are included. Public library files are included only from pinned reviewed indexes and checked byte hashes. An archive is a release candidate, not evidence of successful installation. See [build and CI](docs/build.md).
 
 See [tooling](references/tooling.md), [architecture](docs/architecture.md), [roadmap](docs/roadmap.md), [quality contract](references/quality-contract.md) and [historical sources](references/sources.md). The portable plugin manifest is `plugin.json`; the compatibility manifest is `.codex-plugin/plugin.json`.
 
 ## Rights
-No proprietary Nokia firmware or third-party graphics are distributed here. Upstream projects are linked as methodological inspiration, not vendored. A public repository does not itself grant a license; licensing is pending maintainer selection.
+No proprietary Nokia firmware is distributed. The reviewed historical graphics and fonts are distributed with original attribution and license evidence; noncommercial research is excluded from the portable package. Upstream projects are linked as methodological inspiration, not vendored. A public repository does not itself grant a license; licensing is pending maintainer selection.
 
 ## Experimental pixel-grid analysis
 Run `python scripts/grid.py crop.png --output grid-report.json` to inspect candidate integer lattices on axis-aligned enlarged pixel art. See [scope and limitations](references/grid-analysis.md). This is not a native-resolution recovery guarantee.
@@ -48,9 +58,9 @@ The [source catalog](references/historical/sources.json) distinguishes period so
 `python scripts/historical_atlas.py --out-dir work/silk-atlas` materializes six unchanged historical PNGs and an attributed visual atlas. Use `--category folder --size 14 12` for a focused study. See [atlas documentation](references/historical/atlas.md). These are historical web icons, not original Nokia firmware graphics.
 
 ## Extended reference library
-The optional [reference library](references/historical/library.md) builds complete pinned Silk and Mini collections, indexes native pixel metrics and creates focused contact sheets. The full corpus is a separate data artifact rather than bloating the portable runtime. `references/historical/collections.json` distinguishes these packs from mobile research links with unresolved rights.
+The optional [reference library](references/historical/library.md) builds complete pinned Silk and Mini collections, indexes native pixel metrics and creates focused contact sheets. The full reviewed public corpus is now included in the integration candidate; older builds used a separate data artifact. `references/historical/collections.json` distinguishes these packs from mobile research links with unresolved rights.
 
-The permanent historical corpus lives in [`library/historical/`](library/historical/) (1144 unchanged original files, index, licenses and attribution); an Actions artifact is not its canonical storage. The package retains a compact offline subset.
+The permanent historical corpus lives in [`library/historical/`](library/historical/) (1144 unchanged original files, index, licenses and attribution); an Actions artifact is not its canonical storage. The integration candidate includes this corpus and retains the compact fallback.
 
 ## Extended typography and game-art reference families
 See [extended library](references/historical/extended-library.md): six historical X11 bitmap font variants and two 2009 CC0 tilesheets, with a dedicated extended index once materialized in Git. Mobile research leads remain separate from distributable assets.

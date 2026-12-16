@@ -29,3 +29,6 @@ The agent receives versioned diagnostic evidence, native pixel coordinates and c
 
 ## Agent reconstruction cycle (E18)
 The host visual agent drives `scripts/agent_reconstruction_loop.py` with revision- and event-head-bound actions. The controller provides advisory routing, exact inspection packets, bounded edits, updated fixed-model diagnostics, and explicit terminal outcomes. It resumes from the E17 event chain and never invents artistic judgments. No embedded LLM or network service. See ../references/agent-reconstruction-loop.md; E19 practical acceptance remains pending.
+
+## Drawing-first integration candidate
+Default path: inspect reference and target canvas → native historical study packet → agent-authored pixels and deliberate target layout → visual and technical QA. E01–E18 are optional specialist tools. The portable package contains a pinned public library; private RM-37 and noncommercial research are opt-in local evidence, not redistributed. See ../references/studio-workflow.md.

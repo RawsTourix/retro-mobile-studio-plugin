@@ -110,3 +110,8 @@ Firmware extraction remains a separate research milestone; original assets are n
 - [x] E17: evidence workspace, explicit decisions and artistic review protocol (CI passed).
 - [ ] E18: bounded host-agent controller, refreshed diagnostics and review/stop gates implemented in candidate; verify exact-head CI.
 - [ ] E19: practical WAP reference trial with real visual inspection; private input stays local.
+
+### Convergence (drawing-first integration)
+- [ ] Validate the packaged public library, compact agent instructions and unified study entry point in exact-head CI.
+- [ ] Exercise library-guided drawing and target layout with the host agent; compare native results and workflow friction.
+- [ ] User artistic acceptance and installation/release verification. Do not start further research by default; investigate only concrete blockers.

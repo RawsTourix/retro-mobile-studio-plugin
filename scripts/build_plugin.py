@@ -20,7 +20,7 @@ PAYLOAD = tuple(sorted((
     "references/devices/nokia-6610i.json", "references/element-map.example.json",
     "references/pixel-art.md", "references/quality-contract.md",
     "references/reconstruction.md", "references/sources.md",
-    "references/tooling.md", "references/wap.md",
+    "references/tooling.md", "references/wap.md", "references/studio-workflow.md", "scripts/studio_study.py",
     "scripts/retro.py", "scripts/grid.py", "references/grid-analysis.md",
     "scripts/historical_sources.py", "references/historical/sources.json",
     "scripts/historical_atlas.py", "assets/historical/silk-1-3.json",
@@ -34,6 +34,7 @@ PAYLOAD = tuple(sorted((
     "references/reference-digitization.md", "references/digitization.example.json",
     "references/page-layout.example.json",
     *(f"skills/{name}/SKILL.md" for name in SKILLS),
+    *(f"skills/{name}/research-notes.md" for name in ("pixel-art","image-reconstruction","bitmap-typography","visual-qa")),
 )))
 
 def read_public(root, relative):
@@ -48,6 +49,44 @@ def read_public(root, relative):
     if not path.is_file():
         raise ValueError(f"Missing regular file: {relative}")
     return path.read_bytes()
+
+
+# Pinned, reviewed public indexes are the data allowlist. No recursive
+# traversal of library/; in particular research-only and private data
+# can never enter this bundle through discovery.
+LIBRARY = "library/historical/"
+PUBLIC_META = {
+    "index.json": "5f8fdc059c882e55e56f1c4f2f9eaafa9c11203d",
+    "extended-index.json": "c8a75b670709f51c07e596ee603f1e341aa4a383",
+    "ATTRIBUTION.txt": "518a7d1a42cf7af67f9ec9e1fd3e99c2ad65d2df",
+    "licenses/silk.txt": "07340493414d73becb95120d4c69a6709aeede3d",
+    "licenses/mini.txt": "66eafa9178af3f0d829f7ac77bf9f6bfe31d6e17",
+}
+
+def public_library(root):
+    payload={}
+    for name,expected in PUBLIC_META.items():
+        raw=read_public(root,LIBRARY+name)
+        git_sha=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
+        if git_sha!=expected:
+            raise ValueError("Unreviewed library metadata: "+name)
+        payload[LIBRARY+name]=raw
+    entries=json.loads(payload[LIBRARY+"index.json"])["assets"]
+    extra=json.loads(payload[LIBRARY+"extended-index.json"])["assets"]
+    if len(entries)!=1144 or len(extra)!=8:
+        raise ValueError("Unexpected reviewed library inventory")
+    for e in entries+extra:
+        rel=e["file"]
+        if not re.fullmatch(r"(originals/silk/[A-Za-z0-9_-]+\.png|originals/mini/[A-Za-z0-9_-]+\.gif|fonts/x11-misc-fixed/[0-9]+x[0-9]+\.bdf|tiles/surt-2009/(town|forest)_tiles\.png)",rel):
+            raise ValueError("Unapproved historical path: "+rel)
+        path=LIBRARY+rel
+        if path in payload:
+            raise ValueError("Duplicate historical path: "+rel)
+        raw=read_public(root,path)
+        if len(raw)!=e["bytes"] or hashlib.sha256(raw).hexdigest()!=e["sha256"]:
+            raise ValueError("Historical source byte mismatch: "+rel)
+        payload[path]=raw
+    return payload
 
 def validate(payload):
     portable = json.loads(payload["plugin.json"])
@@ -86,6 +125,8 @@ def build(root, output):
     root = Path(root).resolve()
     output = Path(output)
     payload = {p: read_public(root, p) for p in PAYLOAD}
+    payload.update(public_library(root))
+    payload=dict(sorted(payload.items()))
     version = validate(payload)
     output.parent.mkdir(parents=True, exist_ok=True)
     # Exclusive creation protects previous builds. ZIP_STORED avoids zlib variance.
@@ -98,7 +139,7 @@ def build(root, output):
                 info.compress_type = zipfile.ZIP_STORED
                 archive.writestr(info, content)
     data = output.read_bytes()
-    return {"version": version, "files": len(payload), "bytes": len(data),
+    return {"version": version, "files": len(payload), "library_assets": 1152, "bytes": len(data),
             "sha256": hashlib.sha256(data).hexdigest(), "archive": str(output)}
 
 def main():
